@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crêperie d'Ouchy · Galettes bretonnes au bord du lac, Lausanne</title>
+<meta name="description" content="Crêperie d'Ouchy, Place du Port 7 à Lausanne : galettes 100 % sarrasin sans gluten, crêpes sucrées, cidres et bières de Bretagne. Ouvert tous les jours de 12h à 21h, cuisine non-stop, terrasse face au Léman.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/LOGO-OUCHY.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Identité : volets bleu lavande de la façade, blanc de la maison, bois & cuivre de la salle, sarrasin. */
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#23272b; --muted:#5f6a70; --line:#e4e2db;
+  --shutter:#8fb6c3; --shutter-deep:#3f7382; --lake:#1f4a5c; --copper:#b9792f; --copper-soft:#f3e6d2;
+  --display:"Fraunces",Georgia,serif; --body:"Nunito Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--shutter-deep)}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.01em;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.demo{background:var(--lake);color:#fff;font-size:.85rem;text-align:center;padding:8px 12px;line-height:1.4}
+.demo a{color:#ffd98a;font-weight:700}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.brand img{height:46px;width:auto}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.92rem;padding:8px 10px;border-radius:8px}
+.nav a:hover{background:var(--copper-soft)}
+.nav a.btn{background:var(--lake);color:#fff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-block:48px 40px}
+.eyebrow{font-family:var(--display);font-style:italic;font-weight:500;color:var(--copper);font-size:1.1rem;margin:0 0 10px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:52ch;margin:18px 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px;border:2px solid var(--lake);color:var(--lake);background:transparent}
+.btn.solid{background:var(--lake);color:#fff}
+.btn:focus-visible,.nav a:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+.facts{display:flex;gap:18px 28px;flex-wrap:wrap;margin:26px 0 0;padding:0;list-style:none;font-size:.95rem;color:var(--muted)}
+.facts b{display:block;color:var(--ink);font-family:var(--display);font-size:1.1rem}
+.hero-img{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(31,74,92,.5);aspect-ratio:4/5;max-width:100%}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+section{padding-block:56px}
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:14px}
+.about p{max-width:58ch}
+.badges{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.badges li{background:var(--copper-soft);border-radius:12px;padding:12px 14px;font-weight:600;font-size:.92rem;display:flex;gap:10px;align-items:center}
+.badges svg{flex:none;width:22px;height:22px;stroke:var(--copper);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.about-img{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.sec-head{max-width:60ch;margin-bottom:28px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:40px}
+.dish{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.dish img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.dish figcaption{padding:12px 14px 14px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:baseline}
+.dish b{font-family:var(--display);font-size:1.08rem}
+.dish span{font-variant-numeric:tabular-nums;font-weight:700;color:var(--copper)}
+.dish small{grid-column:1/-1;color:var(--muted);font-size:.86rem;line-height:1.4}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:36px 48px}
+.menu-group{margin-bottom:28px}
+.menu-group h3{font-size:1.45rem;padding-bottom:10px;border-bottom:2px solid var(--shutter);margin-bottom:6px}
+.menu-sub{color:var(--muted);font-size:.9rem;margin:0 0 10px}
+.items{list-style:none;margin:0;padding:0}
+.items li{padding:9px 0;border-bottom:1px dashed var(--line)}
+.it-head{display:flex;align-items:baseline;gap:8px}
+.it-name{font-weight:700}
+.dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:12px}
+.it-price{font-variant-numeric:tabular-nums;font-weight:700;color:var(--lake);white-space:nowrap}
+.it-desc{margin:3px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+.compose{background:var(--copper-soft);border-radius:14px;padding:18px 20px;margin-top:8px}
+.compose h3{margin-bottom:6px;font-size:1.3rem}
+.compose p{margin:4px 0;font-size:.95rem}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3;grid-column:span 2}
+.gallery figure:nth-child(1),.gallery figure:nth-child(2){grid-column:span 3}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.infos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+.info h3{font-size:1.2rem;margin-bottom:8px}
+.info p{margin:0 0 6px}
+.info .big{font-family:var(--display);font-size:1.5rem;font-weight:700;color:var(--lake)}
+.info a.plain{text-decoration:none;font-weight:700}
+footer{padding-block:28px 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:860px){
+  .hero,.about{grid-template-columns:1fr} .hero{padding-block:28px} .hero-img{aspect-ratio:4/3;order:-1}
+  .dishes{grid-template-columns:1fr 1fr} .menu{grid-template-columns:1fr} .infos{grid-template-columns:1fr}
+  .gallery figure,.gallery figure:nth-child(1),.gallery figure:nth-child(2){grid-column:span 3}
+  .nav ul{gap:0} .nav a{padding:8px 8px;font-size:.88rem}
+}
+@media (max-width:560px){ .dishes{grid-template-columns:1fr} .badges{grid-template-columns:1fr} .nav .hide-s{display:none} }
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="demo">Proposition de nouveau site pour la Crêperie d'Ouchy, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#"><img src="img/LOGO-OUCHY.png" alt="Crêperie d'Ouchy" width="600" height="277"></a>
+  <ul><li><a href="#carte">La carte</a></li><li class="hide-s"><a href="#galerie">Galerie</a></li><li><a href="#infos">Infos</a></li><li><a class="btn" href="tel:+41216162607">Réserver</a></li></ul>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">Spécialités bretonnes à Lausanne, depuis plus de 40 ans</p>
+    <h1>Des galettes au sarrasin, face au Léman.</h1>
+    <p class="lead">Sur la promenade d'Ouchy, la Crêperie d'Ouchy vous sert des galettes 100 % sarrasin, sans gluten, et des crêpes sucrées gourmandes, avec une sélection de cidres et de bières artisanales de Bretagne. Cuisine non-stop, toute la journée.</p>
+    <div class="cta"><a class="btn solid" href="#carte">Voir la carte</a><a class="btn" href="tel:+41216162607">021 616 26 07</a></div>
+    <ul class="facts"><li><b>12h – 21h</b>tous les jours, cuisine non-stop</li><li><b>Place du Port 7</b>1006 Lausanne, Ouchy</li><li><b>Terrasse</b>ombragée, face au lac</li></ul>
+  </div>
+  <div class="hero-img"><img src="img/briceberger011.jpg" alt="La façade de la Crêperie d'Ouchy et sa terrasse, Place du Port à Lausanne" width="1200" height="1600" fetchpriority="high"></div>
+</div>
+
+<section class="band" id="apropos"><div class="wrap about">
+  <div class="about-img"><img src="img/briceberger005.jpg" alt="La salle vitrée de la crêperie, ses lampes en raphia et la vue sur le lac" loading="lazy" width="1600" height="1200"></div>
+  <div>
+    <h2>Un rendez-vous gourmand sur les quais.</h2>
+    <p>Ouchy est la promenade des Lausannois et des visiteurs du monde entier. C'est là que la Crêperie d'Ouchy vous invite, en famille ou entre amis, sur sa terrasse ombragée ou dans sa salle cosy, dans une ambiance décontractée.</p>
+    <p>Nos crêpiers préparent tout sur place à partir de produits frais et locaux. La galette bretonne y voyage : saveurs italiennes, mexicaines, américaines, et notre recette vaudoise qui marie le papet au sarrasin breton. Sans oublier l'incontournable Complète, jambon, œuf, gruyère.</p>
+    <ul class="badges">
+      <li><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7z"/></svg>Galettes 100 % sarrasin, sans gluten</li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 14c3-6 13-6 16 0M6 14v4h12v-4M9 9V5m3 4V4m3 5V5"/></svg>Fait maison, produits frais et locaux</li>
+      <li><svg viewBox="0 0 24 24"><path d="M8 3h8l1 6c0 3-2 5-5 5s-5-2-5-5zM12 14v5m-4 2h8"/></svg>Cidres et bières artisanales de Bretagne</li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 17c3-3 6-3 9 0s6 3 9 0M3 12c3-3 6-3 9 0s6 3 9 0M12 3v4"/></svg>Terrasse face au lac Léman</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="carte"><div class="wrap">
+  <div class="sec-head"><h2>La carte</h2><p>Galettes salées au sarrasin, crêpes sucrées, salades et glaces artisanales. Prix en francs suisses, service compris.</p></div>
+  <div class="dishes">@@FEAT@@</div>
+  <div class="menu">
+    <div>
+      @@GALETTES@@
+      <div class="compose"><h3>Composez votre galette</h3><p>@@COMPOSE@@</p></div>
+    </div>
+    <div>
+      @@CREPES@@
+      @@SALADES@@
+      @@GLACES@@
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="galerie"><div class="wrap">
+  <div class="sec-head"><h2>La maison</h2></div>
+  <div class="gallery">
+    <figure><img src="img/briceberger008.jpg" alt="La salle de la crêperie, tables en bois et suspensions en cuivre" loading="lazy" width="1600" height="1200"></figure>
+    <figure><img src="img/briceberger015.jpg" alt="L'enseigne Crêperie d'Ouchy sur la façade aux volets bleus" loading="lazy" width="1600" height="1200"></figure>
+    <figure><img src="img/briceberger006.jpg" alt="Intérieur de la Crêperie d'Ouchy" loading="lazy" width="1600" height="1200"></figure>
+    <figure><img src="img/briceberger009.jpg" alt="Intérieur de la Crêperie d'Ouchy" loading="lazy" width="1600" height="1200"></figure>
+    <figure><img src="img/briceberger010.jpg" alt="Intérieur de la Crêperie d'Ouchy" loading="lazy" width="1600" height="1200"></figure>
+  </div>
+</div></section>
+
+<section id="infos"><div class="wrap">
+  <div class="sec-head"><h2>Infos pratiques</h2></div>
+  <div class="infos">
+    <div class="info"><h3>Horaires</h3><p class="big">12h – 21h</p><p>Du lundi au dimanche, cuisine non-stop. Déjeuner, goûter ou dîner, à toute heure.</p></div>
+    <div class="info"><h3>Adresse</h3><p class="big">Place du Port 7</p><p>1006 Lausanne, Ouchy</p><p><a class="plain" href="https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+d%27Ouchy+Place+du+Port+7+1006+Lausanne" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
+    <div class="info"><h3>Réservation et take away</h3><p class="big"><a class="plain" href="tel:+41216162607">021 616 26 07</a></p><p>Réservez par téléphone. Toutes nos galettes et crêpes sont aussi disponibles à l'emporter.</p><p><a class="plain" href="mailto:info@ouchycrep.ch">info@ouchycrep.ch</a></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap row"><span>Crêperie d'Ouchy · Place du Port 7, 1006 Lausanne · 021 616 26 07</span><span>Démo réalisée par <a href="https://opteamize.ch">Opteamize</a></span></div></footer>
+</body>
+</html>
