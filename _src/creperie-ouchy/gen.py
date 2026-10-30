@@ -1,5 +1,5 @@
 import json, re, html as H
-P = json.load(open("/private/tmp/claude-501/-Users-elior-Desktop-prog/3902b961-764b-4343-97aa-db629c7c0c0e/scratchpad/scrape/ouchycrep/products.json"))
+P = json.load(open("_src/creperie-ouchy/products.json"))
 def txt(s): return re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 def price(p):
     v = int(p["prices"]["price"]) / 100
@@ -42,12 +42,12 @@ def dish(p):
 feat_html = "".join(dish(p) for p in feat)
 compose_desc = desc(compose).replace("GARNITURES", "Garnitures") if compose else ""
 supp = ", ".join(title(p["name"]).lower() + " " + price(p) for p in groups["supp"])
-tpl = open("/private/tmp/claude-501/-Users-elior-Desktop-prog/3902b961-764b-4343-97aa-db629c7c0c0e/scratchpad/ouchy_template.html").read()
+tpl = open("_src/creperie-ouchy/template.html").read()
 page = (tpl.replace("@@FEAT@@", feat_html)
            .replace("@@GALETTES@@", section("galettes", "Galettes salées", "100 % sarrasin, sans gluten"))
            .replace("@@COMPOSE@@", H.escape(compose_desc))
            .replace("@@CREPES@@", section("crepes", "Crêpes sucrées"))
            .replace("@@SALADES@@", section("salades", "Salades", "Grandes salades d'avril à octobre"))
            .replace("@@GLACES@@", section("glaces", "Glaces et coupes", "Suppléments : " + supp)))
-open("/Users/elior/Desktop/prog/opteamize-demos/sites/creperie-ouchy/index.html", "w").write(page)
+open("creperie-ouchy/index.html", "w").write(page)
 print("ok", len(page), "| galettes", len(groups["galettes"]), "crêpes", len(groups["crepes"]), "salades", len(groups["salades"]), "glaces", len(groups["glaces"]))
