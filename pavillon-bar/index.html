@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pavillon Bar &amp; Kitchen · Riponne, Lausanne · Pizzas, tapas, cocktails, DJ sets</title>
+<meta name="description" content="Pavillon Bar & Kitchen, Place de la Riponne 10 à Lausanne. Depuis 2016 : pizzas 12 pouces à 12.–, tapas et planchettes faits maison, cocktails revisités, DJ sets du jeudi au samedi et une grande terrasse. 021 320 95 95.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#141416; --bg-2:#1d1d21; --panel:#232328; --ink:#f3efe8; --muted:#a39d94; --line:#34343b;
+  --neon:#ff3fa4; --neon-2:#ff74bf; --concrete:#e8e4dc; --wine:#2a1b3d;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"DM Sans",system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;line-height:1.05}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--neon);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--neon);color:#1a0712;font-weight:700;text-decoration:none;border:1px solid var(--neon);font-size:.92rem;transition:.2s}
+.btn:hover{background:var(--neon-2);border-color:var(--neon-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:rgba(255,255,255,.4)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center;font-weight:400}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(20,20,22,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:46px;width:auto}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:500;font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--neon)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
+
+.hero{position:relative;isolation:isolate;min-height:min(86vh,740px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,20,22,.2) 0%,rgba(20,20,22,.35) 40%,rgba(20,20,22,.96) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.4rem);max-width:14ch;text-wrap:balance;margin-top:8px;font-weight:500}
+.hero h1 em{font-style:italic;color:var(--neon-2)}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:18px 0 0;color:#ddd6cb}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2);font-size:.93rem}
+.hero .quick b{display:block;font-weight:500;color:var(--neon);font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--neon);color:#1a0712;padding:14px 0;overflow:hidden}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;font-weight:700;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase}
+
+.piliers{padding:70px 0 20px}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pil{position:relative;border-radius:16px;overflow:hidden;min-height:380px;display:grid;align-items:end;isolation:isolate;text-decoration:none}
+.pil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.pil:hover img{transform:scale(1.04)}
+.pil::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(20,20,22,.95) 100%)}
+.pil div{padding:24px}
+.pil h2{font-size:2rem;margin:4px 0 6px}
+.pil p{margin:0;color:#cfc8bd;font-size:.95rem}
+
+.carte{padding:60px 0 70px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin-top:8px;font-weight:500}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:76px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.8rem;font-weight:500;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--bg-2);letter-spacing:.04em}
+.sec-nav a:hover{border-color:var(--neon);color:var(--neon)}
+.section{padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:140px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:340px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(2rem,3.2vw,2.8rem);margin-bottom:6px;font-weight:500}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-size:1rem}
+.group{margin-top:22px}
+.group h3{font-family:var(--sans);font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--neon);font-weight:500;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-weight:500;font-size:1.02rem}
+.item-head .n small{color:var(--muted);font-weight:300;font-size:.8em;margin-left:4px}
+.item-head .dots{flex:1;border-bottom:1px dotted #4b4b54;transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-weight:500;font-size:.92rem;color:#e9e1d4}
+.item .d{margin:2px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+.sec-photo{position:sticky;top:140px}
+.sec-photo img{aspect-ratio:4/5;object-fit:cover;border-radius:14px;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-size:.92rem;color:var(--muted)}
+.legal{font-size:.86rem;color:var(--muted);border-left:3px solid var(--neon);padding-left:14px;margin-top:22px}
+table.tarifs{width:100%;border-collapse:collapse;font-size:.95rem}
+table.tarifs th{text-align:left;font-weight:500;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding:6px 0;border-bottom:1px solid var(--line)}
+table.tarifs th:not(:first-child),table.tarifs td:not(:first-child){text-align:right;white-space:nowrap}
+table.tarifs td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.tarifs td small{display:block;color:var(--muted);font-size:.85em}
+
+.nuit{background:var(--wine);padding:80px 0;position:relative;overflow:hidden}
+.n-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.nuit h2{font-size:clamp(2.4rem,4.4vw,3.8rem);margin:8px 0 16px;font-weight:500}
+.nuit h2 em{font-style:italic;color:var(--neon-2)}
+.nuit p{margin:0 0 14px;color:#d9cfe6}
+.nuit img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.prog{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.prog div{border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 16px}
+.prog b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:600}
+.prog span{font-size:.84rem;color:#cbbfdc}
+
+.lieu{padding:80px 0}
+.l-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.lieu h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 16px;font-weight:500}
+.lieu p{color:var(--muted);margin:0 0 14px}
+.lieu .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lieu .pics img{border-radius:12px;aspect-ratio:3/4;object-fit:cover}
+.lieu .pics img:nth-child(2){margin-top:34px}
+
+.jobs{background:var(--bg-2);padding:60px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.jobs .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.jobs h2{font-size:clamp(1.8rem,3vw,2.6rem);margin:8px 0 10px;font-weight:500}
+.jobs p{color:var(--muted);margin:0 0 10px}
+
+.infos{padding:80px 0}
+.infos h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 30px;font-weight:500}
+.infos-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--sans);font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--neon);font-weight:500;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:500}
+.hours td.closed{color:var(--muted);font-weight:300}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--neon)}
+.info .big{font-family:var(--serif);font-size:1.7rem;font-weight:600}
+.info .tip{font-size:.9rem;color:var(--muted);margin-top:10px}
+
+footer{background:#0d0d0f;padding:34px 0 28px;font-size:.88rem;color:#8e887f}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .p-grid{grid-template-columns:1fr}
+  .pil{min-height:260px}
+  .n-grid,.l-grid,.jobs .wrap{grid-template-columns:1fr;gap:34px}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:38px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .piliers{padding:40px 0 0}
+  .carte{padding:40px 0}
+  .nuit,.lieu,.infos{padding:46px 0}
+  .jobs{padding:40px 0}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:120px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .prog{grid-template-columns:1fr}
+  .lieu .pics img:nth-child(2){margin-top:20px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pil img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour le Pavillon Bar &amp; Kitchen, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Pavillon Bar & Kitchen"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#carte">Food</a></li>
+      <li><a href="#cocktails">Drinks</a></li>
+      <li><a href="#nuit">Soirées</a></li>
+      <li><a href="#lieu">Le lieu</a></li>
+      <li><a href="#infos">Horaires &amp; résa</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213209595"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/bar.jpg" alt="Le bar du Pavillon" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Bar &amp; kitchen · Place de la Riponne, Lausanne · depuis 2016</p>
+      <h1>Bien manger, bien boire, <em>passer de bons moments.</em></h1>
+      <p class="lead">Le Pavillon, c'est ton bar. Pizzas 12 pouces à 12.–, tapas et planchettes faits maison, cocktails revisités avec soin. Et quand la nuit tombe, la musique prend le relais : DJ sets du jeudi au samedi.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41213209595">Réserver · 021 320 95 95</a>
+        <a class="btn ghost" href="#carte">Voir la carte</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi – mercredi</b>16h – minuit</div>
+        <div><b>Jeudi</b>16h30 – 1h</div>
+        <div><b>Vendredi</b>15h30 – 2h</div>
+        <div><b>Samedi</b>9h – 2h · brunch le matin</div>
+        <div><b>Dimanche</b>Fermé</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Pizzas 12.–</span><span>Tapas &amp; planchettes</span><span>Cocktails maison</span><span>DJ sets jeu · ven · sam</span><span>Grande terrasse</span>
+  </div></div>
+
+  <section class="piliers">
+    <div class="wrap p-grid">
+      <a class="pil" href="#carte"><img src="img/pizza-table.jpg" alt="Pizza et planchette en terrasse"><div><p class="label">Kitchen</p><h2>Pizzas &amp; tapas</h2><p>Toutes nos pizzas 12 pouces à 12.–, fritto misto, tartare, planchettes à partager.</p></div></a>
+      <a class="pil" href="#cocktails"><img src="img/etagere.jpg" alt="L'étagère du bar"><div><p class="label">Bar</p><h2>Cocktails revisités</h2><p>Mandarina au mezcal, Gin Camomille Sour, Espresso Martini Yuzu… et des sans alcool qui ont du goût.</p></div></a>
+      <a class="pil" href="#nuit"><img src="img/neon.jpg" alt="Le néon « yeah! yeah! yeah! »"><div><p class="label">Nuit</p><h2>DJ sets &amp; terrasse</h2><p>Jeudi, vendredi, samedi : on danse, on rit, on profite jusqu'à tard.</p></div></a>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte</p>
+        <h2>Gourmand, généreux, sans chichi.</h2>
+        <p>Des plats faits maison depuis 2016. Prix en francs suisses, service compris. (v) végétarien.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#pizzas">Pizzas</a><a href="#tapas">Tapas &amp; planchettes</a><a href="#cocktails">Cocktails</a><a href="#bieres">Bières</a><a href="#vins">Vins</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="pizzas">
+      <div class="sec-grid">
+        <div>
+          <h2>Pizzas</h2>
+          <p class="note">Toutes nos pizzas 12 pouces sont à 12.–</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Aglio &amp; olio <small>(v)</small></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Ail, piment, basilic frais, mozzarella di bufala, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Prosciutto crudo</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Jambon cru, rucola, parmesan, mozzarella di bufala, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mozzarella di bufala <small>(v)</small></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Basilic frais, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Anchois et câpres</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Mozzarella di bufala, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Saucisse piquante</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Courgettes grillées, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mortadella e tartufo</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Mozzarella di bufala, passata, mortadelle à la pistache, huile arôme truffe.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Parmigiana <small>(v)</small></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Mozzarella di bufala, passata, aubergines grillées, parmigiano reggiano, basilic.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Fumato</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Jambon cru fumé, scamorza fumée, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chèvre <small>(v)</small></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Pesto rosso, tomates cherry, rucola, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Cotto funghi</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Mozzarella di bufala, passata, champignons, jambon.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tonno</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Thon, oignons, olives, mozzarella di bufala, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Veggie <small>(v)</small></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Courgettes, aubergines et oignons rouges grillés, mozzarella di bufala, passata.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chicano</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Saucisse piquante, jalapeño, courgettes grillées, hot honey, mozzarella di bufala, passata.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/pizza.jpg" alt="Pizza sur planche en bois"><figcaption>12 pouces, pâte maison, 12 francs.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="tapas">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/fritto.jpg" alt="Fritto misto"><figcaption>Fritto misto : crevettes, seiches, calamars, courgettes.</figcaption></figure>
+        <div>
+          <h2>Tapas &amp; planchettes</h2>
+          <p class="note">À partager, à l'apéro ou pour dîner.</p>
+          <div class="group"><h3>Tapas</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Fritto misto</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Crevettes, seiches, calamars et courgettes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Parmigiana maison</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Chips de légumes au parmesan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Patatas fritas</span><span class="dots"></span><span class="p">10.–</span></div><p class="d">Aïoli.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pimientos de padrón</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Tartare de bœuf classique</span><span class="dots"></span><span class="p">22.–</span></div><p class="d">Beurre aux herbes, paprika fumé et toasts.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Linguine alle vongole</span><span class="dots"></span><span class="p">25.–</span></div><p class="d">À partager.</p></div>
+          </div></div>
+          <div class="group"><h3>Planchettes</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Planchette du Pavillon</span><span class="dots"></span><span class="p">25.–</span></div><p class="d">Charcuterie, fromages, houmous, falafels, pickles et pinsa.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Planchette verdure <small>(v)</small></span><span class="dots"></span><span class="p">25.–</span></div><p class="d">Fromages, pickles, falafels, houmous, bufala aux légumes grillés et pinsa.</p></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="cocktails">
+      <div class="sec-grid">
+        <div>
+          <h2>Cocktails</h2>
+          <p class="note">Revisités avec soin par l'équipe du bar. Prix affichés au bar.</p>
+          <div class="group"><h3>Signatures</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Mandarina</span></div><p class="d">Mezcal, vermouth blanc, sirop de mandarine, jus de citron, sel.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pandan Highball</span></div><p class="d">Rhum blanc, sirop de pandan maison, citron, citronnelle, soda.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Gin Camomille Sour</span></div><p class="d">Gin, infusion camomille, sirop de sucre, blanc d'œuf, citron.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Candy Mezcal</span></div><p class="d">Mezcal, sirop de framboise, citron, blanc d'œuf, barbe à papa.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Taco Marga</span></div><p class="d">Tequila, Cointreau, jus d'ananas, sirop d'agave.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Twist World</span></div><p class="d">Gin infusé cerise, liqueur du Grand-St-Bernard, orgeat, citron.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Orange Blossom</span></div><p class="d">Vodka, eau de fleur d'oranger, jus d'orange, Angostura.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sureau Martini</span></div><p class="d">Liqueur de sureau, vodka, citron, sirop de sucre, gingembre.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Espresso Martini Yuzu</span></div><p class="d">Vodka, Kahlúa, espresso, purée de yuzu.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mule Maison</span></div><p class="d">Rhum brun, ginger beer, citron, purée de passion.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Turbo Tony</span></div><p class="d">Vodka, El Tony maté.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Negroni classic · Sours · Mezcal Sour</span></div><p class="d">Sours à l'amaretto, au gin, au whisky ou au pisco.</p></div>
+          </div></div>
+          <div class="group"><h3>Apéritif</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Aperol Spritz · Passion Spritz · Raspberry Spritz · Tony Spritz</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Hugo · Bellini · Rossini · Vin chaud</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">La Sevillana</span></div><p class="d">Sangria maison : mélange infusé, vin rouge, orangeade, sirop de sucre.</p></div>
+          </div></div>
+          <div class="group"><h3>Sans alcool</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Matcha Lemonade</span></div><p class="d">Matcha infusé à froid, orgeat, citron, eau gazeuse, romarin.</p></div>
+            <div class="item"><div class="item-head"><span class="n">FrouFrou</span></div><p class="d">Pamplemousse, cranberry, grenadine, sucre.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Myrtille Cardamome Baby</span></div><p class="d">Sirop de cardamome maison, myrtille, citron vert, tonic.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tanqueray 0.0 Sour</span></div><p class="d">Tanqueray 0.0, blanc d'œuf, citron, sirop de sucre.</p></div>
+          </div></div>
+        </div>
+        <figure class="sec-photo"><img src="img/carte.jpg" alt="La carte du Pavillon sur sa planchette"><figcaption>La carte, posée sur la table.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="bieres">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/table-lampe.jpg" alt="Table et lampe, mur de béton"><figcaption>Béton, bois clair et néon.</figcaption></figure>
+        <div>
+          <h2>Bières</h2>
+          <p class="note">Pression en 25 cl, 50 cl ou girafe 1.5 l.</p>
+          <table class="tarifs">
+            <tr><th>Pression</th><th>25 cl</th><th>50 cl</th><th>150 cl</th></tr>
+            <tr><td>Grolsch <small>5.0 %</small></td><td>5.–</td><td>9.–</td><td>24.–</td></tr>
+            <tr><td>Grolsch blanche <small>5.3 %</small></td><td>6.–</td><td>9.–</td><td>25.–</td></tr>
+            <tr><td>Asahi <small>sans gluten · 5.0 %</small></td><td>6.–</td><td>9.50</td><td>25.–</td></tr>
+            <tr><td>Boxer Old Special blonde</td><td>5.–</td><td>9.–</td><td>24.–</td></tr>
+            <tr><td>Chopfab New England IPA</td><td>6.–</td><td>9.50</td><td>25.–</td></tr>
+            <tr><td>Fuller's IPA <small>4.5 %</small></td><td>6.–</td><td>9.–</td><td>24.–</td></tr>
+          </table>
+          <div class="group"><h3>Bouteilles</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Estrella Especial 25 cl</span><span class="dots"></span><span class="p">5.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Estrella Zero 25 cl</span><span class="dots"></span><span class="p">6.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Estrella sans gluten 33 cl</span><span class="dots"></span><span class="p">7.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Thatchers Haze cidre 44 cl <small>nature ou orange</small></span><span class="dots"></span><span class="p">9.–</span></div></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="vins">
+      <div class="sec-grid">
+        <div>
+          <h2>Vins</h2>
+          <p class="note">Au verre (10 cl) ou à la bouteille (75 cl).</p>
+          <table class="tarifs">
+            <tr><th>Blancs</th><th>10 cl</th><th>75 cl</th></tr>
+            <tr><td>Chasselas Ma Réserve <small>Paul Auguste Coderey, Lutry (CH)</small></td><td>6.–</td><td>42.–</td></tr>
+            <tr><td>Chardonnay <small>Domaine Boris Keller (CH)</small></td><td>7.–</td><td>49.–</td></tr>
+            <tr><td>Pinot Grigio <small>Venezia (IT)</small></td><td>6.–</td><td>42.–</td></tr>
+            <tr><td>Sauvignon Blanc <small>Cheverny AOC, Domaine Salvard (FR)</small></td><td>7.–</td><td>49.–</td></tr>
+            <tr><th>Rosé</th><th></th><th></th></tr>
+            <tr><td>Clot Crêt-Bernard, rosé de Pinot Noir <small>Paul Auguste Coderey, Lutry (CH)</small></td><td>6.–</td><td>42.–</td></tr>
+            <tr><th>Rouges</th><th></th><th></th></tr>
+            <tr><td>Pinot Noir <small>Paul Auguste Coderey, Lutry (CH)</small></td><td>7.–</td><td>45.–</td></tr>
+            <tr><td>Côtes du Rhône <small>(FR)</small></td><td>7.–</td><td>49.–</td></tr>
+            <tr><td>Dieci Cavalli <small>Isola dei Nuraghi (IT)</small></td><td>7.–</td><td>49.–</td></tr>
+          </table>
+        </div>
+        <figure class="sec-photo"><img src="img/cocotte.jpg" alt="Cocotte de riz aux crevettes"><figcaption>Le fait maison, jusque dans la cocotte.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="nuit" id="nuit">
+    <div class="wrap n-grid">
+      <div>
+        <p class="label">Quand la nuit tombe</p>
+        <h2>DJ sets, terrasse, <em>yeah! yeah! yeah!</em></h2>
+        <p>Jeudi, vendredi et samedi, la musique prend le relais : on danse, on rit, on se retrouve et on profite jusqu'à tard. Et la belle terrasse du Pavillon, sur la Riponne, est le spot parfait pour chiller au soleil ou prolonger la soirée sous les étoiles.</p>
+        <div class="prog">
+          <div><b>Jeudi</b><span>DJ set · jusqu'à 1h</span></div>
+          <div><b>Vendredi</b><span>DJ set · jusqu'à 2h</span></div>
+          <div><b>Samedi</b><span>DJ set · jusqu'à 2h</span></div>
+        </div>
+        <p style="margin-top:18px"><a class="btn" href="https://www.instagram.com/pavillonbar/" target="_blank" rel="noopener">La programmation sur Instagram</a></p>
+      </div>
+      <img src="img/neon.jpg" alt="Néon rose « yeah! yeah! yeah! »">
+    </div>
+  </section>
+
+  <section class="lieu" id="lieu">
+    <div class="wrap l-grid">
+      <div class="pics">
+        <img src="img/salle.jpg" alt="La salle, tables en bois clair">
+        <img src="img/fauteuils.jpg" alt="Les fauteuils en cuir rouge devant le bar">
+      </div>
+      <div>
+        <p class="label">Le lieu</p>
+        <h2>Le Pavillon, c'est ton bar.</h2>
+        <p>En plein cœur de Lausanne, à deux pas de la Riponne, le Pavillon Bar &amp; Kitchen est l'adresse où l'on vient pour bien manger, bien boire et passer de bons moments. Depuis 2016, on y sert des plats faits maison et des cocktails revisités avec soin, dans une ambiance conviviale, fun et sans chichi.</p>
+        <p>Gourmand, généreux et festif : le lieu pour un apéro entre amis, avec un shot de bonne humeur assurée.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="jobs">
+    <div class="wrap">
+      <div>
+        <p class="label">Envie de nous rejoindre ?</p>
+        <h2>On aime les gens qui aiment les gens.</h2>
+        <p>Le sourire, la gentillesse, l'amabilité et l'esprit d'équipe comptent davantage pour nous qu'une longue liste d'expériences. Si tu as déjà travaillé dans le service, c'est un plus. Mais si tu es motivé·e, curieux·se et que tu as envie d'apprendre, c'est tout aussi important.</p>
+      </div>
+      <div>
+        <p>Envoie-nous ton CV et quelques mots pour nous raconter qui tu es, ce que tu aimes et ce qui te motive.</p>
+        <a class="btn ghost" href="mailto:hello@pavillonbar.ch?subject=Candidature%20Pavillon">hello@pavillonbar.ch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; réservation</p>
+      <h2>Place de la Riponne 10.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Lundi</td><td>16:00 – 00:00</td></tr>
+            <tr><td>Mardi</td><td>16:30 – 00:00</td></tr>
+            <tr><td>Mercredi</td><td>16:30 – 00:00</td></tr>
+            <tr><td>Jeudi</td><td>16:30 – 01:00</td></tr>
+            <tr><td>Vendredi</td><td>15:30 – 02:00</td></tr>
+            <tr><td>Samedi</td><td>09:00 – 02:00</td></tr>
+            <tr><td>Dimanche</td><td class="closed">fermé</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Pavillon Bar &amp; Kitchen<br>Place de la Riponne 10<br>1005 Lausanne</p>
+          <p class="tip">Métro M2, arrêt Riponne – Maurice Béjart. Parking de la Riponne juste en dessous.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Pavillon+Bar+%26+Kitchen,+Place+de+la+Riponne+10,+1005+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41213209595">021 320 95 95</a></p>
+          <p class="tip">Par téléphone, par e-mail à <a class="plain" href="mailto:hello@pavillonbar.ch">hello@pavillonbar.ch</a> ou par message sur <a class="plain" href="https://www.instagram.com/pavillonbar/" target="_blank" rel="noopener">Instagram</a>.</p>
+          <a class="btn" href="tel:+41213209595">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Pavillon Bar &amp; Kitchen · Place de la Riponne 10, 1005 Lausanne · <a href="https://www.instagram.com/pavillonbar/" style="text-decoration:none;color:var(--neon-2)">@pavillonbar</a></div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Pavillon Bar &amp; Kitchen · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
