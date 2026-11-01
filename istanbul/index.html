@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Istanbul · grill &amp; more · Restaurant turc à Lausanne, Flon et La Sallaz</title>
+<meta name="description" content="Istanbul, grill & more : cuisine turque au cœur de Lausanne. Mezzés, Iskender Köfte, Manti, pides, baklava et café turc. Deux adresses : Esplanade du Flon et Place de la Sallaz. Cuisine chaude toute la journée.">
+<link rel="icon" href="img/logo-noir.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1b1b1b; --bg-2:#232323; --bg-3:#2c2c2c; --line:rgba(255,255,255,.12); --ink:#f3efe8; --muted:#b9b2a8;
+  --red:#e30613; --red-2:#ff3b3b; --sand:#d9b382; --white:#fff;
+  --serif:Lora,Georgia,serif; --sans:Montserrat,Inter,system-ui,sans-serif; --script:"Great Vibes",cursive;
+  --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.5}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:400}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.kicker{font-family:var(--script);font-size:2.4rem;color:var(--red-2);line-height:1}
+.label{font-family:var(--sans);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sand)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:1px solid var(--red);border-radius:2px;font-family:var(--sans);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:#fff;background:var(--red);transition:.2s}
+.btn:hover{background:#ff2a2a;border-color:#ff2a2a}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(27,27,27,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand img{height:54px;width:auto}
+.menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-family:var(--sans);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;padding-bottom:4px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--red)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;width:42px;height:42px;cursor:pointer;color:#fff}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
+
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;isolation:isolate;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.55) saturate(.9)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(27,27,27,.1) 0%,rgba(27,27,27,.35) 50%,var(--bg) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero h1{font-family:var(--sans);font-weight:700;font-size:clamp(2.6rem,6vw,5.2rem);line-height:.95;letter-spacing:-.02em;text-transform:lowercase}
+.hero h1 small{display:block;font-weight:400;font-size:.28em;letter-spacing:.4em;text-transform:lowercase;color:var(--sand);margin-top:12px}
+.hero .lead{font-size:1.25rem;font-style:italic;color:#e8e2d8;max-width:46ch;margin:22px 0 0}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .quick{display:grid;grid-template-columns:repeat(3,auto);gap:30px;justify-content:start;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:.95rem}
+.hero .quick .label{display:block;margin-bottom:4px}
+
+.intro{padding:80px 0}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.intro h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;margin:10px 0 18px}
+.intro p{color:var(--muted);margin:0 0 14px}
+.intro .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.intro .pair img{aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.intro .pair img:last-child{margin-top:46px}
+
+.carte{padding:70px 0 30px;background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 30px}
+.carte-head h2{font-size:clamp(2rem,3.6vw,3rem);line-height:1.1;margin-top:6px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 20px;position:sticky;top:76px;z-index:10;background:var(--bg-2);padding:12px 0}
+.sec-nav a{text-decoration:none;font-family:var(--sans);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;padding:9px 14px;border:1px solid var(--line);border-radius:2px}
+.sec-nav a:hover{border-color:var(--red)}
+.section{padding:50px 0;border-bottom:1px solid var(--line);scroll-margin-top:150px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:360px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-family:var(--sans);font-weight:700;font-size:1.1rem;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px}
+.section .note{margin:0 0 24px;color:var(--muted);font-style:italic}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-size:1.08rem;color:#fff}
+.item-head .dots{flex:1;border-bottom:1px dotted rgba(255,255,255,.3);transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-family:var(--sans);font-size:.9rem;color:var(--sand)}
+.item .d{margin:3px 0 0;color:var(--muted);font-size:.95rem;line-height:1.4}
+.tag{display:inline-block;font-family:var(--sans);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:var(--red);padding:3px 7px;border-radius:2px;margin-left:8px;vertical-align:middle}
+.sec-photo{position:sticky;top:150px}
+.sec-photo img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-size:.9rem;color:var(--muted)}
+.pdf{text-align:center;padding:30px 0 40px}
+
+.adresses{padding:80px 0}
+.adresses h2{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.1;margin:6px 0 34px}
+.adr-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.adr{background:var(--bg-2);border:1px solid var(--line);padding:30px;border-radius:2px}
+.adr h3{font-family:var(--sans);font-weight:700;font-size:1rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:4px}
+.adr .where{color:var(--muted);margin:0 0 18px}
+.hours{width:100%;border-collapse:collapse;margin-bottom:20px}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-family:var(--sans);font-size:.9rem;color:var(--sand)}
+.adr .actions{display:flex;flex-wrap:wrap;gap:10px}
+.adr .actions .btn{padding:11px 18px}
+.note-band{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.note-band div{border:1px dashed rgba(255,255,255,.25);padding:22px 26px;border-radius:2px}
+.note-band h3{font-size:1.15rem;margin-bottom:6px;color:#fff}
+.note-band p{margin:0;color:var(--muted)}
+
+.apropos{padding:80px 0;background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ap-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.apropos h2{font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.15;margin:8px 0 20px}
+.apropos h3{font-family:var(--sans);font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);margin:22px 0 6px}
+.apropos p{color:var(--muted);margin:0 0 10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.stat{border:1px solid var(--line);padding:18px;text-align:center;border-radius:2px}
+.stat b{display:block;font-family:var(--sans);font-size:2rem;font-weight:700;color:#fff;line-height:1}
+.stat span{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
+.apropos figure{margin:0}
+.apropos figure img{aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+
+.galerie{padding:70px 0}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.gal img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+
+.contact{padding:80px 0;background:var(--red);color:#fff}
+.contact h2{font-size:clamp(2rem,3.6vw,3rem);line-height:1.05;margin:8px 0 26px}
+.contact .label{color:rgba(255,255,255,.75)}
+.ct-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+.contact p{margin:0 0 8px}
+.contact a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+.contact .big{font-family:var(--sans);font-weight:700;font-size:1.5rem;letter-spacing:.02em;border:0}
+.contact .soc{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+.contact .soc a{border:1px solid rgba(255,255,255,.6);padding:10px 16px;font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;border-radius:2px}
+.contact .soc a:hover{background:#fff;color:var(--red)}
+
+footer{padding:36px 0 26px;font-size:.9rem;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot img{height:44px}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .intro-grid,.ap-grid,.adr-grid,.note-band{grid-template-columns:1fr;gap:34px}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .ct-grid{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .hero .quick{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:66px}
+  .brand img{height:46px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:66px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:150px 0 40px}
+  .hero .quick{grid-template-columns:1fr;gap:14px;margin-top:28px}
+  .intro,.adresses,.apropos,.galerie,.contact{padding:50px 0}
+  .intro .pair img:last-child{margin-top:24px}
+  .carte{padding:50px 0 10px}
+  .sec-nav{top:66px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:40px 0;scroll-margin-top:130px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:26px}
+  .sec-photo img{aspect-ratio:4/3}
+  .stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .stat b{font-size:1.5rem}
+  .ct-grid{grid-template-columns:1fr;gap:26px}
+  .gal{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Istanbul, grill &amp; more, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Istanbul, accueil"><img src="img/logo-blanc.png" alt="Istanbul grill & more"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#adresses">Nos deux adresses</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213111493"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/cheers.jpg" alt="Verres levés sous les guirlandes lumineuses de l'Istanbul" fetchpriority="high">
+    <div class="wrap">
+      <p class="kicker">Bienvenue</p>
+      <h1>istanbul<small>grill &amp; more · Lausanne</small></h1>
+      <p class="lead">À l'Istanbul, il manque le Bosphore. Mais c'est à peu près tout.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41213111493">Réserver au Flon</a>
+        <a class="btn ghost" href="#carte">Voir la carte</a>
+      </div>
+      <div class="quick">
+        <div><span class="label">Esplanade du Flon</span>Rue des Côtes-de-Montbenon 20<br>Jusqu'à 2h le week-end</div>
+        <div><span class="label">La Sallaz</span>Place de la Sallaz 3<br>Tous les jours, 8h–22h</div>
+        <div><span class="label">Cuisine</span>Restauration chaude<br>toute la journée</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="wrap intro-grid">
+      <div>
+        <p class="label">Notre histoire</p>
+        <h2>Un véritable voyage des sens, au cœur du Flon.</h2>
+        <p>L'Istanbul représente l'aboutissement d'un travail passionné de plusieurs années d'expérience dans la restauration. Dans ce cadre digne d'un conte des Mille et Une Nuits, nous mettons à disposition de nos hôtes notre savoir-faire, notre conception de la cuisine turque et un espace chaleureux où chacun est invité à passer un agréable moment entre amis ou en famille.</p>
+        <p>Lieu de création et d'effusion de parfums épicés, vous découvrirez la cuisine ouverte de l'Istanbul dès votre arrivée. Pilier central de notre établissement, elle vous enveloppe des senteurs de l'Orient pendant toute la durée de votre séjour chez nous.</p>
+        <p>Commencez par notre soupe de lentilles aux effluves de persil et de citron. Puis choisissez parmi nos viandes, toutes accompagnées de blé concassé et de légumes de saison, nos spécialités végétariennes ou les recettes maison de notre chef. Terminez par l'une de nos pâtisseries et un onctueux café turc.</p>
+      </div>
+      <div class="pair">
+        <img src="img/mezzes.jpg" alt="Le comptoir de mezzés de l'Istanbul">
+        <img src="img/salle.jpg" alt="La salle de l'Istanbul au Flon, guirlandes et tables en marbre">
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="kicker">Découvrez</p>
+        <h2>la cuisine turque</h2>
+        <p>Les noms de nos plats rendent hommage aux quartiers d'Istanbul&nbsp;: Taksim, Beyoğlu, Topkapı. Ingrédients frais des producteurs de la région, options végan, végétariennes et sans gluten. Sur place ou à l'emporter, à toute heure.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#entrees">Entrées</a><a href="#viandes">Viandes</a><a href="#specialites">Spécialités</a><a href="#pides">Pides</a><a href="#desserts">Délices orientaux</a><a href="#boissons">Boissons</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="entrees">
+      <div class="sec-grid">
+        <div>
+          <h2>Entrées</h2>
+          <p class="note">Pour commencer, à partager.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Soupe aux lentilles</span><span class="dots"></span><span class="p">CHF 13</span></div><p class="d">L'entrée traditionnelle turque.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chips orientales maison</span><span class="dots"></span><span class="p">CHF 8.50</span></div><p class="d">Accompagnées de houmous fait maison au paprika.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sigara Böreği</span><span class="dots"></span><span class="p">CHF 15</span></div><p class="d">« Cigares » croustillants de pâte feuilletée roulés en brick, garnis de féta et de persil (4 pièces).</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mezzés <span class="tag">Recommandé</span></span><span class="dots"></span><span class="p">CHF 15 / 21</span></div><p class="d">Assortiment froid de spécialités orientales, petit ou grand.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/chips.jpg" alt="Chips orientales maison dans des plats en cuivre"><figcaption>Chips orientales maison</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="viandes">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/kofte.jpg" alt="Assiette de köfte grillés avec riz, frites et salade"><figcaption>Köfte, blé concassé et frites</figcaption></figure>
+        <div>
+          <h2>Sélection de viandes</h2>
+          <p class="note">Servies avec blé concassé, frites et une petite salade.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Burger du Sultan</span><span class="dots"></span><span class="p">CHF 24</span></div><p class="d">Bœuf suisse (200 g), pain maison au sésame, salade, oignons, tomate, sauce maison du chef. Petite portion de frites et salade.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Iskender Köfte <span class="tag">Meilleure vente</span></span><span class="dots"></span><span class="p">CHF 27</span></div><p class="d">Boulettes de bœuf et d'agneau hachés, nappées de sauce tomate, yaourt « Süzme ».</p></div>
+            <div class="item"><div class="item-head"><span class="n">Taksim</span><span class="dots"></span><span class="p">CHF 24</span></div><p class="d">Émincé de veau façon shawarma, blé concassé, frites et petite salade. Pain lavash, sauce Ezme et légumes grillés.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Beyoğlu</span><span class="dots"></span><span class="p">CHF 34</span></div><p class="d">Brochette de gigot d'agneau marinée façon du chef, boulghour, frites et petite salade. Pain lavash, légumes grillés, sauce Ezme.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="specialites">
+      <div class="sec-grid">
+        <div>
+          <h2>Spécialités</h2>
+          <p class="note">Les recettes maison du chef.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Manti</span><span class="dots"></span><span class="p">CHF 22</span></div><p class="d">Raviolis orientaux farcis au bœuf haché, sauce yaourt à la menthe, parsemés de bœuf et d'agneau hachés, arrosés de beurre fondu.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Falafel</span><span class="dots"></span><span class="p">CHF 19.50</span></div><p class="d">Boulettes de pois chiches et légumes, houmous, sélection de mezzés, boulghour et frites.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Moussaka végétarienne</span><span class="dots"></span><span class="p">CHF 24</span></div><p class="d">Fines lamelles d'aubergines et de pommes de terre, sauce tomate maison, béchamel gratinée au four.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Karnıyarık</span><span class="dots"></span><span class="p">CHF 27</span></div><p class="d">Aubergine farcie de bœuf et d'agneau hachés, sauce tomate maison, boulghour, frites et crudités.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/service.jpg" alt="Une serveuse de l'Istanbul apporte une limonade maison"><figcaption>Limonade maison à la menthe</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="pides">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/mezzes.jpg" alt="Comptoir de mezzés frais"><figcaption>Quarante assortiments de mezzés</figcaption></figure>
+        <div>
+          <h2>Pides</h2>
+          <p class="note">La « pizza » turque, allongée et cuite au four.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Fromage</span><span class="dots"></span><span class="p">CHF 16</span></div><p class="d">Mozzarella, féta.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Légumes</span><span class="dots"></span><span class="p">CHF 18</span></div><p class="d">Mozzarella, féta, tomates, oignons, poivrons, courgettes et aubergines.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Börek végétarien</span><span class="dots"></span><span class="p">CHF 22</span></div><p class="d">Pide refermée sur elle-même, mozzarella, féta, tomates, poivrons, oignons, courgettes et aubergines.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Börek</span><span class="dots"></span><span class="p">CHF 24</span></div><p class="d">Pide refermée sur elle-même, bœuf et agneau hachés, mozzarella et féta.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="sec-grid">
+        <div>
+          <h2>Délices orientaux</h2>
+          <p class="note">Pâtisseries à la pistache, café turc pour finir.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Baklava</span><span class="dots"></span><span class="p">CHF 4.50</span></div><p class="d">Pâte feuilletée fourrée de pistaches, arrosée d'un sirop sucré au citron.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Katmer</span><span class="dots"></span><span class="p">CHF 11.50</span></div><p class="d">Feuilleté garni de crème et de pistaches, éclats de pistaches.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Künefe</span><span class="dots"></span><span class="p">CHF 12.50</span></div><p class="d">Fromage fondu entre deux couches de cheveux d'ange cuits au beurre (10 à 15 min de cuisson).</p></div>
+          </div>
+          <h2 id="boissons" style="margin-top:40px">Boissons</h2>
+          <p class="note">Et toute la carte des vins turcs sur place.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Café turc</span><span class="dots"></span><span class="p">CHF 4.80</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Limonade maison à la menthe</span><span class="dots"></span><span class="p">CHF 7</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Ayran</span><span class="dots"></span><span class="p">CHF 5.50</span></div></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/baklava.jpg" alt="Plateau de baklavas à la pistache"><figcaption>Baklava à la pistache</figcaption></figure>
+      </div>
+    </div>
+    <div class="wrap pdf"><a class="btn ghost" href="https://www.istanbul-grill.ch/wp-content/uploads/2022/07/Menu_Istanbul.pdf" target="_blank" rel="noopener">La carte complète en PDF</a></div>
+  </section>
+
+  <section class="adresses" id="adresses">
+    <div class="wrap">
+      <p class="label">Deux restaurants à Lausanne</p>
+      <h2>Au Flon jusqu'au bout de la nuit, à La Sallaz tous les jours.</h2>
+      <div class="adr-grid">
+        <div class="adr">
+          <h3>Esplanade du Flon</h3>
+          <p class="where">Rue des Côtes-de-Montbenon 20, 1003 Lausanne</p>
+          <table class="hours">
+            <tr><td>Dimanche – mercredi</td><td>08:00 – 24:00</td></tr>
+            <tr><td>Jeudi</td><td>08:00 – 01:00</td></tr>
+            <tr><td>Vendredi – samedi</td><td>08:00 – 02:00</td></tr>
+          </table>
+          <div class="actions">
+            <a class="btn" href="tel:+41213111493">021 311 14 93</a>
+            <a class="btn ghost" href="https://maps.google.com/?q=Istanbul+Grill,+Rue+des+C%C3%B4tes-de-Montbenon+20,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+          </div>
+        </div>
+        <div class="adr">
+          <h3>La Sallaz</h3>
+          <p class="where">Place de la Sallaz 3, 1010 Lausanne</p>
+          <table class="hours">
+            <tr><td>Lundi – dimanche</td><td>08:00 – 22:00</td></tr>
+            <tr><td>Restauration chaude</td><td>toute la journée</td></tr>
+          </table>
+          <div class="actions">
+            <a class="btn" href="tel:+41216530037">021 653 00 37</a>
+            <a class="btn ghost" href="https://maps.google.com/?q=Istanbul+Grill,+Place+de+la+Sallaz+3,+1010+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+          </div>
+        </div>
+      </div>
+      <div class="note-band">
+        <div>
+          <h3>La grande table, jusqu'à 25 personnes</h3>
+          <p>Au fond du restaurant du Flon, pour un anniversaire, une équipe, une famille. Réservez-la par téléphone ou à <a href="mailto:eat@istanbul-grill.ch">eat@istanbul-grill.ch</a>.</p>
+        </div>
+        <div>
+          <h3>Traiteur &amp; banquets</h3>
+          <p>Mezzés, grillades et pâtisseries pour vos événements. Demandes au <a href="tel:+41213125692">021 312 56 92</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="apropos" id="apropos">
+    <div class="wrap ap-grid">
+      <div>
+        <p class="label">Notre philosophie</p>
+        <h2>À l'Istanbul, c'est comme si vous étiez en Turquie.</h2>
+        <p>Situé en plein cœur de Lausanne, dans le quartier du Flon, l'Istanbul célèbre le mariage de l'Orient et de l'Occident. Nos plats aux saveurs épicées s'inspirent des traditions européennes tout en gardant leurs subtilités orientales&nbsp;: notre Manti, par exemple, des raviolis farcis au bœuf servis avec une sauce au yaourt parfumée à la menthe fraîche.</p>
+        <h3>Notre petit plus</h3>
+        <p>L'intérieur est pensé pour la chaleur et le plaisir d'être ensemble, deux valeurs très turques. On vient entre amis partager un cocktail, un repas ou une shisha autour de nos grandes tables.</p>
+        <h3>Frais, local &amp; savoureux</h3>
+        <p>Par souci d'écologie et de commerce équitable, nous travaillons avec les producteurs de la région. Des ingrédients locaux et de première fraîcheur, la condition de plats savoureux.</p>
+        <div class="stats">
+          <div class="stat"><b>24</b><span>plats à la carte</span></div>
+          <div class="stat"><b>12</b><span>cuisiniers toute la journée</span></div>
+          <div class="stat"><b>40</b><span>assortiments de mezzés</span></div>
+        </div>
+      </div>
+      <figure><img src="img/the.jpg" alt="Un thé turc servi dans son verre tulipe"></figure>
+    </div>
+  </section>
+
+  <section class="galerie">
+    <div class="wrap">
+      <p class="label">L'ambiance</p>
+      <div class="gal">
+        <img src="img/salle.jpg" alt="La salle du Flon">
+        <img src="img/cheers.jpg" alt="Trinquer au Shisha Lounge">
+        <img src="img/service.jpg" alt="Service en salle">
+        <img src="img/baklava.jpg" alt="Baklavas">
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <h2>On vous attend, au Flon ou à La Sallaz.</h2>
+      <div class="ct-grid">
+        <div>
+          <p><a class="big" href="tel:+41213111493">021 311 14 93</a></p>
+          <p>Réservations Flon · <a href="mailto:eat@istanbul-grill.ch">eat@istanbul-grill.ch</a></p>
+          <p><a class="big" href="tel:+41216530037">021 653 00 37</a></p>
+          <p>Réservations La Sallaz</p>
+        </div>
+        <div>
+          <p class="label">Adresses</p>
+          <p>Rue des Côtes-de-Montbenon 20<br>1003 Lausanne</p>
+          <p>Place de la Sallaz 3<br>1010 Lausanne</p>
+        </div>
+        <div>
+          <p class="label">Suivez-nous</p>
+          <div class="soc">
+            <a href="https://www.instagram.com/istanbulgrillch/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/Istanbul-Grill-More-1446156792291733/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="img/logo-blanc.png" alt="Istanbul grill & more">
+    <p>© Istanbul, grill &amp; more · Lausanne</p>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Istanbul · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
