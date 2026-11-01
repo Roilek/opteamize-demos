@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Thaï Orchidée · Cuisine thaïlandaise &amp; sushi bar · Flon, Lausanne</title>
+<meta name="description" content="Thaï Orchidée, au cœur du Flon à Lausanne depuis 2005 : cuisine thaïlandaise authentique, sushi bar, desserts et vins. Ouvert tous les jours 11h30–14h30 et 17h30–23h. Rue du Port-Franc 16. 021 312 52 03.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Mukta+Mahee:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#17120f; --bg-2:#201915; --bg-3:#2a221c; --line:rgba(255,255,255,.1); --ink:#f3ece3; --muted:#b2a697;
+  --orchid:#d85a9c; --orchid-2:#f08cc0; --gold:#d9a441; --teak:#6b4a2b; --white:#fff;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Mukta Mahee",Inter,system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:500;line-height:1.05}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--orchid-2);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:999px;background:var(--orchid);color:#fff;font-weight:500;text-decoration:none;border:1px solid var(--orchid);font-size:.92rem;letter-spacing:.04em;transition:.2s}
+.btn:hover{background:#c24a8a;border-color:#c24a8a}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center;font-weight:400}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(23,18,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand img{height:54px;width:auto}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding-bottom:3px;border-bottom:1px solid transparent}
+.menu a:hover{border-bottom-color:var(--orchid-2)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:#fff}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
+
+.hero{position:relative;isolation:isolate;min-height:min(86vh,760px);display:grid;align-items:end;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(23,18,15,.2) 0%,rgba(23,18,15,.35) 45%,rgba(23,18,15,.92) 100%)}
+.hero .wrap{padding:120px 0 60px}
+.hero h1{font-size:clamp(2.8rem,6vw,5.2rem);max-width:14ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{font-style:italic;color:var(--orchid-2)}
+.hero .lead{font-size:1.12rem;max-width:54ch;margin:18px 0 0;color:#e2d8cb}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:.93rem}
+.hero .quick b{display:block;font-weight:500;color:var(--gold);font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:3px}
+
+.deux{padding:70px 0 10px}
+.deux-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.d{position:relative;border-radius:18px;overflow:hidden;min-height:380px;display:grid;align-items:end;isolation:isolate;text-decoration:none}
+.d img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.d:hover img{transform:scale(1.04)}
+.d::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(23,18,15,.92) 100%)}
+.d div{padding:28px}
+.d h2{font-size:2.2rem;margin:4px 0 8px}
+.d p{margin:0;color:#d7ccbd;max-width:40ch}
+.d span{display:inline-block;margin-top:14px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orchid-2)}
+
+.histoire{padding:80px 0}
+.h-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.histoire h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 18px}
+.histoire p{color:var(--muted);margin:0 0 14px}
+.histoire .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.histoire .pics img{border-radius:14px;aspect-ratio:3/4;object-fit:cover}
+.histoire .pics img:nth-child(2){margin-top:40px}
+.stats{display:flex;gap:34px;margin-top:22px;flex-wrap:wrap}
+.stats b{display:block;font-family:var(--serif);font-size:2.4rem;font-weight:500;color:var(--gold);line-height:1}
+.stats span{font-size:.82rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+
+.carte{padding:40px 0 70px}
+.carte-head{text-align:center;max-width:60ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2.2rem,4vw,3.4rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:78px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;padding:9px 15px;border-radius:999px;border:1px solid var(--line)}
+.sec-nav a:hover{border-color:var(--orchid)}
+.section{padding:46px 0;border-bottom:1px solid var(--line);scroll-margin-top:140px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:320px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-family:var(--serif);font-size:1.1rem}
+.group{margin-top:22px}
+.group h3{font-family:var(--sans);font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.items.one{grid-template-columns:1fr}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-family:var(--serif);font-size:1.12rem;font-weight:500;color:#fff}
+.item-head .dots{flex:1;border-bottom:1px dotted rgba(255,255,255,.3);transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-size:.86rem;color:var(--orchid-2);font-weight:500}
+.item .d2{margin:2px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+.sec-photo{position:sticky;top:140px}
+.sec-photo img{aspect-ratio:4/5;object-fit:cover;border-radius:14px;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-family:var(--serif);font-size:1rem;color:var(--muted)}
+.plateaux{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+.pl{background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.pl .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pl .t b{font-family:var(--serif);font-size:1.25rem;font-weight:500}
+.pl .t span{color:var(--orchid-2);font-weight:500}
+.pl p{margin:6px 0 0;color:var(--muted);font-size:.88rem;line-height:1.45}
+
+.galerie{padding:0 0 70px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{aspect-ratio:1;object-fit:cover;border-radius:12px}
+
+.infos{background:var(--bg-2);border-top:1px solid var(--line);padding:80px 0}
+.infos h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--sans);font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;color:#fff}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--line)}
+.info .big{font-family:var(--serif);font-size:1.8rem;color:#fff}
+.info .tip{font-size:.9rem;color:var(--muted);margin-top:10px}
+
+footer{background:#0f0b09;padding:34px 0 28px;font-size:.88rem;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot img{height:44px}
+.foot .soc{display:flex;gap:18px}
+.foot .soc a{text-decoration:none;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;color:#fff}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .deux-grid,.h-grid{grid-template-columns:1fr;gap:30px}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .plateaux{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:66px}
+  .brand img{height:44px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:66px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .deux{padding:40px 0 0}
+  .d{min-height:300px}
+  .histoire,.infos{padding:46px 0}
+  .carte{padding:30px 0 40px}
+  .galerie{padding:0 0 46px}
+  .histoire .pics img:nth-child(2){margin-top:22px}
+  .sec-nav{top:66px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:124px}
+  .items{grid-template-columns:1fr}
+  .plateaux{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .gal{gap:8px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.d img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Thaï Orchidée, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Thaï Orchidée, accueil"><img src="img/logo.png" alt="Thaï Orchidée"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#thai">Cuisine thaï</a></li>
+      <li><a href="#sushi">Sushi bar</a></li>
+      <li><a href="#desserts">Desserts</a></li>
+      <li><a href="#vins">Vins</a></li>
+      <li><a href="#histoire">Le restaurant</a></li>
+      <li><a href="#infos">Réserver</a></li>
+    </ul>
+    <a class="btn" href="https://bookings.zenchef.com/results?rid=374381&pid=1001" target="_blank" rel="noopener">Réserver une table</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/hero.jpg" alt="Curry thaï servi au Thaï Orchidée" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Flon · Lausanne · depuis 2005</p>
+      <h1>Cuisine thaïlandaise <em>&amp; sushi bar</em>.</h1>
+      <p class="lead">Au cœur du Flon, dans un décor de bois précieux sculpté à la main : les currys, sautés et marmites de la Thaïlande d'un côté, les sushis de nos chefs de l'autre. Authentique et généreux, à midi comme le soir, sur place ou à l'emporter.</p>
+      <div class="actions">
+        <a class="btn" href="https://bookings.zenchef.com/results?rid=374381&pid=1001" target="_blank" rel="noopener">Réserver en ligne</a>
+        <a class="btn ghost" href="tel:+41213125203">021 312 52 03</a>
+      </div>
+      <div class="quick">
+        <div><b>Tous les jours</b>11h30 – 14h30 · 17h30 – 23h</div>
+        <div><b>Adresse</b>Rue du Port-Franc 16, 1003 Lausanne</div>
+        <div><b>À côté</b>Pathé Flon, métro M2</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="deux">
+    <div class="wrap deux-grid">
+      <a class="d" href="#thai"><img src="img/pad-thai.jpg" alt="Pad thaï aux crevettes"><div><p class="label">La carte</p><h2>Cuisine thaïlandaise</h2><p>Currys rouge, vert ou panang, sautés au basilic thaï, plats sur ardoise au poivre noir, pad thaï, coin végétarien au tofu et seitan.</p><span>Voir la carte thaï →</span></div></a>
+      <a class="d" href="#sushi"><img src="img/bateau.jpg" alt="Bateau de sushis"><div><p class="label">Sushi bar</p><h2>Makis, nigiris &amp; rolls</h2><p>Futomaki, temaki, sashimi, nos « Flontastiques rolls » et des plateaux dégustation de 7 à 44 pièces.</p><span>Voir la carte sushi →</span></div></a>
+    </div>
+  </section>
+
+  <section class="histoire" id="histoire">
+    <div class="wrap h-grid">
+      <div>
+        <p class="label">Notre histoire</p>
+        <h2>Le rendez-vous thaï et japonais des Lausannois.</h2>
+        <p>Ouvert en 2005, le Thaï Orchidée est désormais le lieu de rendez-vous de celles et ceux qui désirent manger thaïlandais ou japonais à Lausanne. Au cœur du Flon, le restaurant côtoie le cinéma Pathé, le King Size Bar et le Mad.</p>
+        <p>Avec son décor de bois précieux sculpté à la main, il offre une ambiance romantique et chic. La cuisine thaïlandaise, véritable bijou aromatique de l'Asie, est réputée pour ses épices colorées et ses produits frais. Nos chefs confectionnent aussi des sushis, perles des océans, avec des produits de première qualité.</p>
+        <p>Plus qu'un restaurant, le Thaï Orchidée est un prétexte à la découverte.</p>
+        <div class="stats"><div><b>2005</b><span>Ouverture</span></div><div><b>7/7</b><span>Midi et soir</span></div><div><b>2</b><span>Cuisines, une table</span></div></div>
+      </div>
+      <div class="pics">
+        <img src="img/table.jpg" alt="Table thaïe dressée avec pad thaï et cocktail">
+        <img src="img/brochettes.jpg" alt="Brochettes de poulet satay">
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">Nos cartes</p>
+        <h2>Deux cuisines, une seule table.</h2>
+        <p>Notre chef thaï revisite les plats traditionnels avec une touche épicée et audacieuse ; notre chef sushi compose ses plateaux au comptoir.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#thai">Entrées thaï</a><a href="#plats">Plats thaï</a><a href="#vege">Végétarien</a><a href="#sushi">Sushi</a><a href="#plateaux">Plateaux</a><a href="#desserts">Desserts</a><a href="#vins">Vins</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="thai">
+      <div class="sec-grid">
+        <div>
+          <h2>Entrées thaï</h2>
+          <p class="note">Potages, croustillants, salades et brochettes.</p>
+          <div class="group"><h3>Potages</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Tom yum gung</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Potage épicé aux crevettes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Potage épicé à la citronnelle</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Bœuf, poulet ou fruits de mer.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Potage épicé au lait de coco</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Poulet ou crevettes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Miso shiru</span><span class="dots"></span><span class="p">10.–</span></div><p class="d2">Bouillon avec tofu et algues.</p></div>
+          </div></div>
+          <div class="group"><h3>Les croustillants</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Rouleaux de printemps aux légumes (2)</span><span class="dots"></span><span class="p">9.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Crevettes croustillantes (4)</span><span class="dots"></span><span class="p">9.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Raviolis frits au poulet (5)</span><span class="dots"></span><span class="p">9.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Samosas au poulet et curry (5)</span><span class="dots"></span><span class="p">9.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Raviolis grillés au poulet (3)</span><span class="dots"></span><span class="p">10.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Nems au poulet, feuilles de menthe (3)</span><span class="dots"></span><span class="p">11.–</span></div></div>
+          </div></div>
+          <div class="group"><h3>Salades &amp; brochettes</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Som tam</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Salade de papaye verte.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Salade de crevettes à la citronnelle</span><span class="dots"></span><span class="p">13.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Salade de bœuf à la citronnelle</span><span class="dots"></span><span class="p">13.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Wakame sarada</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Salade d'algues.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Edamame</span><span class="dots"></span><span class="p">7.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Brochettes de poulet, sauce cacahuètes (3)</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Brochettes de bœuf, sauce saté (3)</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Brochettes de crevettes, citronnelle et limette (3)</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">L'assortiment thaï</span><span class="dots"></span><span class="p">15.–</span></div><p class="d2">Brochette de poulet satay, rouleau de printemps, crevette tempura, ravioli frit, samosa, coleslaw thaï.</p></div>
+          </div></div>
+        </div>
+        <figure class="sec-photo"><img src="img/brochettes.jpg" alt="Brochettes de poulet grillées"><figcaption>Brochettes satay, sauce cacahuètes.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="plats">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/pad-thai.jpg" alt="Pad thaï aux crevettes"><figcaption>Le pad thaï, l'incontournable.</figcaption></figure>
+        <div>
+          <h2>Plats thaï</h2>
+          <p class="note">Poulet 27.– · bœuf 29.– · crevettes 32–34.– · canard 33–34.– Riz jasmin en supplément.</p>
+          <div class="group"><h3>Currys &amp; sautés</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Curry rouge, vert ou panang</span><span class="dots"></span><span class="p">27 / 29 / 33 / 33</span></div><p class="d2">Poulet, bœuf, crevettes ou canard.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sauté au basilic thaï</span><span class="dots"></span><span class="p">27 / 29 / 32</span></div><p class="d2">Poulet, bœuf ou crevettes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sauté à l'ail et au poivre</span><span class="dots"></span><span class="p">27 / 29 / 32</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Sauté aux noix de cajou</span><span class="dots"></span><span class="p">27 / 29 / 32 / 33</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Sauce satay</span><span class="dots"></span><span class="p">27 / 29 / 32 / 33</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Marmite à la sauce aux piments thaï</span><span class="dots"></span><span class="p">27 / 29 / 32 / 33</span></div></div>
+          </div></div>
+          <div class="group"><h3>Sur ardoise &amp; aigre-doux</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Sur ardoise au poivre noir</span><span class="dots"></span><span class="p">29 / 34</span></div><p class="d2">Poulet 29.–, bœuf, crevettes ou magret de canard 34.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Croustilles de poulet aigre-doux</span><span class="dots"></span><span class="p">27.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Porc croustillant aigre-doux aux ananas</span><span class="dots"></span><span class="p">28.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Bœuf croustillant</span><span class="dots"></span><span class="p">33.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Crevettes croustillantes, sauce aux ananas</span><span class="dots"></span><span class="p">30.–</span></div></div>
+          </div></div>
+          <div class="group"><h3>Les incontournables</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Pad thaï</span><span class="dots"></span><span class="p">25.–</span></div><p class="d2">Poulet, bœuf, crevettes ou tofu.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Nouilles sautées</span><span class="dots"></span><span class="p">25.–</span></div><p class="d2">Poulet, bœuf, crevettes ou tofu.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Riz sauté</span><span class="dots"></span><span class="p">25.–</span></div><p class="d2">Poulet, bœuf, crevettes ou tofu.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Bento du chef</span><span class="dots"></span><span class="p">32.–</span></div><p class="d2">Poulet ou bœuf.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Soupe de nouilles du chef</span><span class="dots"></span><span class="p">26.–</span></div><p class="d2">Nouilles de riz, bouillon de bœuf, fines tranches d'entrecôte.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Bateau sushi</span><span class="dots"></span><span class="p">32.–</span></div><p class="d2">Assortiment de sushis avec salade d'algues.</p></div>
+          </div></div>
+          <div class="group"><h3>Accompagnements</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Riz parfumé au jasmin</span><span class="dots"></span><span class="p">4.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Riz sauté au basilic thaï</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Riz curcuma et ananas</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Nouilles natures</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Liserons d'eau sautés (kang kong)</span><span class="dots"></span><span class="p">18.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Légumes de saison sautés</span><span class="dots"></span><span class="p">20.–</span></div></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="vege">
+      <div class="sec-grid">
+        <div>
+          <h2>Le coin végétarien</h2>
+          <p class="note">Tofu ou seitan, les mêmes sauces que la carte.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Tofu ou seitan au curry rouge, vert ou panang</span><span class="dots"></span><span class="p">27.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Tofu au basilic thaï</span><span class="dots"></span><span class="p">28.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Seitan au basilic thaï</span><span class="dots"></span><span class="p">29.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Marmite de tofu ou seitan, sauce piment thaï</span><span class="dots"></span><span class="p">29.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Croustille de seitan aigre-doux</span><span class="dots"></span><span class="p">24.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Tofu frit aux légumes</span><span class="dots"></span><span class="p">24.–</span></div></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/the.jpg" alt="Théière de thé oolong"><figcaption>Thé oolong pour accompagner.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="sushi">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/sushi.jpg" alt="Nigiris et makis"><figcaption>Au comptoir du sushi bar.</figcaption></figure>
+        <div>
+          <h2>Sushi bar</h2>
+          <p class="note">Thon rouge, saumon, loup de mer, anguille, poulpe, seiche.</p>
+          <div class="group"><h3>Futomaki (2 pces) · 9.–</h3><div class="items one">
+            <div class="item"><p class="d2"><b style="color:#fff;font-weight:500">Rainbow</b> crabe, avocat, concombre, œufs, œufs de crevettes · <b style="color:#fff;font-weight:500">California</b> saumon, avocat, persil · <b style="color:#fff;font-weight:500">Sirogoma</b> thon, avocat, sésame blanc · <b style="color:#fff;font-weight:500">Kigiroma</b> thon, avocat, sésame noir · <b style="color:#fff;font-weight:500">Auori</b> crabe, avocat, œufs de crevettes.</p></div>
+          </div></div>
+          <div class="group"><h3>Maki (6 pces)</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Thon rouge · saumon · crabe-mayonnaise</span><span class="dots"></span><span class="p">11.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Radis japonais · crabe surimi · concombre · avocat</span><span class="dots"></span><span class="p">9.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Flonaki</span><span class="dots"></span><span class="p">13.–</span></div><p class="d2">Crabe-mayo, œufs de crevettes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Temaki thon rouge, California ou saumon</span><span class="dots"></span><span class="p">11.–</span></div></div>
+          </div></div>
+          <div class="group"><h3>Nigiri (2 pces) &amp; sashimi (5 pces)</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Œufs de saumon · œufs de crevettes</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Saumon · thon rouge · loup de mer · anguille</span><span class="dots"></span><span class="p">11.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Crevettes cuites</span><span class="dots"></span><span class="p">9.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Poulpe · seiche · crabe surimi · omelette</span><span class="dots"></span><span class="p">8.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Sashimi thon rouge, loup de mer, poulpe, anguille (4)</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Sashimi seiche</span><span class="dots"></span><span class="p">11.–</span></div></div>
+          </div></div>
+          <div class="group"><h3>Flontastiques rolls</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Dragon roll</span><span class="dots"></span><span class="p">21.–</span></div><p class="d2">Avocat et concombre enrobés de saumon, thon rouge et crevette cuite.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Crispy ebi roll</span><span class="dots"></span><span class="p">18.–</span></div><p class="d2">Crevette frite, avocat, œufs de crevette.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Crab roll</span><span class="dots"></span><span class="p">18.–</span></div><p class="d2">Crabe-mayo, sésame noir et blanc, algues.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mango roll</span><span class="dots"></span><span class="p">18.–</span></div><p class="d2">Saumon enrobé de mangue.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Unagi roll</span><span class="dots"></span><span class="p">18.–</span></div><p class="d2">Concombre enrobé d'anguille.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Avocado roll</span><span class="dots"></span><span class="p">18.–</span></div><p class="d2">Crevette frite, avocat, sésame noir.</p></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="plateaux">
+      <h2>Plateaux dégustation</h2>
+      <p class="note">À partager, ou pas.</p>
+      <div class="plateaux">
+        <div class="pl"><div class="t"><b>Sensaisa · 8 pces</b><span>28.–</span></div><p>2 nigiri saumon, 8 maki crevette croustillante et avocat aux œufs de crevettes.</p></div>
+        <div class="pl"><div class="t"><b>Kietsu · 7 pces</b><span>28.–</span></div><p>2 nigiri saumon, 2 nigiri anguille, 3 maki au crabe.</p></div>
+        <div class="pl"><div class="t"><b>Bi sashimi · 15 pces</b><span>29.–</span></div><p>5 sashimi thon rouge, 5 saumon, 5 seiche.</p></div>
+        <div class="pl"><div class="t"><b>Ai · 7 pces</b><span>32.–</span></div><p>Nigiri saumon, loup de mer, thon rouge, crevette, gunkan œufs de saumon, 2 makis crabe-avocat.</p></div>
+        <div class="pl"><div class="t"><b>Geisha · 30 pces</b><span>75.–</span></div><p>12 maki, 10 nigiri, 4 futomaki, 4 maki rolls du chef.</p></div>
+        <div class="pl"><div class="t"><b>Samouraï · 30 pces</b><span>77.–</span></div><p>12 maki, 8 nigiri, 2 futomaki, 8 Flontastiques rolls du chef.</p></div>
+        <div class="pl"><div class="t"><b>Yokozuna · 44 pces</b><span>128.–</span></div><p>12 nigiri, 18 maki, 8 futomaki, 6 maki rolls du chef.</p></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="sec-grid">
+        <div>
+          <h2>Desserts</h2>
+          <p class="note">Spécialités thaïes, beignets et coupes glacées.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Mango sticky rice</span><span class="dots"></span><span class="p">15.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Kanom yok manee</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Beignets de pommes, banane ou ananas</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Avec glace vanille ou coco.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Banane flambée</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Spécial thaï</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Glaces mangue et coco.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sorbet royal</span><span class="dots"></span><span class="p">15.–</span></div><p class="d2">Mangue, citron et passion avec vodka.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Coupe flontastique</span><span class="dots"></span><span class="p">13.–</span></div><p class="d2">Glace matcha et vanille.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Café gourmand</span><span class="dots"></span><span class="p">15.–</span></div><p class="d2">Quatre minis desserts avec café ou thé.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Trio de mochis glacés</span><span class="dots"></span><span class="p">12.–</span></div><p class="d2">Thé vert, vanille ou mangue.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Boule de glace</span><span class="dots"></span><span class="p">4.–</span></div><p class="d2">Chocolat, vanille, coco, caramel, citron, orange, mangue, passion. Thé vert 6.–</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/mango-sticky.jpg" alt="Mango sticky rice"><figcaption>Mango sticky rice, riz gluant au lait de coco.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="vins">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/vins.jpg" alt="Bouchons de vin"><figcaption>Vins de la région et du monde.</figcaption></figure>
+        <div>
+          <h2>Vins</h2>
+          <p class="note">Sélectionnés pour s'accorder à nos cuisines. Bouteilles 75 cl, pots 5 dl et verres 1 dl.</p>
+          <div class="group"><h3>Blancs</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Epesses Péché Mignon, Lavaux AOC</span><span class="dots"></span><span class="p">52.–</span></div><p class="d2">Pot 28.– · verre 7.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Yvorne Clos de la George, Chablais AOC</span><span class="dots"></span><span class="p">58.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Petite Arvine, Valais AOC</span><span class="dots"></span><span class="p">55.–</span></div><p class="d2">Pot 36.– · verre 8.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chardonnay La Dîme, Genève AOC</span><span class="dots"></span><span class="p">52.–</span></div><p class="d2">Pot 28.– · verre 7.–</p></div>
+          </div></div>
+          <div class="group"><h3>Rouges</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Gamaret-Garanoir, Château de Vullierens</span><span class="dots"></span><span class="p">48.–</span></div><p class="d2">Grand cru La Côte AOC · pot 28.– · verre 7.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Cornalin, Humagne, Syrah du Valais</span><span class="dots"></span><span class="p">45 – 54.–</span></div><p class="d2">Les Félines · pot 34.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Saint-Émilion AOC, Château Austerlitz</span><span class="dots"></span><span class="p">60.–</span></div><p class="d2">Pot 36.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Primitivo di Manduria · Malbec Mendoza · Ribera del Duero</span><span class="dots"></span><span class="p">45 – 52.–</span></div></div>
+          </div></div>
+          <div class="group"><h3>Rosés</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Œil-de-Perdrix, Neuchâtel AOC</span><span class="dots"></span><span class="p">50.–</span></div><p class="d2">Pot 32.– · verre 7.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Rosé de Provence L'Olival</span><span class="dots"></span><span class="p">40.–</span></div><p class="d2">Pot 27.– · verre 6.–</p></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galerie">
+    <div class="wrap gal">
+      <img src="img/table.jpg" alt="Table thaïe">
+      <img src="img/bateau.jpg" alt="Bateau de sushis">
+      <img src="img/litchis.jpg" alt="Litchis">
+      <img src="img/reserve.jpg" alt="Table réservée">
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Réservation &amp; accès</p>
+      <h2>Au cœur du Flon.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Tous les jours, midi</td><td>11:30 – 14:30</td></tr>
+            <tr><td>Tous les jours, soir</td><td>17:30 – 23:00</td></tr>
+          </table>
+          <p class="tip">Toute la carte est disponible à l'emporter.</p>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Thaï Orchidée<br>Rue du Port-Franc 16<br>1003 Lausanne</p>
+          <p class="tip">Quartier du Flon, à côté du cinéma Pathé. Métro M1 et M2, arrêt Lausanne-Flon.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Thaï+Orchidée,+Rue+du+Port-Franc+16,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41213125203">021 312 52 03</a></p>
+          <p><a class="plain" href="mailto:info@thaiorchideelausanne.ch">info@thaiorchideelausanne.ch</a></p>
+          <a class="btn" href="https://bookings.zenchef.com/results?rid=374381&pid=1001" target="_blank" rel="noopener">Réserver en ligne</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="img/logo.png" alt="Thaï Orchidée">
+    <div class="soc">
+      <a href="https://www.instagram.com/thaiorchideelausanne" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/thaiorchideelausannee" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Thaï Orchidée · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
