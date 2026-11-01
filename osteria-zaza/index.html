@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Osteria Zaza · Cucina di un'osteria moderna · Champel, Genève</title>
+<meta name="description" content="Osteria Zaza, avenue de Champel 45 à Genève : pâtes fraîches maison, pizzas napolitaines, salumeria, dolci du pâtissier et aperitivi. Ouvert du mardi au samedi, midi et soir.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<style>
+:root{
+  --indigo:#331868; --indigo-2:#4a2a8f; --navy:#101a3a; --paper:#fbfaf5; --paper-2:#f3f0e8;
+  --ink:#331868; --muted:#6a5a8a; --rule:rgba(51,24,104,.18); --white:#fff;
+  --serif:"Times New Roman",Times,"Liberation Serif",Georgia,serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--serif);font-size:17px;line-height:1.45;color:var(--ink);background:var(--paper)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:normal;margin:0}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.eyebrow{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border:1px solid var(--indigo);border-radius:999px;text-decoration:none;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;background:transparent;transition:.2s}
+.btn:hover{background:var(--indigo);color:#fff}
+.btn.solid{background:var(--indigo);color:#fff}
+.btn.solid:hover{background:var(--indigo-2)}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* bandeau démo */
+.demo-banner{background:#1A1A1A;color:#fff;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#F5C400;font-weight:600;text-decoration:none}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand img{height:50px;width:auto}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase}
+.menu a:hover{font-style:italic}
+.nav .btn{padding:10px 18px}
+.burger{display:none;background:none;border:1px solid var(--rule);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--indigo)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
+
+/* hero */
+.hero{padding:64px 0 54px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.6vw,4rem);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.hero h1 em{font-style:italic}
+.hero .lead{font-size:1.15rem;max-width:46ch;margin:22px 0 0;color:var(--muted);font-style:italic}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;padding-top:22px;border-top:1px solid var(--rule);font-size:.95rem}
+.hero .quick strong{display:block;font-weight:normal;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.hero figure{margin:0;position:relative}
+.hero figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero figcaption{position:absolute;left:18px;bottom:18px;background:var(--paper);padding:8px 14px;font-style:italic;font-size:.95rem}
+
+/* intro */
+.intro{background:var(--white);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:64px 0}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.intro blockquote{margin:0;font-size:clamp(1.35rem,2.2vw,1.8rem);line-height:1.35;font-style:italic}
+.intro blockquote cite{display:block;margin-top:14px;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:var(--muted)}
+.intro .fr{margin:26px 0 0;color:var(--muted);max-width:52ch}
+.intro .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.intro .pair img{aspect-ratio:3/4;object-fit:cover}
+.intro .pair img:last-child{margin-top:40px}
+
+/* carte */
+.carte{padding:70px 0 20px}
+.carte-head{text-align:center;max-width:60ch;margin:0 auto 20px}
+.carte-head h2{font-size:clamp(2rem,3.6vw,3rem);line-height:1.1}
+.carte-head p{color:var(--muted);font-style:italic}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px 0 10px;position:sticky;top:78px;z-index:10;background:var(--paper);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--white)}
+.sec-nav a:hover{border-color:var(--indigo)}
+.section{padding:54px 0;border-bottom:1px solid var(--rule);scroll-margin-top:150px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:340px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(1.7rem,2.8vw,2.3rem);line-height:1.1;margin-bottom:6px}
+.section .note{margin:0 0 22px;color:var(--muted);font-style:italic}
+.group{margin-top:26px}
+.group h3{font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:14px 36px}
+.items.one{grid-template-columns:1fr}
+.item{break-inside:avoid}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-size:1.06rem}
+.item-head .dots{flex:1;border-bottom:1px dotted var(--rule);transform:translateY(-5px)}
+.item-head .p{white-space:nowrap}
+.item .d{margin:2px 0 0;color:var(--muted);font-style:italic;font-size:.95rem;line-height:1.35}
+.sec-photo{position:sticky;top:150px}
+.sec-photo img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-size:.9rem;color:var(--muted)}
+
+/* galerie */
+.galerie{background:var(--navy);color:#fff;padding:60px 0}
+.galerie .eyebrow{color:rgba(255,255,255,.65)}
+.galerie h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:8px 0 26px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.galerie .social{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.galerie .social a{color:#fff;border-color:rgba(255,255,255,.5)}
+.galerie .social a:hover{background:#fff;color:var(--navy)}
+
+/* infos */
+.infos{padding:70px 0}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.infos h2{font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:34px}
+.info h3{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap}
+.hours .closed{color:var(--muted);font-style:italic}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--rule)}
+.privat{margin-top:50px;background:var(--white);border:1px solid var(--rule);padding:30px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.privat h3{font-size:1.4rem;margin-bottom:6px}
+.privat p{margin:0;color:var(--muted);font-style:italic}
+
+footer{background:var(--indigo);color:#fff;padding:44px 0 30px}
+.foot{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;align-items:start}
+.foot img{height:54px;filter:brightness(0) invert(1)}
+.foot p{margin:4px 0;font-size:.95rem;color:rgba(255,255,255,.85)}
+.foot a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+.foot .ico{display:flex;gap:16px;margin-top:8px}
+.foot .ico svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.6}
+.credit{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.85rem;color:rgba(255,255,255,.7);text-align:center}
+.credit a{border-bottom-color:transparent;color:#F5C400}
+
+@media (max-width:960px){
+  .hero-grid,.intro-grid{grid-template-columns:1fr;gap:34px}
+  .hero figure{order:-1}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static;max-width:460px}
+  .infos-grid{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .foot{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:68px}
+  .brand img{height:42px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--rule);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border-top:1px solid var(--rule)}
+  .hero{padding:26px 0 40px}
+  .hero figure img{aspect-ratio:4/4.4}
+  .hero .quick{gap:16px 26px}
+  .intro{padding:44px 0}
+  .intro .pair img:last-child{margin-top:24px}
+  .carte{padding:50px 0 10px}
+  .sec-nav{top:68px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:40px 0;scroll-margin-top:134px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;max-width:none;margin-top:26px}
+  .sec-photo img{aspect-ratio:4/3}
+  .infos-grid{grid-template-columns:1fr;gap:30px}
+  .privat{grid-template-columns:1fr}
+  .gal{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Osteria Zaza, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Osteria Zaza, accueil"><img src="img/logo.svg" alt="Osteria Zaza"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#aperitivi">Aperitivi</a></li>
+      <li><a href="#antipasti">Antipasti</a></li>
+      <li><a href="#salumeria">Salumeria</a></li>
+      <li><a href="#primi">Primi &amp; Secondi</a></li>
+      <li><a href="#pizze">Pizze</a></li>
+      <li><a href="#dolci">Dolci</a></li>
+      <li><a href="#infos">Infos</a></li>
+    </ul>
+    <a class="btn" href="tel:+41223473133"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Champel · Genève</p>
+        <h1>Cucina di un'osteria <em>moderna</em>.</h1>
+        <p class="lead">Pâtes fraîches faites maison, pizzas napolitaines, salumeria choisie et dolci du pâtissier. Une trattoria italienne, chic et accessible, au cœur de Champel.</p>
+        <div class="actions">
+          <a class="btn solid" href="tel:+41223473133">Réserver · 022 347 31 33</a>
+          <a class="btn" href="#carte">Voir la carte</a>
+        </div>
+        <div class="quick">
+          <div><strong>Horaires</strong>Mardi – samedi<br>11:45–14:30 · 18:30–23:00</div>
+          <div><strong>Adresse</strong>Avenue de Champel 45<br>1206 Genève</div>
+          <div><strong>Fermé</strong>Dimanche et lundi</div>
+        </div>
+      </div>
+      <figure>
+        <img src="img/pizza-spritz.jpg" alt="Pizza au jambon de Parme et spritz sur une table en bois de l'Osteria Zaza" fetchpriority="high">
+        <figcaption>24'000 Baci &amp; Spritz Aperol</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="wrap intro-grid">
+      <div>
+        <blockquote>
+          « Frutto di antiche tradizioni italiane di varie regioni, la nostra cucina vi riporterà alla mente il profumo e il sapore della vostra infanzia. A volte è sufficiente un odore per farvi tornare indietro negli anni. »
+          <cite>Osteria Zaza</cite>
+        </blockquote>
+        <p class="fr">Héritière des traditions de plusieurs régions d'Italie, notre cuisine réveille les souvenirs d'enfance&nbsp;: un parfum, une saveur, et l'on remonte le temps. Ce sont ces émotions qui deviennent nos nouveaux plats.</p>
+      </div>
+      <div class="pair">
+        <img src="img/pasta-mains.jpg" alt="Les mains du chef étalent une pâte fraîche maison">
+        <img src="img/pappardelle.jpg" alt="Pappardelle fraîches tout juste découpées">
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="eyebrow">La carte</p>
+        <h2>Dall'aperitivo al dolce.</h2>
+        <p>Prix en francs suisses, service compris. Nos focacce sont faites maison&nbsp;: n'hésitez pas à nous faire part de vos envies.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#aperitivi">Aperitivi</a><a href="#antipasti">Antipasti</a><a href="#salumeria">Salumeria e Latteria</a><a href="#primi">Primi &amp; Secondi</a><a href="#pizze">Pizze</a><a href="#dolci">Dolci</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="aperitivi">
+      <div class="sec-grid">
+        <div>
+          <h2>Aperitivi</h2>
+          <p class="note">Les cocktails de Marco, à l'italienne.</p>
+          <div class="group"><h3>Spritz</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Spritz Aperol</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Aperol, prosecco, soda</p></div>
+              <div class="item"><div class="item-head"><span class="n">Spritz Campari</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Campari, prosecco, soda</p></div>
+              <div class="item"><div class="item-head"><span class="n">Spritz Hugo</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Fleur de sureau, prosecco, soda</p></div>
+              <div class="item"><div class="item-head"><span class="n">Spritz Amaretto</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Amaretto bio, prosecco, jus de citron, soda et sirop à la pêche</p></div>
+              <div class="item"><div class="item-head"><span class="n">Spritz Vespillo</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Crème de cassis, prosecco, framboise, gazzosa</p></div>
+            </div>
+          </div>
+          <div class="group"><h3>Cocktails</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Negroni</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Gin Hendrick's, vermouth rouge, Campari</p></div>
+              <div class="item"><div class="item-head"><span class="n">Negroni Sbagliato</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Prosecco, vermouth rouge, Campari</p></div>
+              <div class="item"><div class="item-head"><span class="n">Espresso Martini</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Vodka, liqueur de café, espresso</p></div>
+              <div class="item"><div class="item-head"><span class="n">Amaretto Sour</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Amaretto, jus de citron, blanc d'œuf</p></div>
+            </div>
+          </div>
+          <div class="group"><h3>Senza alcool</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Spritz Free</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Sanbitter, jus d'orange frais, tonic</p></div>
+              <div class="item"><div class="item-head"><span class="n">Spritz Lady</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Jus de pamplemousse rose, basilic, ginger ale, lime et sucre brun</p></div>
+            </div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/cocktail.jpg" alt="Un cocktail servi devant le rideau de velours bleu"><figcaption>Devant le rideau de velours, l'heure de l'aperitivo.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="antipasti">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/arancini.jpg" alt="Arancini siciliens servis dans un panier de friture"><figcaption>Arancini siciliani mignon</figcaption></figure>
+        <div>
+          <h2>Antipasti</h2>
+          <p class="note">À partager, ou pas.</p>
+          <div class="group"><h3>Da dividere</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Arancini siciliani mignon</span><span class="dots"></span><span class="p">17.–</span></div><p class="d">Croquettes de riz, safran, petits pois, provola affumicata, ragoût bolognese</p></div>
+              <div class="item"><div class="item-head"><span class="n">Polpette di melanzane e provola</span><span class="dots"></span><span class="p">17.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Frittura di calamaretti</span><span class="dots"></span><span class="p">25.–</span></div><p class="d">Avec sauce béarnaise froide</p></div>
+              <div class="item"><div class="item-head"><span class="n">Arrosticini abruzzesi</span><span class="dots"></span><span class="p">26.–</span></div><p class="d">Petites brochettes d'agneau</p></div>
+            </div>
+          </div>
+          <div class="group"><h3>Antipasti classici</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Parmigiana di melanzane</span><span class="dots"></span><span class="p">23.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Classica Caprese</span><span class="dots"></span><span class="p">25.–</span></div><p class="d">Tomate cœur de bœuf, rucola et basilic</p></div>
+              <div class="item"><div class="item-head"><span class="n">L'orto grigliato</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Courgettes, aubergines, tomates et endives à la vapeur</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="salumeria">
+      <div class="sec-grid">
+        <div>
+          <h2>Salumeria e Latteria</h2>
+          <p class="note">Charcuteries et fromages d'Italie, servis avec nos focacce maison.</p>
+          <div class="group"><h3>Salumi</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Prosciutto crudo di Parma DOP 24 mesi</span><span class="dots"></span><span class="p">25.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Mortadella al pistacchio</span><span class="dots"></span><span class="p">18.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Coppa di Parma</span><span class="dots"></span><span class="p">18.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Salame Felino di Romagna</span><span class="dots"></span><span class="p">18.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Speck Alto Adige IGP</span><span class="dots"></span><span class="p">18.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Finocchiona IGP</span><span class="dots"></span><span class="p">18.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Pancetta cotta caramellata</span><span class="dots"></span><span class="p">20.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Salame calabrese piccante</span><span class="dots"></span><span class="p">18.–</span></div></div>
+            </div>
+          </div>
+          <div class="group"><h3>Latteria</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Nodini pugliesi</span><span class="dots"></span><span class="p">15.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Caciocavallo stagionato</span><span class="dots"></span><span class="p">15.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Stracciatella</span><span class="dots"></span><span class="p">15.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Burratina affumicata</span><span class="dots"></span><span class="p">15.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Toma alla birra Menabrea</span><span class="dots"></span><span class="p">15.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Caciotta stagionata piccante</span><span class="dots"></span><span class="p">15.–</span></div></div>
+            </div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/table-plats.jpg" alt="Table dressée avec carpaccio, burrata et un verre de vin blanc"><figcaption>Une table pour partager.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="primi">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/carbonara.jpg" alt="Une assiette de spaghetti alla carbonara"><figcaption>Spaghetti alla carbonara</figcaption></figure>
+        <div>
+          <h2>Primi &amp; Secondi</h2>
+          <p class="note">« Le paste fatte in casa sono fatte con amore. »</p>
+          <div class="group"><h3>Primi · pâtes fraîches maison</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Il nostro spaghetto al pomodoro</span><span class="dots"></span><span class="p">23.–</span></div><p class="d">Tomate San Marzano, tomate datterino et basilic</p></div>
+              <div class="item"><div class="item-head"><span class="n">Spaghetti alla carbonara</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Guanciale, pecorino, œufs, poivre noir</p></div>
+              <div class="item"><div class="item-head"><span class="n">Pappardelle al ragù di coda</span><span class="dots"></span><span class="p">29.–</span></div><p class="d">Ragoût de queue de bœuf, pecorino di Grotta râpé</p></div>
+              <div class="item"><div class="item-head"><span class="n">Linguine alle vongole veraci</span><span class="dots"></span><span class="p">30.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Linguine ai frutti di mare e pomodorini</span><span class="dots"></span><span class="p">36.–</span></div><p class="d">Langoustine, gamberi, moules, vongole, calamaretti</p></div>
+              <div class="item"><div class="item-head"><span class="n">Agnolotti del Plin</span><span class="dots"></span><span class="p">31.–</span></div><p class="d">Farcis à la viande (porc et veau), jus de veau, copeaux de parmesan 24 mois</p></div>
+              <div class="item"><div class="item-head"><span class="n">Tagliatella mare del Nord</span><span class="dots"></span><span class="p">30.–</span></div><p class="d">Saumon norvégien, tomates datterini jaunes, crème de pistache, stracciatella</p></div>
+              <div class="item"><div class="item-head"><span class="n">Chitarrine abruzzesi</span><span class="dots"></span><span class="p">29.–</span></div><p class="d">Sauce tomate, boulettes de bœuf, pecorino, basilic</p></div>
+              <div class="item"><div class="item-head"><span class="n">Raviolo d'autunno</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Farcis aux épinards et mortadelle, velouté de courge, réduction de vinaigre balsamique, graines de pavot</p></div>
+            </div>
+          </div>
+          <div class="group"><h3>Secondi</h3>
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Carpaccio de bœuf maison affiné au sel</span><span class="dots"></span><span class="p">30.–</span></div><p class="d">Roquette, copeaux de parmesan et tomates cerises</p></div>
+              <div class="item"><div class="item-head"><span class="n">Tagliata classica</span><span class="dots"></span><span class="p">42.–</span></div><p class="d">Faux-filet grillé, roquette, tomate datterino, réduction de vin rouge, copeaux de parmesan</p></div>
+              <div class="item"><div class="item-head"><span class="n">Polpo Campanaro 2.0</span><span class="dots"></span><span class="p">30.–</span></div><p class="d">Poulpe grillé sur purée de pommes de terre fumées, fenouil sauvage et sauce aigre-douce</p></div>
+              <div class="item"><div class="item-head"><span class="n">Salmone tenero</span><span class="dots"></span><span class="p">29.–</span></div><p class="d">Saumon cuit à basse température, patate douce écrasée, sauce méditerranéenne, panko toasté</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="pizze">
+      <div class="sec-grid">
+        <div>
+          <h2>Pizze</h2>
+          <p class="note">Pâte napolitaine, tomates San Marzano DOP, cuisson au four.</p>
+          <div class="group">
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Marinara</span><span class="dots"></span><span class="p">17.–</span></div><p class="d">Tomates San Marzano DOP, ail et origan</p></div>
+              <div class="item"><div class="item-head"><span class="n">Margherita tradizionale</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Tomates San Marzano, fior di latte, basilic</p></div>
+              <div class="item"><div class="item-head"><span class="n">La Diavola calabrese</span><span class="dots"></span><span class="p">26.–</span></div><p class="d">Tomates San Marzano, fior di latte, spianata calabra</p></div>
+              <div class="item"><div class="item-head"><span class="n">La Vegetariana</span><span class="dots"></span><span class="p">27.–</span></div><p class="d">Tomates San Marzano, fior di latte, courgettes, aubergines, poivrons, champignons de Paris, tomates</p></div>
+              <div class="item"><div class="item-head"><span class="n">O' Ciruzz'</span><span class="dots"></span><span class="p">27.–</span></div><p class="d">Tomates San Marzano DOP, bufala campana DOP, basilic</p></div>
+              <div class="item"><div class="item-head"><span class="n">24'000 Baci</span><span class="dots"></span><span class="p">31.–</span></div><p class="d">Tomates San Marzano DOP, bufala campana DOP, jambon de Parme 24 mois</p></div>
+              <div class="item"><div class="item-head"><span class="n">Un pugliese a Parma</span><span class="dots"></span><span class="p">34.–</span></div><p class="d">Fior di latte, tomates San Marzano DOP, roquette, coppa di Parma, burratina fumée 125 g, tomates séchées</p></div>
+              <div class="item"><div class="item-head"><span class="n">Cotto d'amore</span><span class="dots"></span><span class="p">27.–</span></div><p class="d">Tomates San Marzano DOP, fior di latte, jambon cuit Negrini</p></div>
+              <div class="item"><div class="item-head"><span class="n">Gran Bona</span><span class="dots"></span><span class="p">29.–</span></div><p class="d">Tomates San Marzano DOP · après cuisson&nbsp;: bufala, stracciatella pugliese, roquette, tomate jaune et datterino, copeaux de parmesan, basilic</p></div>
+              <div class="item"><div class="item-head"><span class="n">La 4 formaggi</span><span class="dots"></span><span class="p">27.–</span></div><p class="d">Fior di latte, gorgonzola, caciocavallo et Grana Padano affiné 24 mois</p></div>
+              <div class="item"><div class="item-head"><span class="n">La Capricciosa</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Tomates San Marzano, fior di latte, jambon cuit, olives noires, artichauts et champignons de Paris</p></div>
+              <div class="item"><div class="item-head"><span class="n">La Mortazza</span><span class="dots"></span><span class="p">30.–</span></div><p class="d">Fior di latte, mortadelle à la pistache, stracciatella, pépites de Grana Padano et éclats de pistaches</p></div>
+            </div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/pizza-part.jpg" alt="Une part de pizza napolitaine au jambon cru, bord bien gonflé"><figcaption>La croûte napolitaine, comme il se doit.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="dolci">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/table-vue.jpg" alt="Vue de haut d'une table avec carpaccio, arancini et spritz"><figcaption>Pour finir en douceur.</figcaption></figure>
+        <div>
+          <h2>Dolci</h2>
+          <p class="note">Tous nos desserts sont faits maison par notre pâtissier Vincenzo, à votre disposition pour vos événements.</p>
+          <div class="group">
+            <div class="items">
+              <div class="item"><div class="item-head"><span class="n">Il classico Tiramisù</span><span class="dots"></span><span class="p">13.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Babà del pasticcere</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Arrosé de rhum, crème anglaise, glace rhum &amp; raisin</p></div>
+              <div class="item"><div class="item-head"><span class="n">Cannolo pittoresco</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Ricotta de brebis, pistaches concassées, oranges confites, pépites de chocolat, sauce au cacao</p></div>
+              <div class="item"><div class="item-head"><span class="n">Bavarois aux fruits des bois</span><span class="dots"></span><span class="p">15.–</span></div></div>
+              <div class="item"><div class="item-head"><span class="n">Glaces maison</span><span class="dots"></span><span class="p">6.– la boule</span></div><p class="d">Chocolat, noisette, café, vanille</p></div>
+              <div class="item"><div class="item-head"><span class="n">Sorbets maison</span><span class="dots"></span><span class="p">6.– la boule</span></div><p class="d">Citron, fraise, fruit de la passion</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galerie">
+    <div class="wrap">
+      <p class="eyebrow">L'osteria</p>
+      <h2>Velours bleu, bois clair et four qui ronfle.</h2>
+      <div class="gal">
+        <img src="img/banquette.jpg" alt="Banquette en cuir bleu sous une lampe en laiton, carrelage bleu nuit">
+        <img src="img/table-verres.jpg" alt="Table en bois dressée avec verres à vin et serviette Zaza">
+        <img src="img/boxes.jpg" alt="Pizzas à l'emporter dans les boîtes Osteria Zaza">
+        <img src="img/pappardelle.jpg" alt="Pappardelle fraîches maison">
+      </div>
+      <div class="social">
+        <a class="btn" href="https://www.instagram.com/osteria_zaza/" target="_blank" rel="noopener">Instagram · @osteria_zaza</a>
+        <a class="btn" href="https://www.facebook.com/OsteriaZazaGeneve/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="eyebrow">Infos pratiques</p>
+      <h2>Ci vediamo a Champel.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Mardi – samedi</td><td>11:45–14:30<br>18:30–23:00</td></tr>
+            <tr><td>Cuisine</td><td>11:45–14:00<br>18:30–22:00</td></tr>
+            <tr class="closed"><td>Dimanche – lundi</td><td>Fermé</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Osteria Zaza<br>Avenue de Champel 45<br>1206 Genève</p>
+          <a class="btn" href="https://maps.google.com/?q=Osteria+Zaza,+Avenue+de+Champel+45,+1206+Gen%C3%A8ve" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réservations</h3>
+          <p><a class="plain" href="tel:+41223473133">022 347 31 33</a></p>
+          <p><a class="plain" href="mailto:ciao@osteriazaza.ch">ciao@osteriazaza.ch</a></p>
+          <a class="btn solid" href="tel:+41223473133">Appeler</a>
+        </div>
+      </div>
+      <div class="privat">
+        <div>
+          <h3>Événements &amp; privatisation</h3>
+          <p>Anniversaire, repas d'équipe, dolci sur mesure du pâtissier Vincenzo&nbsp;: écrivez-nous, on compose ensemble.</p>
+        </div>
+        <a class="btn" href="mailto:ciao@osteriazaza.ch?subject=Demande%20pour%20un%20%C3%A9v%C3%A9nement">Nous écrire</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><img src="img/logo.svg" alt="Osteria Zaza"><p style="margin-top:12px;font-style:italic">Cucina di un'osteria moderna.</p></div>
+      <div><p>Avenue de Champel 45<br>1206 Genève</p><p><a href="tel:+41223473133">022 347 31 33</a></p><p><a href="mailto:ciao@osteriazaza.ch">ciao@osteriazaza.ch</a></p></div>
+      <div><p>Mardi – samedi<br>11:45–14:30 · 18:30–23:00</p>
+        <div class="ico">
+          <a href="https://www.instagram.com/osteria_zaza/" aria-label="Instagram" target="_blank" rel="noopener" style="border:0"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="#fff"/></svg></a>
+          <a href="https://www.facebook.com/OsteriaZazaGeneve/" aria-label="Facebook" target="_blank" rel="noopener" style="border:0"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Osteria Zaza · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
