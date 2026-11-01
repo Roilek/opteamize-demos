@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chez Loïc · Restaurant péruvien, pollo a la brasa &amp; pizzas · Lausanne</title>
+<meta name="description" content="Chez Loïc, Avenue de Cour 63 à Lausanne : cuisine péruvienne authentique (ceviche, lomo saltado, ají de gallina), pollo a la brasa à l'emporter et pizzas maison. Réservation au 021 625 55 12 ou par WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fffaf3; --bg-2:#f8efe0; --ink:#231a16; --muted:#6d5f57; --line:#e8dcc8;
+  --red:#c8102e; --red-2:#a30c24; --maize:#f2c230; --purple:#3d1f45; --green:#2f7a4b;
+  --head:Oswald,"Arial Narrow",sans-serif; --body:Nunito,system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:600;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-family:var(--head);font-weight:500;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--red);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--red-2);border-color:var(--red-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.wa{background:#25d366;border-color:#25d366;color:#0b3d1f}
+.btn.wa:hover{background:#1ebe5a;border-color:#1ebe5a}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(255,250,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:var(--head);font-weight:600;font-size:1.25rem}
+.brand span{font-family:var(--head);font-size:1.45rem;font-weight:600;text-transform:uppercase;line-height:1}
+.brand small{display:block;font-family:var(--body);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:700;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--red)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(84vh,720px);display:grid;align-items:end;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(40,10,10,.15) 0%,rgba(40,10,10,.35) 45%,rgba(40,10,10,.9) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:var(--maize)}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.2rem);max-width:14ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{font-style:normal;color:var(--maize)}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:18px 0 0;color:#f4e8dc}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.hero .quick b{display:block;font-family:var(--head);font-weight:500;color:var(--maize);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--red);color:#fff;padding:14px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:700;font-size:.92rem;text-transform:uppercase;font-family:var(--head);letter-spacing:.08em}
+.strip span::before{content:"★ ";color:var(--maize)}
+
+.piliers{padding:70px 0 20px}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pil{position:relative;border-radius:18px;overflow:hidden;min-height:380px;display:grid;align-items:end;isolation:isolate;color:#fff;text-decoration:none}
+.pil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.pil:hover img{transform:scale(1.04)}
+.pil::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(40,10,10,.92) 100%)}
+.pil div{padding:24px}
+.pil h2{font-size:2rem;margin:4px 0 6px}
+.pil p{margin:0;color:#efe2d4;font-size:.95rem}
+.pil .label{color:var(--maize)}
+
+.carte{padding:60px 0 70px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:72px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:700;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--red);color:var(--red)}
+.section{padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:136px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:340px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(2rem,3.2vw,2.8rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-size:1.02rem}
+.group{margin-top:22px}
+.group h3{font-size:.82rem;letter-spacing:.2em;color:var(--red);font-weight:500;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--maize);display:inline-block}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-weight:700;font-size:1.02rem}
+.item-head .dots{flex:1;border-bottom:1px dotted #c9b89c;transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-weight:700;font-family:var(--head);font-size:1rem}
+.item .d{margin:2px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+.sec-photo{position:sticky;top:136px}
+.sec-photo img{aspect-ratio:1;object-fit:cover;border-radius:16px;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-size:.92rem;color:var(--muted)}
+.sec-photo.two{display:grid;gap:12px}
+.sec-photo.two img{aspect-ratio:4/3}
+.legal{font-size:.86rem;color:var(--muted);border-left:3px solid var(--maize);padding-left:14px;margin-top:22px}
+
+.brasa{background:var(--purple);color:#f6ecf2;padding:80px 0}
+.brasa .label{color:var(--maize)}
+.b-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.brasa h2{font-size:clamp(2.4rem,4.4vw,3.8rem);margin:8px 0 16px;color:#fff}
+.brasa p{margin:0 0 14px;color:#dccbe0}
+.combos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.combo{border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px 20px;background:rgba(255,255,255,.04)}
+.combo h3{font-size:1.4rem;color:var(--maize);display:flex;justify-content:space-between;align-items:baseline}
+.combo h3 span{font-size:1.6rem;color:#fff}
+.combo ul{margin:10px 0 0;padding-left:18px;color:#eadff0;font-size:.95rem}
+.combo li{margin:3px 0}
+.brasa img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.brasa .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+.resa{padding:80px 0}
+.r-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.resa h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 16px}
+.resa p{color:var(--muted);margin:0 0 14px}
+.resa img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+
+.infos{background:var(--bg-2);padding:80px 0}
+.infos h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-size:.82rem;letter-spacing:.2em;color:var(--red);font-weight:500;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--maize)}
+.info .big{font-family:var(--head);font-size:1.8rem;font-weight:600}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+
+footer{background:var(--ink);padding:34px 0 28px;font-size:.88rem;color:#b9ab9f}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .p-grid{grid-template-columns:1fr}
+  .pil{min-height:260px}
+  .b-grid,.r-grid{grid-template-columns:1fr;gap:34px}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand span{font-size:1.25rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .piliers{padding:40px 0 0}
+  .carte{padding:40px 0}
+  .brasa,.resa,.infos{padding:46px 0}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:120px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .sec-photo.two{grid-template-columns:1fr 1fr}
+  .combos{grid-template-columns:1fr}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pil img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Chez Loïc, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark">L</span><span>Chez Loïc<small>Péruvien · Pollo a la brasa · Pizzas</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#brasa">Pollo a la brasa</a></li>
+      <li><a href="#pizzas">Pizzas</a></li>
+      <li><a href="#resa">Réserver</a></li>
+      <li><a href="#infos">Infos</a></li>
+    </ul>
+    <a class="btn" href="https://wa.me/41795603596" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/trio-marino.jpg" alt="Trio marino : ceviche, chicharrón et chaufa" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Restaurant péruvien · Avenue de Cour, Lausanne</p>
+      <h1>La cuisine péruvienne, <em>selon la tradition.</em></h1>
+      <p class="lead">Ceviche, lomo saltado, ají de gallina, pisco sour : voyagez à travers le Pérou dans un cadre convivial et moderne. Et pour la maison, notre pollo a la brasa à l'emporter et nos pizzas faites maison.</p>
+      <div class="actions">
+        <a class="btn wa" href="https://wa.me/41795603596" target="_blank" rel="noopener">Réserver par WhatsApp</a>
+        <a class="btn light" href="#carte">Voir la carte</a>
+      </div>
+      <div class="quick">
+        <div><b>Téléphone</b><a href="tel:+41216255512" style="text-decoration:none">021 625 55 12</a></div>
+        <div><b>Adresse</b>Avenue de Cour 63, 1007 Lausanne</div>
+        <div><b>À l'emporter</b>Pollo a la brasa, pizzas, plats péruviens</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Cuisine péruvienne authentique</span><span>Pollo a la brasa</span><span>Pizzas maison</span><span>Cocktails au pisco</span>
+  </div></div>
+
+  <section class="piliers">
+    <div class="wrap p-grid">
+      <a class="pil" href="#carte"><img src="img/ceviche.jpg" alt="Ceviche de pescado"><div><p class="label">La tradition</p><h2>Cuisine péruvienne</h2><p>Ceviche, causa rellena, lomo saltado, seco de carne, trios criollos et marinos.</p></div></a>
+      <a class="pil" href="#brasa"><img src="img/pollo-entier.jpg" alt="Pollo a la brasa"><div><p class="label">À l'emporter</p><h2>Pollo a la brasa</h2><p>Le poulet rôti péruvien, en combo avec frites, salade, chaufa et Inka Kola.</p></div></a>
+      <a class="pil" href="#pizzas"><img src="img/empanada.jpg" alt="Empanada de carne"><div><p class="label">Faites maison</p><h2>Pizzas &amp; empanadas</h2><p>Authentiques et généreuses, de la Hawaï à la « Loïc maison ».</p></div></a>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte</p>
+        <h2 style="text-wrap:balance">Que voulez-vous manger<h2>Que voulez-vous manger ?</h2>nbsp;?</h2>
+        <p>Découvrir la richesse de nos saveurs et de nos épices. Prix en francs suisses, service compris.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#entrees">Entrées</a><a href="#plats">Plats</a><a href="#trios">Trios &amp; viandes</a><a href="#pizzas">Pizzas</a><a href="#desserts">Desserts &amp; boissons</a><a href="#cocktails">Cocktails</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="entrees">
+      <div class="sec-grid">
+        <div>
+          <h2>Entrées</h2>
+          <p class="note">Pour commencer comme à Lima.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Ceviche de pescado</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Poisson mariné au citron vert, oignon rouge, patate douce et maïs.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Leche de tigre</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Le jus du ceviche, servi en verre avec poisson et chicharrón.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Causa rellena</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Purée de pomme de terre jaune au citron et ají, garnie de thon.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Papa a la huancaína</span><span class="dots"></span><span class="p">17.–</span></div><p class="d">Pommes de terre, sauce crémeuse au fromage et ají amarillo.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Anticucho</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Brochettes de cœur de bœuf marinées, pommes de terre et maïs.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tamales de cerdo o pollo</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Avec sarsa criolla.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Empanadas de carne</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Avec salade.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tequeños de queso</span><span class="dots"></span><span class="p">16.–</span></div><p class="d">Bâtonnets croustillants au fromage, guacamole.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Caldo de gallina</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Le bouillon de poule péruvien, nouilles, œuf et pomme de terre.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo two"><img src="img/causa.jpg" alt="Causa rellena"><img src="img/leche-de-tigre.jpg" alt="Leche de tigre"><figcaption>Causa rellena et leche de tigre.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="plats">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/lomo-saltado.jpg" alt="Lomo saltado de carne"><figcaption>Lomo saltado de carne, riz et frites.</figcaption></figure>
+        <div>
+          <h2>Plats principaux</h2>
+          <p class="note">Les classiques criollos et les plats de la mer.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Lomo saltado de carne</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Bœuf sauté au wok, oignons, tomates, frites et riz.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Lomo saltado de pollo</span><span class="dots"></span><span class="p">28.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Tallarín saltado</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Nouilles sautées à la péruvienne.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ají de gallina</span><span class="dots"></span><span class="p">22.–</span></div><p class="d">Poulet effiloché en sauce crémeuse à l'ají amarillo, riz et œuf.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Seco de carne</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Ragoût de bœuf à la coriandre, haricots et riz.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Bisteck a lo pobre</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Bœuf, œuf au plat, banane plantain, riz et frites.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chicharrones de cerdo</span><span class="dots"></span><span class="p">26.–</span></div><p class="d">Poitrine de porc croustillante, manioc et sarsa criolla.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ceviche de pescado</span><span class="dots"></span><span class="p">24.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Ceviche duo</span><span class="dots"></span><span class="p">26.–</span></div><p class="d">Avec chicharrón de calamares.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Arroz chaufa de pollo</span><span class="dots"></span><span class="p">22.–</span></div><p class="d">Riz sauté à la péruvienne.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Arroz chaufa de mariscos</span><span class="dots"></span><span class="p">25.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Chicharrón de camarón</span><span class="dots"></span><span class="p">25.–</span></div><p class="d">Avec frites et sauce tartare.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Filets de perches</span><span class="dots"></span><span class="p">26.–</span></div><p class="d">Avec frites et sauce tartare.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Dorada</span><span class="dots"></span><span class="p">24.–</span></div><p class="d">Avec frites et sauce tartare.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="trios">
+      <div class="sec-grid">
+        <div>
+          <h2>Trios spéciaux, viandes &amp; enfants</h2>
+          <p class="note">Pour goûter à tout, ou pour les petits.</p>
+          <div class="group"><h3>Trios spéciaux</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Trio marino causa</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Causa rellena, ceviche et chicharrón de calamar.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Trio marino chaufa</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Chaufa de mariscos, ceviche et chicharrón de calamar.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Jalea mixta</span><span class="dots"></span><span class="p">29.–</span></div><p class="d">Chicharrón de calamar et de fruits de mer, sarsa criolla, yuca.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Piqueo criollo</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Anticucho, causa rellena et papa a la huancaína.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Trio criollo</span><span class="dots"></span><span class="p">35.–</span></div><p class="d">Lomo saltado, causa rellena et arroz chaufa.</p></div>
+          </div></div>
+          <div class="group"><h3>Nos viandes</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Entrecôte de bœuf</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Servie avec légumes et frites ou riz, au choix.</p></div>
+          </div></div>
+          <div class="group"><h3>Menus enfants</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Cheeseburger</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Avec frites.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pollo broster</span><span class="dots"></span><span class="p">18.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Salchipapas</span><span class="dots"></span><span class="p">14.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Salchipapas especial</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Avec bœuf.</p></div>
+          </div></div>
+        </div>
+        <figure class="sec-photo two"><img src="img/piqueo.jpg" alt="Piqueo criollo"><img src="img/jalea.jpg" alt="Jalea mixta"><figcaption>Piqueo criollo et jalea mixta.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="pizzas">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/empanada.jpg" alt="Empanada maison"><figcaption>Pâte maison, four chaud.</figcaption></figure>
+        <div>
+          <h2>Pizzas</h2>
+          <p class="note">Authentiques et généreuses, faites maison.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Hawaï</span><span class="dots"></span><span class="p">17.50</span></div><p class="d">Sauce tomate, mozzarella, jambon, ananas, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Merguez</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Sauce tomate, mozzarella, merguez, olives, poivrons, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pidé</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Sauce tomate, mozzarella, épinards, 2 œufs, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Végétarienne</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Sauce tomate, mozzarella, oignons, poivrons, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Quatre saisons</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Sauce tomate, mozzarella, merguez, champignons, poivrons, câpres, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Fruits de mer</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Sauce tomate, fruits de mer, crevettes, câpres, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">4 fromages</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Sauce tomate, mozzarella, gorgonzola, chèvre, gruyère, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Istanbul</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Sauce tomate, mozzarella, saucisse de bœuf turque, poivrons, origan.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Loïc « maison »</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Sauce tomate, mozzarella, viande de veau (kebab), origan.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="sec-grid">
+        <div>
+          <h2>Desserts &amp; boissons</h2>
+          <p class="note">Les douceurs et les boissons du Pérou.</p>
+          <div class="group"><h3>Desserts</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Crema volteada</span><span class="dots"></span><span class="p">6.–</span></div><p class="d">Le flan péruvien.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Torta helada</span><span class="dots"></span><span class="p">6.–</span></div><p class="d">Gâteau glacé à la fraise.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tres leches</span><span class="dots"></span><span class="p">6.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Trio fresco</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Coupe Danemark · Coupe Colonel</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Frappés</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Glaces, la boule</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Chantilly + 2.–</p></div>
+          </div></div>
+          <div class="group"><h3>Boissons péruviennes</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Chicha morada 3 dl</span><span class="dots"></span><span class="p">6.–</span></div><p class="d">Carafe 14.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Inka Kola 2.5 dl</span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Bouteille 1.5 l 12.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Limonada de la casa, carafe</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Cusqueña rubia · Cusqueña negra</span><span class="dots"></span><span class="p">6.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Pilsen · Cristal</span><span class="dots"></span><span class="p">6.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Carafe de bière 1.5 l</span><span class="dots"></span><span class="p">20.–</span></div><p class="d">Girafe 3 l 50.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Carafe de sangria 1.5 l</span><span class="dots"></span><span class="p">28.–</span></div></div>
+          </div></div>
+        </div>
+        <figure class="sec-photo two"><img src="img/torta-helada.jpg" alt="Torta helada"><img src="img/chicha.jpg" alt="Chicha morada"><figcaption>Torta helada et chicha morada.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="cocktails">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/pisco-sour.jpg" alt="Pisco sour"><figcaption>Le pisco sour, cocktail national.</figcaption></figure>
+        <div>
+          <h2>Cocktails maison</h2>
+          <p class="note">Au pisco, au fruit de la passion ou au rhum.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Pisco sour</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Maracuyá sour</span><span class="dots"></span><span class="p">14.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Chilcano de pisco</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Chilcano de maracuyá</span><span class="dots"></span><span class="p">14.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Inka vodka</span><span class="dots"></span><span class="p">14.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Cuba libre</span><span class="dots"></span><span class="p">12.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Aperol spritz</span><span class="dots"></span><span class="p">12.–</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="brasa" id="brasa">
+    <div class="wrap b-grid">
+      <div>
+        <p class="label">Pollo a la brasa · à l'emporter</p>
+        <h2>Le poulet rôti péruvien, prêt à emporter à la maison.</h2>
+        <p>Mariné à notre façon et rôti entier, le pollo a la brasa se partage en famille. Commandez par téléphone ou WhatsApp, puis passez le chercher à l'Avenue de Cour.</p>
+        <div class="combos">
+          <div class="combo"><h3>Combo 1 <span>65.–</span></h3><ul><li>1 pollo a la brasa entier</li><li>1 portion de frites</li><li>1 portion de salade</li><li>1 Inka Kola 1.5 l</li></ul></div>
+          <div class="combo"><h3>Combo 2 <span>85.–</span></h3><ul><li>1 pollo a la brasa entier</li><li>1 portion de frites</li><li>1 portion de salade</li><li>1 portion d'arroz chaufa</li><li>1 Inka Kola 1.5 l</li></ul></div>
+        </div>
+        <div class="actions">
+          <a class="btn wa" href="https://wa.me/41795603596?text=Bonjour%2C%20je%20souhaite%20commander%20un%20pollo%20a%20la%20brasa%20%C3%A0%20l%27emporter." target="_blank" rel="noopener">Commander par WhatsApp</a>
+          <a class="btn light" href="tel:+41216255512">021 625 55 12</a>
+        </div>
+      </div>
+      <img src="img/pollo-brasa.jpg" alt="Pollo a la brasa avec frites et salade">
+    </div>
+  </section>
+
+  <section class="resa" id="resa">
+    <div class="wrap r-grid">
+      <img src="img/ceviche-chicharron.jpg" alt="Ceviche et chicharrón de calamar">
+      <div>
+        <p class="label">Réservation</p>
+        <h2>Réservez votre table facilement.</h2>
+        <p>En un message, réservez votre table à l'heure et au jour que vous voulez grâce à notre contact WhatsApp, simple et rapide. Pour les groupes et les anniversaires, dites-le-nous : on prépare.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a class="btn wa" href="https://wa.me/41795603596?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20chez%20Lo%C3%AFc." target="_blank" rel="noopener">Réserver par WhatsApp</a>
+          <a class="btn ghost" href="tel:+41216255512">Appeler le restaurant</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Infos pratiques</p>
+      <h2>Avenue de Cour 63.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Chez Loïc Sàrl<br>Avenue de Cour 63<br>1007 Lausanne</p>
+          <p class="tip">Bus 1 et 25, arrêt Batelière. Quartier de Cour, à deux pas d'Ouchy.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Chez+Lo%C3%AFc,+Avenue+de+Cour+63,+1007+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Horaires &amp; réservation</h3>
+          <p>Ouvert midi et soir ; les horaires du jour et les fermetures sont confirmés par téléphone ou WhatsApp.</p>
+          <p><a class="plain big" href="tel:+41216255512">021 625 55 12</a></p>
+          <a class="btn wa" href="https://wa.me/41795603596" target="_blank" rel="noopener">WhatsApp 079 560 35 96</a>
+        </div>
+        <div class="info">
+          <h3>Suivez-nous</h3>
+          <p><a class="plain" href="https://www.facebook.com/Lausanne67" target="_blank" rel="noopener">Facebook</a></p>
+          <p class="tip">Plats à l'emporter : pollo a la brasa, pizzas et plats péruviens. Commandez et payez au restaurant.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Chez Loïc · Restaurant péruvien, pollo a la brasa &amp; pizzas · Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Chez Loïc · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
