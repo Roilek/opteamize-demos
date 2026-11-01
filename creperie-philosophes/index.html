@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crêperie des Philosophes · Galettes bretonnes · Place Pépinet, Lausanne</title>
+<meta name="description" content="Crêperie 100 % bretonne au centre de Lausanne, Place Pépinet 1. Galettes de sarrasin sans gluten, crêpes sucrées faites maison, cidres et bières de Bretagne. Ouvert 7/7 non-stop 11h30–21h. 021 312 56 67.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unkempt:wght@400;700&family=Quattrocento:wght@400;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f6f1e6; --cream-2:#ede5d3; --ink:#1f2a26; --muted:#5f6a63; --line:#d9d0bd;
+  --green:#2f5d50; --green-2:#24483e; --butter:#e8b94a; --brick:#a8553c; --white:#fff;
+  --display:Unkempt,"Comic Sans MS",cursive; --serif:Quattrocento,Georgia,serif; --sans:"Quattrocento Sans",Inter,system-ui,sans-serif; --wrap:1100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.1}
+h1,h2{font-family:var(--display);font-weight:400}
+h3{font-family:var(--serif);font-weight:700}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brick);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--green);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--green-2);border-color:var(--green-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--green-2);border-color:#fff}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(246,241,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{text-decoration:none;font-family:var(--display);font-size:1.5rem;line-height:1;color:var(--green-2)}
+.brand small{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:700;font-size:.92rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--butter)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{padding:60px 0 50px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);color:var(--green-2);text-wrap:balance;margin-top:10px}
+.hero h1 em{font-style:normal;color:var(--brick)}
+.hero .lead{font-size:1.15rem;max-width:50ch;margin:18px 0 0;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:.95rem}
+.hero .quick b{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brick);margin-bottom:2px}
+.hero figure{margin:0;position:relative}
+.hero figure img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.hero .stamp{position:absolute;right:-12px;bottom:-12px;width:118px;height:118px;border-radius:50%;background:var(--butter);color:var(--ink);display:grid;place-items:center;text-align:center;font-family:var(--display);font-size:.95rem;line-height:1.1;padding:12px;transform:rotate(-8deg);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+
+.strip{background:var(--green);color:#fff;padding:18px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;font-weight:700;font-size:.95rem}
+.strip span::before{content:"✓ ";color:var(--butter)}
+
+.sugg{padding:70px 0}
+.sugg-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.board{background:#15201c;color:#fff;border-radius:18px;padding:36px 36px 30px;position:relative;overflow:hidden}
+.board::before{content:"";position:absolute;inset:10px;border:1px dashed rgba(255,255,255,.25);border-radius:12px;pointer-events:none}
+.board h2{font-size:2rem;text-align:center;color:#fff}
+.board .sub{text-align:center;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--butter);margin:4px 0 24px}
+.board .s{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font-family:var(--display);font-size:1.4rem;margin-top:18px}
+.board .s span:last-child{color:var(--butter)}
+.board .nm{font-weight:700;margin-top:4px}
+.board .ds{color:#cfd6d0;font-size:.95rem;margin:2px 0 0}
+.sugg h2{font-size:clamp(2rem,3.6vw,3rem);color:var(--green-2);margin:8px 0 16px}
+.sugg p{color:var(--muted);margin:0 0 12px}
+
+.carte{padding:30px 0 80px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 30px}
+.carte-head h2{font-size:clamp(2rem,3.8vw,3.2rem);color:var(--green-2);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.cat{margin-top:46px}
+.cat-head{display:flex;align-items:baseline;gap:16px;margin-bottom:18px}
+.cat-head h3{font-size:1.6rem;color:var(--green-2)}
+.cat-head span{font-size:.85rem;color:var(--muted)}
+.cat-head .rule{flex:1;border-bottom:2px dotted var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card .b{padding:18px 20px 20px}
+.card .t{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.card .t h4{margin:0;font-family:var(--display);font-size:1.3rem;font-weight:400;color:var(--green-2)}
+.card .t .p{font-weight:700;color:var(--brick);white-space:nowrap}
+.card p{margin:6px 0 0;color:var(--muted);font-size:.95rem;line-height:1.45}
+.cards.lite .card{display:flex;flex-direction:column;justify-content:center;padding:20px 22px;background:var(--cream-2);border:0}
+.carte .more{margin-top:34px;text-align:center;color:var(--muted);font-size:.95rem;border:1px dashed var(--line);border-radius:12px;padding:16px 20px}
+
+.maison{background:var(--green-2);color:#f6f1e6;padding:80px 0}
+.maison .label{color:var(--butter)}
+.maison-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.maison h2{font-size:clamp(2rem,3.6vw,3rem);color:#fff;margin:8px 0 18px}
+.maison p{margin:0 0 14px;color:#d9e0da}
+.maison .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.maison .pics img{border-radius:12px;aspect-ratio:4/5;object-fit:cover}
+.maison .pics img:nth-child(2){margin-top:36px}
+
+.take{padding:80px 0}
+.take-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.tile h3{font-size:1.3rem;color:var(--green-2);margin-bottom:8px}
+.tile p{margin:0;color:var(--muted);font-size:.97rem}
+.take h2{font-size:clamp(2rem,3.6vw,3rem);color:var(--green-2);margin:8px 0 28px;max-width:24ch}
+
+.prod{background:var(--cream-2);padding:80px 0}
+.prod h2{font-size:clamp(2rem,3.6vw,3rem);color:var(--green-2);margin:8px 0 10px}
+.prod .intro{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pp{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.pp b{display:block;font-family:var(--serif);font-size:1.05rem;color:var(--green-2);margin-bottom:6px}
+.pp span{font-size:.92rem;color:var(--muted);line-height:1.45}
+.prod figure{margin:30px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.prod figure img{border-radius:12px;aspect-ratio:3/2;object-fit:cover}
+
+.infos{padding:80px 0}
+.infos h2{font-size:clamp(2rem,3.8vw,3.1rem);color:var(--green-2);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:40px;align-items:start}
+.info h3{font-family:var(--sans);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brick);margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:700;color:var(--green-2)}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--line)}
+.info .big{font-family:var(--serif);font-size:1.7rem;font-weight:700;color:var(--green-2)}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+.infos img{border-radius:16px;aspect-ratio:4/5;object-fit:cover}
+
+footer{background:#15201c;padding:34px 0 28px;font-size:.88rem;color:#aab4ad}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot .soc a{text-decoration:none;font-weight:700;color:#fff}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero-grid,.sugg-grid,.maison-grid{grid-template-columns:1fr;gap:34px}
+  .cards,.take-grid{grid-template-columns:1fr 1fr}
+  .prod-grid{grid-template-columns:1fr 1fr}
+  .infos-grid{grid-template-columns:1fr 1fr}
+  .infos img{display:none}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:66px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:66px;flex-direction:column;gap:0;background:var(--cream);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{padding:30px 0 36px}
+  .hero figure{order:-1}
+  .hero .stamp{right:8px;bottom:-14px;width:100px;height:100px;font-size:.82rem}
+  .sugg,.carte,.take,.infos{padding:46px 0}
+  .maison,.prod{padding:46px 0}
+  .board{padding:26px 22px 22px}
+  .cards,.take-grid,.prod-grid{grid-template-columns:1fr}
+  .cat{margin-top:34px}
+  .maison .pics img:nth-child(2){margin-top:22px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+  .prod figure{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour la Crêperie des Philosophes, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><small>Place Pépinet · Lausanne</small>Crêperie des Philosophes</a>
+    <ul class="menu" id="menu">
+      <li><a href="#suggestions">Suggestions</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#maison">La maison</a></li>
+      <li><a href="#emporter">À l'emporter</a></li>
+      <li><a href="#producteurs">Producteurs</a></li>
+      <li><a href="#infos">Horaires &amp; accès</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213125667"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label">Crêperie 100 % bretonne · centre de Lausanne</p>
+        <h1>Des galettes de sarrasin <em>faites maison</em>, à deux pas de la gare.</h1>
+        <p class="lead">Galettes salées au sarrasin breton IGP, sans gluten, et crêpes sucrées au froment. Cidres et bières artisanales de Bretagne. Une grande terrasse au calme de la Place Pépinet, à 5 minutes du métro Flon.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+41213125667">Réserver · 021 312 56 67</a>
+          <a class="btn ghost" href="#carte">Voir la carte</a>
+        </div>
+        <div class="quick">
+          <div><b>Ouvert 7/7</b>11h30 – 21h, non-stop</div>
+          <div><b>Adresse</b>Place Pépinet 1, 1003 Lausanne</div>
+          <div><b>À l'emporter</b>Sur place, par téléphone ou Uber Eats</div>
+        </div>
+      </div>
+      <figure>
+        <img src="img/complete.jpg" alt="Galette complète jambon, fromage, œuf, servie avec un bol de cidre" fetchpriority="high">
+        <div class="stamp">Label<br>Fait<br>Maison</div>
+      </figure>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Sarrasin breton IGP, sans gluten</span><span>Tout est fait maison</span><span>Cidre breton IGP pur jus</span><span>Terrasse les jours de marché</span>
+  </div></div>
+
+  <section class="sugg" id="suggestions">
+    <div class="wrap sugg-grid">
+      <div class="board">
+        <h2>Suggestions du moment</h2>
+        <p class="sub">À l'ardoise cette semaine</p>
+        <div class="s"><span>Galette salée</span><span>22.50</span></div>
+        <p class="nm">La Provençale</p>
+        <p class="ds">Galette au sarrasin breton, thon, herbes de Provence, mozzarella, olives, pesto rouge et salade.</p>
+        <div class="s"><span>Crêpe sucrée</span><span>14.50</span></div>
+        <p class="nm">La Dame du Valais</p>
+        <p class="ds">Crêpe au froment, compotée d'abricots du Valais de saison, amandes caramélisées et boule abricot.</p>
+      </div>
+      <div>
+        <p class="label">Chaque semaine</p>
+        <h2>Classiques ou en quête d'originalité ?</h2>
+        <p>En plat ou en dessert, pour le déjeuner ou le goûter, la galette bretonne voyage : saveurs italiennes, mexicaines, américaines, et nos recettes typiquement suisses comme la Gstaader, qui allie le plaisir de la raclette à celui du sarrasin breton.</p>
+        <p>Sans oublier les spécialités 100 % bretonnes, avec l'incontournable Complète (jambon, fromage, œuf) qui a rendu les galettes célèbres à travers le monde.</p>
+        <p>Vous pouvez aussi composer vous-même votre galette salée avec uniquement les garnitures de votre choix.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte</p>
+        <h2>Galettes au sarrasin &amp; crêpes sucrées</h2>
+        <p>« La gourmandise commence quand on n'a plus faim. » Alphonse Daudet. Tout est préparé sur place à partir de produits frais, locaux ou bretons.</p>
+      </div>
+
+      <div class="cat">
+        <div class="cat-head"><h3>Galettes salées</h3><span>100 % sarrasin, sans gluten*</span><div class="rule"></div></div>
+        <div class="cards">
+          <div class="card"><img src="img/gstaader.jpg" alt="Galette Gstaader au fromage à raclette"><div class="b"><div class="t"><h4>Gstaader</h4><span class="p">26.–</span></div><p>Fromage à raclette gratiné, jambon cru, pommes de terre, oignons rouges, cornichons, crème.</p></div></div>
+          <div class="card"><img src="img/italienne.jpg" alt="Galette Italienne à la bresaola et au jambon de Parme"><div class="b"><div class="t"><h4>Italienne</h4><span class="p">27.–</span></div><p>Mozzarella, bresaola, jambon de Parme, rucola, sauce tomate au basilic, parmesan râpé.</p></div></div>
+          <div class="card"><img src="img/genevoise.jpg" alt="Galette Genevoise à la tomme et aux rösti"><div class="b"><div class="t"><h4>Genevoise</h4><span class="p">27.–</span></div><p>Tomme genevoise, jambon genevois, rösti et épinards à la crème.</p></div></div>
+          <div class="card"><img src="img/bergere.jpg" alt="Galette Bergère au chèvre et au miel"><div class="b"><div class="t"><h4>Bergère</h4><span class="p">25.–</span></div><p>Fromage de chèvre, miel, noix, rucola.</p></div></div>
+          <div class="card"><img src="img/complete.jpg" alt="Galette complète"><div class="b"><div class="t"><h4>La Complète</h4><span class="p">&nbsp;</span></div><p>Jambon, fromage, œuf. L'incontournable qui a rendu les galettes bretonnes célèbres à travers le monde.</p></div></div>
+          <div class="card"><img src="img/salade-chevre.jpg" alt="Salade de chèvre chaud au magret"><div class="b"><div class="t"><h4>Salade de chèvre chaud</h4><span class="p">25.–</span></div><p>Salade, fromage de chèvre chaud sur toast, tomates cerises, confit d'oignons maison, magret de canard.</p></div></div>
+        </div>
+      </div>
+
+      <div class="cat">
+        <div class="cat-head"><h3>Crêpes sucrées</h3><span>à la farine de froment du Moulin de la Vaux</span><div class="rule"></div></div>
+        <div class="cards">
+          <div class="card"><img src="img/normande.jpg" alt="Crêpe Normande à la compote de pommes"><div class="b"><div class="t"><h4>Normande</h4><span class="p">18.–</span></div><p>Compote de pommes maison, boule de glace pomme, amandes grillées, chantilly, caramel au beurre salé.</p></div></div>
+          <div class="card"><img src="img/fraises-nutella.jpg" alt="Crêpe fraises et Nutella"><div class="b"><div class="t"><h4>Fraises et Nutella</h4><span class="p">16.50</span></div><p>Fraises fraîches et Nutella.</p></div></div>
+          <div class="card"><img src="img/nutella.jpg" alt="Crêpe au Nutella"><div class="b"><div class="t"><h4>Nutella</h4><span class="p">12.50</span></div><p>La classique des goûters.</p></div></div>
+        </div>
+        <div class="cards lite" style="margin-top:20px">
+          <div class="card"><div class="t"><h4>Parfums d'autrefois</h4></div><p>Poire, noix de coco, framboises, oranges amères ou caramel au beurre salé : nos crêpes gourmandes se déclinent au fil des saisons.</p></div>
+          <div class="card"><div class="t"><h4>Boissons</h4></div><p>Cidre breton IGP pur jus, bières artisanales Lancelot et Venete's, jus de pomme de La Genevoise du terroir, thés Eilles, café Royal Karoma.</p></div>
+          <div class="card"><div class="t"><h4>Galette à composer</h4></div><p>Choisissez uniquement les garnitures qui vous font envie, nos crêpiers s'occupent du reste.</p></div>
+        </div>
+      </div>
+      <p class="more">*Des traces infimes de gluten résiduel ne peuvent pas être exclues ; ces galettes sont déconseillées aux personnes atteintes de maladie cœliaque. La carte complète est disponible sur place et à l'emporter.</p>
+    </div>
+  </section>
+
+  <section class="maison" id="maison">
+    <div class="wrap maison-grid">
+      <div>
+        <p class="label">La maison</p>
+        <h2>Une crêperie authentique, au calme de la Place Pépinet.</h2>
+        <p>Dans la zone piétonne du centre-ville, entre la rue Centrale et le Petit Saint-Jean, à moins de 400 mètres du Flon et à deux pas de la gare. Un cadre chaleureux, une ambiance conviviale, et une grande terrasse idéalement placée les jours de marché, le mercredi et le samedi.</p>
+        <p>Nos crêpiers travaillent des produits frais venus directement de producteurs locaux suisses ou bretons, dans le respect de la tradition bretonne. L'endroit idéal pour un moment en famille ou entre amis, accompagné d'une sélection unique de cidres et de bières artisanales de Bretagne.</p>
+        <a class="btn light" href="tel:+41213125667">Réserver une table</a>
+      </div>
+      <div class="pics">
+        <img src="img/salle.jpg" alt="La salle de la crêperie, briques et banquettes">
+        <img src="img/terrasse.jpg" alt="La terrasse sur la Place Pépinet">
+      </div>
+    </div>
+  </section>
+
+  <section class="take" id="emporter">
+    <div class="wrap">
+      <p class="label">Pas le temps de s'asseoir ?</p>
+      <h2>Toute la carte à l'emporter.</h2>
+      <div class="take-grid">
+        <div class="tile"><h3>Sur place</h3><p>Commandez au comptoir, repartez en quelques minutes avec vos crêpes et galettes dans des emballages recyclables.</p></div>
+        <div class="tile"><h3>Par téléphone</h3><p>Pour les plus pressés : appelez le 021 312 56 67, votre commande vous attend.</p></div>
+        <div class="tile"><h3>En livraison</h3><p>Livraison possible avec notre partenaire Uber Eats, dans tout le centre de Lausanne.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prod" id="producteurs">
+    <div class="wrap">
+      <p class="label">Nos partenaires et producteurs</p>
+      <h2>Locaux &amp; bretons</h2>
+      <p class="intro">La crêperie défend des valeurs de tradition, de terroir, de qualité et d'identité. Nous sommes transparents dans le choix de nos partenaires.</p>
+      <div class="prod-grid">
+        <div class="pp"><b>Moulin de Charbonnière, Bretagne</b><span>Notre farine de sarrasin breton, certifiée IGP Bretagne et reconnue par l'INAO.</span></div>
+        <div class="pp"><b>Moulin de la Vaux, Vaud</b><span>La farine de froment, 100 % blé de La Côte, sans additifs, avec traçabilité.</span></div>
+        <div class="pp"><b>Cidrerie Chapron / Sorre, Bretagne</b><span>Cidre artisanal 100 % pur jus, pommes des vergers de Saint-Malo, IGP Bretagne.</span></div>
+        <div class="pp"><b>Cidrerie de Rhuys – Nicol, Bretagne</b><span>Cidre bouché pur jus non pasteurisé, pommes du Morbihan. Bières artisanales Venete's.</span></div>
+        <div class="pp"><b>Brasserie Lancelot</b><span>Bières de Bretagne à forte identité celte, brassées artisanalement.</span></div>
+        <div class="pp"><b>La Genevoise du terroir</b><span>Jus de pomme artisanal pur jus de Genève, sans additifs ni conservateurs.</span></div>
+        <div class="pp"><b>Thé Eilles, Hambourg</b><span>Thés des meilleures plantations depuis 1873, récoltés dans plus de 40 pays.</span></div>
+        <div class="pp"><b>Café Royal Karoma</b><span>Torréfié en Italie, importé par des artisans du café genevois.</span></div>
+      </div>
+      <figure>
+        <img src="img/sarrasin.jpg" alt="Grains de sarrasin">
+        <img src="img/farine.jpg" alt="Farine de froment">
+      </figure>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; accès</p>
+      <h2>On vous attend Place Pépinet.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Lundi – dimanche</td><td>11:30 – 21:00</td></tr>
+            <tr><td>Service</td><td>non-stop, 7/7</td></tr>
+          </table>
+          <p class="tip">Terrasse ouverte aux beaux jours, idéale les jours de marché (mercredi et samedi).</p>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Crêperie des Philosophes<br>Place Pépinet 1<br>1003 Lausanne</p>
+          <p class="tip">Zone piétonne, entre la rue Centrale et le Petit Saint-Jean. Métro M2 Flon à 5 minutes à pied, gare CFF à deux pas.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Crêperie+des+Philosophes,+Place+Pépinet+1,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver · commander</h3>
+          <p><a class="plain big" href="tel:+41213125667">021 312 56 67</a></p>
+          <p><a class="plain" href="mailto:info@creperiedesphilosophes.ch">info@creperiedesphilosophes.ch</a></p>
+          <a class="btn" href="tel:+41213125667">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Crêperie des Philosophes · Lausanne</div>
+    <div class="soc"><a href="https://www.instagram.com/creperie_des_philosophes/" target="_blank" rel="noopener">Instagram</a></div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Crêperie des Philosophes · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
