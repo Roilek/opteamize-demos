@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Messina Lights · Bar gourmand premium pour vos événements · Orbe, Lausanne et Suisse romande</title>
+<meta name="description" content="Messina Lights : le premier bar gourmand premium à service illimité en Suisse. Bar à mini-pancakes, bar burrata, bar sur mesure et box de mini-pancakes en livraison. Mariages, anniversaires, baby showers, entreprises.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c1a17;--ink-2:#4a4540;--muted:#7d756d;
+  --paper:#fbf8f3;--cream:#f3ece2;--sand:#e8dfd1;
+  --gold:#b48a4a;--gold-2:#8f6a33;--rose:#e9c9c3;
+  --card:#fff;--line:#e4dbcd;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold-2)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) 0 max(20px,env(safe-area-inset-right))}
+.eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:15px 30px;border-radius:2px;font-weight:500;letter-spacing:.06em;font-size:.86rem;text-transform:uppercase;transition:background .2s}
+.btn:hover{background:var(--gold-2)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.wa{background:#1f8a55}
+.btn.wa:hover{background:#176a41}
+
+.demo{background:var(--ink);color:#fff;font-size:.85rem;text-align:center;padding:8px 12px;line-height:1.4;font-weight:400}
+.demo a{color:#ecc98a;font-weight:600}
+
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:46px;height:46px;border-radius:50%}
+.brand b{font-family:var(--serif);font-size:1.45rem;font-weight:600;letter-spacing:.02em}
+.brand small{display:block;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:400;line-height:1}
+nav{display:flex;gap:28px;font-size:.84rem;letter-spacing:.08em;text-transform:uppercase;font-weight:400}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--gold-2)}
+.tel{font-weight:500;color:var(--ink);text-decoration:none;white-space:nowrap}
+@media(max-width:860px){nav{display:none}}
+
+.hero{position:relative;min-height:88vh;display:grid;align-items:end;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,26,23,.1) 0%,rgba(28,26,23,.25) 45%,rgba(28,26,23,.85) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:120px;padding-bottom:80px}
+.hero .eyebrow{color:#ecc98a}
+.hero h1{font-size:clamp(2.6rem,6.5vw,5rem);max-width:12ch;font-weight:500}
+.hero h1 em{font-style:italic;color:#ecc98a}
+.hero p{max-width:52ch;font-size:1.12rem;margin:22px 0 32px;color:#eee6da}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn{background:#fff;color:var(--ink)}
+.hero .btn:hover{background:#ecc98a}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.hero .btn.ghost:hover{background:#fff;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:38px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#d9cfbf}
+
+section{padding:96px 0}
+.intro{background:var(--paper)}
+.intro .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.intro h2{font-size:clamp(2rem,4vw,3rem)}
+.intro p{color:var(--ink-2);font-size:1.05rem}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.fact{border-top:1px solid var(--gold);padding-top:14px}
+.fact b{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:600;line-height:1}
+.fact span{font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+.intro figure{margin:0;position:relative}
+.intro figure img{border-radius:3px;aspect-ratio:4/5;object-fit:cover}
+.intro figure figcaption{position:absolute;left:-24px;bottom:34px;background:var(--card);padding:16px 22px;border-left:3px solid var(--gold);font-family:var(--serif);font-size:1.25rem;font-style:italic;box-shadow:0 14px 40px rgba(28,26,23,.12);max-width:260px;line-height:1.3}
+
+.why{background:var(--cream)}
+.why h2{font-size:clamp(2rem,4vw,2.8rem);text-align:center;margin-bottom:12px}
+.why .lead{text-align:center;color:var(--ink-2);max-width:60ch;margin:0 auto 56px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:var(--card);padding:34px 28px;border-radius:3px;border:1px solid var(--line)}
+.card .n{font-family:var(--serif);color:var(--gold);font-size:1.5rem;font-style:italic;margin-bottom:14px}
+.card h3{font-size:1.3rem;margin-bottom:10px}
+.card p{margin:0;color:var(--ink-2);font-size:.96rem}
+
+.offres{background:var(--paper)}
+.offres header.sec{position:static;background:none;border:0;backdrop-filter:none;display:block;margin-bottom:60px}
+.offres header.sec .wrap{display:block;height:auto}
+.offres h2{font-size:clamp(2rem,4vw,3rem)}
+.offre{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:60px 0;border-top:1px solid var(--line)}
+.offre:last-of-type{border-bottom:1px solid var(--line)}
+.offre.flip .txt{order:2}
+.offre img{border-radius:3px;aspect-ratio:4/3;object-fit:cover}
+.offre h3{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:16px}
+.offre p{color:var(--ink-2)}
+.specs{display:grid;grid-template-columns:repeat(3,auto);gap:14px 30px;margin:26px 0 30px;font-size:.84rem}
+.specs div b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:600;color:var(--ink);line-height:1.1}
+.specs div span{color:var(--muted);letter-spacing:.04em}
+.price{font-family:var(--serif);font-size:2.4rem;font-weight:600;color:var(--gold-2);line-height:1}
+.price small{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:400;display:block;margin-top:6px;letter-spacing:.04em}
+.toppings{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toppings span{background:var(--cream);border:1px solid var(--line);padding:5px 12px;border-radius:30px;font-size:.8rem;color:var(--ink-2)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mosaic img{aspect-ratio:1;object-fit:cover;border-radius:3px}
+
+.livraison{background:var(--ink);color:#f3ece2}
+.livraison .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.livraison .eyebrow{color:#ecc98a}
+.livraison h2{font-size:clamp(2rem,4vw,2.9rem);color:#fff}
+.livraison p{color:#d9cfbf}
+.steps{display:grid;gap:18px;margin:30px 0;padding:0;list-style:none}
+.steps li{display:flex;gap:18px;align-items:flex-start}
+.steps li i{font-style:normal;font-family:var(--serif);font-size:1.4rem;color:#ecc98a;width:34px;height:34px;border:1px solid rgba(236,201,138,.5);border-radius:50%;display:grid;place-items:center;flex-shrink:0}
+.steps li b{display:block;color:#fff;font-weight:500}
+.steps li span{font-size:.92rem;color:#c9bda9}
+.livraison img{border-radius:3px;aspect-ratio:4/5;object-fit:cover}
+
+.galerie{background:var(--cream);padding-bottom:70px}
+.galerie h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:34px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.gal img.tall{grid-row:span 2}
+.gal img.wide{grid-column:span 2}
+
+.fondatrice{background:var(--paper)}
+.fondatrice .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.fondatrice img{border-radius:3px;aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
+.fondatrice h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:18px}
+.fondatrice p{color:var(--ink-2)}
+.fondatrice blockquote{margin:30px 0 0;padding-left:22px;border-left:2px solid var(--gold);font-family:var(--serif);font-size:1.45rem;font-style:italic;line-height:1.35;color:var(--ink)}
+.refs{margin-top:60px;border-top:1px solid var(--line);padding-top:36px}
+.refs p{text-align:center;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 26px}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:26px 54px}
+.logos img{height:44px;width:auto;filter:grayscale(1);opacity:.65;transition:all .2s}
+.logos img:hover{filter:none;opacity:1}
+
+.contact{background:var(--cream)}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.contact h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:14px}
+.contact p{color:var(--ink-2)}
+.coords{list-style:none;padding:0;margin:30px 0;display:grid;gap:16px}
+.coords li{display:flex;gap:16px;align-items:flex-start}
+.coords li i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;flex-shrink:0;color:var(--gold-2);font-size:.95rem}
+.coords li b{display:block;font-weight:500}
+.coords li span,.coords li a{color:var(--ink-2);text-decoration:none;font-size:.96rem}
+.coords li a:hover{color:var(--gold-2)}
+.form{background:var(--card);padding:38px;border-radius:3px;border:1px solid var(--line)}
+.form label{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px;font-weight:500}
+.form input,.form select,.form textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:2px;font:inherit;font-size:.96rem;background:var(--paper);color:var(--ink)}
+.form textarea{min-height:110px;resize:vertical}
+.form .btn{width:100%;text-align:center;margin-top:22px;border:0;cursor:pointer}
+.form .note{font-size:.8rem;color:var(--muted);margin:14px 0 0;text-align:center}
+.socials{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.socials a{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:30px;background:var(--card)}
+.socials a:hover{border-color:var(--gold)}
+
+footer{background:var(--ink);color:#c9bda9;font-size:.84rem;padding:34px 0}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#ecc98a;text-decoration:none}
+
+@media(max-width:900px){
+  .intro .grid,.offre,.livraison .grid,.fondatrice .grid,.contact .grid{grid-template-columns:1fr;gap:38px}
+  .offre.flip .txt{order:0}
+  .cards{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
+  .intro figure figcaption{left:12px}
+  section{padding:70px 0}
+  .hero{min-height:78vh}
+}
+@media(max-width:560px){
+  body{font-size:16px}
+  .cards{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .specs{grid-template-columns:1fr 1fr}
+  .gal img.tall,.gal img.wide{grid-row:auto;grid-column:auto}
+  header .wrap{height:66px}
+  .brand b{font-size:1.2rem}
+  .form{padding:26px 20px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">Proposition de nouveau site pour Messina Lights, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo-noir.jpg" alt="Logo Messina Lights"><span><b>Messina Lights</b><small>Bar gourmand premium</small></span></a>
+    <nav><a href="#bars">Nos bars</a><a href="#livraison">Livraison</a><a href="#galerie">Galerie</a><a href="#fany">Qui sommes-nous</a><a href="#contact">Contact</a></nav>
+    <a class="tel" href="tel:+41786129711">078 612 97 11</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="bg" src="img/img-5157.jpg" alt="Le bar gourmand Messina Lights installé dans un jardin, sous un parasol">
+  <div class="wrap">
+    <div class="eyebrow">Premier bar gourmand premium à service illimité en Suisse</div>
+    <h1>Plus qu'un traiteur, <em>une expérience gourmande</em>.</h1>
+    <p>Un bar élégant, mobile et ludique, animé par deux hôtes qui préparent mini-pancakes ou burrata en direct, sous les yeux de vos invités. Service illimité, du premier au dernier convive.</p>
+    <div class="cta"><a class="btn" href="#bars">Découvrir nos bars</a><a class="btn ghost" href="#contact">Demander un devis</a></div>
+    <div class="tags"><span>Mariages</span><span>Anniversaires</span><span>Baby showers</span><span>Entreprises</span><span>Marchés &amp; festivals</span></div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Concept unique en Suisse</div>
+      <h2>Le bar gourmand par Messina Lights</h2>
+      <p>Fondé en juin 2025, Messina Lights a lancé le premier bar gourmand premium à service illimité en Suisse. Compact et simple à installer, en intérieur comme en extérieur, le bar devient un véritable pôle d'animation : les invités découvrent les préparations en direct et composent leur création.</p>
+      <p>Deux hôtesses ou serveurs assurent un service fluide et continu. Un format discret, pour un effet remarquable.</p>
+      <div class="facts">
+        <div class="fact"><b>30 à 100</b><span>personnes par événement</span></div>
+        <div class="fact"><b>1h30 à 3h</b><span>de service illimité</span></div>
+        <div class="fact"><b>&lt; 3 m</b><span>d'emprise, intérieur ou extérieur</span></div>
+      </div>
+    </div>
+    <figure>
+      <img src="img/event-bars.jpg" alt="Deux bars Messina Lights installés pour un événement d'entreprise, décorés de fleurs">
+      <figcaption>Des produits frais, suisses et du terroir, préparés minute.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="eyebrow" style="text-align:center">Pourquoi Messina Lights</div>
+    <h2>Un événement exceptionnel, sans effort pour vous</h2>
+    <p class="lead">Nous arrivons, nous installons, nous servons, nous repartons. Vous profitez de vos invités.</p>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h3>Service en live</h3><p>Chaque création est préparée en direct devant vos invités. Un spectacle pour les yeux et les papilles.</p></div>
+      <div class="card"><div class="n">02</div><h3>Quantité illimitée</h3><p>Pendant toute la prestation, vos convives se resservent autant qu'ils le souhaitent. Personne ne repart sur sa faim.</p></div>
+      <div class="card"><div class="n">03</div><h3>Même qualité, du premier au dernier</h3><p>Un service continu, rapide et souriant, jusqu'au dernier invité. Pas de buffet qui s'épuise.</p></div>
+      <div class="card"><div class="n">04</div><h3>Installation élégante et rapide</h3><p>Un bar blanc épuré, un parasol crème, des touches de fleurs : il s'intègre à tous vos décors en quelques minutes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="offres" id="bars">
+  <div class="wrap">
+    <header class="sec"><div class="wrap"><div class="eyebrow">Nos bars gourmands</div><h2>Sucré ou salé, choisissez votre saveur</h2></div></header>
+
+    <article class="offre">
+      <div class="txt">
+        <div class="eyebrow">Animation sucrée · notre best-seller</div>
+        <h3>Le bar à mini-pancakes</h3>
+        <p>Préparés en direct, nos mini-pancakes à base de farine bise ou complète offrent une base légère que chacun personnalise selon ses envies. Option sans gluten, sans lait de vache et sans sucre ajouté sur demande.</p>
+        <div class="toppings"><span>Spéculoos</span><span>Fruits frais</span><span>Chocolat</span><span>Marshmallows</span><span>Sauces onctueuses</span><span>Amandes effilées</span><span>Cranberries</span></div>
+        <div class="specs">
+          <div><b>30</b><span>personnes minimum</span></div>
+          <div><b>1h30 à 3h</b><span>selon le nombre d'invités</span></div>
+          <div><b>Illimité</b><span>service sur place</span></div>
+        </div>
+        <div class="price">dès CHF 450.–<small>par prestation, hôtes et installation compris</small></div>
+        <p style="margin-top:26px"><a class="btn" href="#contact">Réserver ce bar</a></p>
+      </div>
+      <div class="mosaic">
+        <img src="img/img-3677.jpg" alt="Cornet de mini-pancakes aux fraises, marshmallows et spéculoos">
+        <img src="img/ml-2.jpg" alt="Le plateau de toppings : spéculoos, fruits frais, copeaux de chocolat, amandes, myrtilles">
+        <img src="img/img-1222.jpg" alt="Mini-pancakes au sucre glace et fraises fraîches">
+        <img src="img/ml-3.jpg" alt="Le bar à mini-pancakes Messina Lights en festival">
+      </div>
+    </article>
+
+    <article class="offre flip">
+      <div class="txt">
+        <div class="eyebrow">Frais &amp; gourmand</div>
+        <h3>Le bar burrata, la fraîcheur raffinée</h3>
+        <p>De généreuses burratas crémeuses accompagnées d'un assortiment coloré : tomates cerises, avocat, melon, fraises, jambon serrano. Sublimées par des vinaigrettes variées et servies avec pains de seigle et complet.</p>
+        <p>Un bar élégant et estival qui apporte une touche chic à vos apéritifs, mariages et événements d'entreprise.</p>
+        <div class="specs">
+          <div><b>30</b><span>personnes minimum</span></div>
+          <div><b>1h30 à 3h</b><span>selon le nombre d'invités</span></div>
+          <div><b>Illimité</b><span>service sur place</span></div>
+        </div>
+        <div class="price">dès CHF 950.–<small>par prestation, hôtes et installation compris</small></div>
+        <p style="margin-top:26px"><a class="btn" href="#contact">Réserver ce bar</a></p>
+      </div>
+      <img src="img/stock-bars.jpg" alt="Burrata crémeuse, tomates cerises et jambon serrano">
+    </article>
+
+    <article class="offre">
+      <div class="txt">
+        <div class="eyebrow">L'offre sur mesure</div>
+        <h3>Le bar découverte, celui qui s'adapte à vos envies</h3>
+        <p>Bar à boissons, bar à hot-dogs ou création entièrement personnalisée : partagez-nous vos envies et le thème de votre événement, nous concevons une animation gourmande unique, pensée pour surprendre vos invités.</p>
+        <p>Avec Messina Lights, votre imagination prend vie avec élégance.</p>
+        <p style="margin-top:26px"><a class="btn ghost" href="#contact">Parler de votre projet</a></p>
+      </div>
+      <img src="img/home-1.jpg" alt="Fany Messina préparant des mini-pancakes en direct" style="aspect-ratio:4/5;object-position:center 20%">
+    </article>
+  </div>
+</section>
+
+<section class="livraison" id="livraison">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Livraison mini-pancakes</div>
+      <h2>Une gourmandise à partager, à la maison comme au bureau</h2>
+      <p>Petit-déjeuner d'équipe, pause-café, réunion, anniversaire ou simple envie : nos box de mini-pancakes, nappés de chocolat, caramel, vanille ou pistache, apportent une touche sucrée et généreuse à chaque occasion.</p>
+      <ul class="steps">
+        <li><i>1</i><div><b>Choisissez votre box</b><span>Pour les particuliers comme pour les entreprises, en petite ou grande quantité.</span></div></li>
+        <li><i>2</i><div><b>Commandez la veille sur WhatsApp</b><span>Un message suffit. Nous confirmons l'heure de livraison avec vous.</span></div></li>
+        <li><i>3</i><div><b>Recevez-la le mardi, jeudi ou vendredi</b><span>Livraison tout au long de la journée.</span></div></li>
+      </ul>
+      <a class="btn wa" href="https://wa.me/41768159312">Commander sur WhatsApp</a>
+    </div>
+    <img src="img/img-5363.jpg" alt="Box de mini-pancakes nappés de chocolat, vanille, caramel et pistache">
+  </div>
+</section>
+
+<section class="galerie" id="galerie">
+  <div class="wrap">
+    <div class="eyebrow">En images</div>
+    <h2>Nos bars en action</h2>
+    <div class="gal">
+      <img class="tall" src="img/img-5157.jpg" alt="Le bar Messina Lights dans un jardin">
+      <img class="wide" src="img/event-bars.jpg" alt="Deux bars installés pour un événement d'entreprise">
+      <img src="img/img-5359.jpg" alt="Box de mini-pancakes">
+      <img src="img/ml-2.jpg" alt="Plateau de toppings">
+      <img src="img/img-3677.jpg" alt="Cornet de mini-pancakes aux fraises">
+      <img src="img/ml-3.jpg" alt="Le bar en festival sous chapiteau">
+      <img src="img/img-5367.jpg" alt="Mini-pancakes décorés de smarties et vermicelles">
+    </div>
+  </div>
+</section>
+
+<section class="fondatrice" id="fany">
+  <div class="wrap">
+    <div class="grid">
+      <img src="img/ml-7.jpg" alt="Fany Messina derrière son bar à mini-pancakes">
+      <div>
+        <div class="eyebrow">Qui est Messina Lights ?</div>
+        <h2>La passion au service de l'excellence</h2>
+        <p>Messina Lights a été fondé par Fany Messina, titulaire d'un CFC en hôtellerie-restauration et forte de ses expériences dans des établissements prestigieux : le Lausanne Palace, La Prairie à Yverdon, le Beau-Rivage Palace et le restaurant du Théâtre à Lausanne, où elle a cultivé une véritable exigence du service.</p>
+        <p>Dynamique et passionnée, elle met aujourd'hui son savoir-faire au service de vos événements, avec une attention constante aux détails, à la qualité et à l'expérience client. Entrepreneure et maman de deux garçons, elle a créé Messina Lights avec une ambition claire : proposer un concept traiteur original et élégant.</p>
+        <blockquote>« Offrez plus qu'un traiteur à vos convives. »</blockquote>
+      </div>
+    </div>
+    <div class="refs">
+      <p>Ils nous ont fait confiance</p>
+      <div class="logos">
+        <img src="img/ref-equans.webp" alt="Equans Switzerland">
+        <img src="img/ref-hellojune.jpg" alt="Hello June">
+        <img src="img/ref-festivalkid.jpg" alt="Festival Kid">
+        <img src="img/ref-comptoir.png" alt="Comptoir">
+        <img src="img/ref-chiquita.png" alt="Chiquita">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Contact</div>
+      <h2>Organisez votre prochain événement</h2>
+      <p>Demandez dès aujourd'hui votre proposition personnalisée. Nous intervenons à Orbe, Lausanne, Yverdon et dans toute la Suisse romande.</p>
+      <ul class="coords">
+        <li><i>☏</i><div><b>Téléphone</b><a href="tel:+41786129711">078 612 97 11</a></div></li>
+        <li><i>✉</i><div><b>E-mail</b><a href="mailto:contact@messinalights.ch">contact@messinalights.ch</a></div></li>
+        <li><i>⌂</i><div><b>Adresse</b><span>Grand-Rue 11, 1350 Orbe</span></div></li>
+        <li><i>◷</i><div><b>Horaires du bureau</b><span>Lundi à vendredi, 9h à 11h30 et 14h à 17h · fermé le week-end</span></div></li>
+      </ul>
+      <div class="socials">
+        <a href="https://instagram.com/messinalights/">Instagram</a>
+        <a href="https://www.tiktok.com/@messinalights">TikTok</a>
+        <a href="https://facebook.com/p/Messina-lights-61576172955570/">Facebook</a>
+        <a href="https://linkedin.com/in/fany-messina-5a3765182">LinkedIn</a>
+      </div>
+    </div>
+    <form class="form" action="mailto:contact@messinalights.ch" method="post" enctype="text/plain">
+      <label for="nom">Nom</label><input id="nom" name="Nom" required>
+      <label for="email">E-mail</label><input id="email" name="Email" type="email" required>
+      <label for="tel">Téléphone</label><input id="tel" name="Telephone" type="tel">
+      <label for="type">Type d'événement</label>
+      <select id="type" name="Evenement"><option>Mariage</option><option>Anniversaire</option><option>Baby shower</option><option>Événement d'entreprise</option><option>Marché ou festival</option><option>Livraison de box</option><option>Autre</option></select>
+      <label for="msg">Votre message</label><textarea id="msg" name="Message" placeholder="Date, lieu, nombre d'invités, bar souhaité…"></textarea>
+      <button class="btn" type="submit">Demander un devis</button>
+      <p class="note">Réponse sous 24 h les jours ouvrés.</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap row"><span>Messina Lights · Grand-Rue 11, 1350 Orbe · 078 612 97 11</span><span>Démo réalisée par <a href="https://opteamize.ch">Opteamize</a></span></div></footer>
+
+</body>
+</html>
