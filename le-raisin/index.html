@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le Raisin · Hôtel-restaurant, Place de la Palud, Lausanne · depuis 1624</title>
+<meta name="description" content="Le Raisin, hôtel-restaurant au cœur de la vieille ville de Lausanne, Place de la Palud 19. Cuisine du marché, pizzas, pâtes, fondues, suggestions du jour, chambres rénovées et offre week-end Lausanne & Lavaux. 021 312 27 56.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f3; --bg-2:#f2ece2; --ink:#2a2230; --muted:#6f6575; --line:#e3dbd0;
+  --plum:#5b2a63; --plum-2:#43194a; --grape:#b04a7a; --leaf:#5aa05a; --sun:#f0b43c; --sky:#7fb3cf;
+  --serif:Fraunces,Georgia,serif; --sans:"Source Sans 3",system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:500;line-height:1.08}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--grape);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--plum);color:#fff;font-weight:600;text-decoration:none;border:1px solid var(--plum);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--plum-2);border-color:var(--plum-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(251,248,243,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:50px;width:auto}
+.brand span{font-family:var(--serif);font-size:1.5rem;font-weight:500;line-height:1;color:var(--plum)}
+.brand small{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:3px}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--grape)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(84vh,720px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(40,20,45,.15) 0%,rgba(40,20,45,.35) 45%,rgba(40,20,45,.9) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:var(--sun)}
+.hero h1{font-size:clamp(2.7rem,6vw,4.9rem);max-width:15ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{font-style:italic;font-weight:400;color:#f6d98c}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:18px 0 0;color:#eee4ea}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.hero .quick b{display:block;font-weight:600;color:var(--sun);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--plum);color:#fff;padding:14px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;font-weight:600;font-size:.92rem}
+.strip span::before{content:"● ";font-size:.6em;vertical-align:middle}
+.strip span:nth-child(1)::before{color:#c76bb0}.strip span:nth-child(2)::before{color:var(--sun)}.strip span:nth-child(3)::before{color:var(--leaf)}.strip span:nth-child(4)::before{color:var(--sky)}
+
+.jour{padding:70px 0}
+.j-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:start}
+.jour h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:8px 0 14px}
+.jour p{color:var(--muted);margin:0 0 12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px}
+.card h3{font-size:1.5rem;margin-bottom:4px}
+.card .sub{font-size:.9rem;color:var(--muted);margin:0 0 14px}
+.card table{width:100%;border-collapse:collapse}
+.card td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:.97rem}
+.card td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.card td small{display:block;color:var(--muted);font-weight:400;font-size:.88em}
+.card .foot{font-size:.86rem;color:var(--muted);margin:14px 0 0}
+
+.carte{padding:10px 0 70px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2rem,3.8vw,3.1rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:76px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--grape);color:var(--grape)}
+.section{padding:40px 0;border-bottom:1px solid var(--line);scroll-margin-top:140px}
+.section:last-of-type{border-bottom:0}
+.section h2{font-size:clamp(1.8rem,2.8vw,2.4rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-family:var(--serif);font-size:1.08rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.items.one{grid-template-columns:1fr}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-weight:600;font-size:1.02rem}
+.item-head .dots{flex:1;border-bottom:1px dotted #c9bfb3;transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-weight:600;font-size:.92rem}
+.item .d{margin:2px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+.group{margin-top:22px}
+.group h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--grape);font-weight:600;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.glaces{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.glaces span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:.86rem}
+.legal{font-size:.86rem;color:var(--muted);border-left:3px solid var(--sun);padding-left:14px;margin-top:22px}
+
+.hotel{background:var(--plum);color:#f6eef7;padding:80px 0}
+.hotel .label{color:var(--sun)}
+.h-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hotel h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 16px;color:#fff}
+.hotel p{margin:0 0 14px;color:#dccfe0}
+.hotel img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.rates{width:100%;border-collapse:collapse;margin-top:18px}
+.rates td{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.18);vertical-align:top}
+.rates td:last-child{text-align:right;white-space:nowrap;font-weight:600;color:#fff}
+.rates td small{display:block;color:#c9b8cf;font-size:.86em}
+.hotel .foot{font-size:.88rem;color:#c9b8cf;margin-top:12px}
+.hotel .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.hotel .btn{background:var(--sun);border-color:var(--sun);color:#2a1a08}
+.hotel .btn:hover{background:#ffc75a;border-color:#ffc75a}
+.hotel .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+
+.weekend{padding:80px 0;background:var(--bg-2)}
+.weekend h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:8px 0 10px}
+.weekend .intro{color:var(--muted);max-width:60ch;margin:0 0 26px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.step b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:500;margin-bottom:6px}
+.step small{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grape);font-weight:600;margin-bottom:8px}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.offer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;background:var(--plum);color:#fff;border-radius:16px;padding:22px 26px}
+.offer .price{font-family:var(--serif);font-size:2rem;font-weight:500}
+.offer ul{margin:6px 0 0;padding-left:18px;color:#dccfe0;font-size:.95rem;columns:2;column-gap:30px}
+.offer .btn{background:var(--sun);border-color:var(--sun);color:#2a1a08}
+
+.infos{padding:80px 0}
+.infos h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--grape);font-weight:600;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.hours td.closed{color:var(--muted);font-weight:400}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--grape)}
+.info .big{font-family:var(--serif);font-size:1.7rem;font-weight:500}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+
+footer{background:var(--plum-2);padding:34px 0 28px;font-size:.88rem;color:#c9b8cf}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .j-grid,.h-grid,.two{grid-template-columns:1fr;gap:34px}
+  .steps{grid-template-columns:1fr}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:40px}
+  .brand span{font-size:1.25rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .jour{padding:46px 0}
+  .carte{padding:10px 0 40px}
+  .hotel,.weekend,.infos{padding:46px 0}
+  .card{padding:20px}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:34px 0;scroll-margin-top:120px}
+  .items{grid-template-columns:1fr}
+  .offer ul{columns:1}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Le Raisin, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Le Raisin<small>Hôtel-restaurant · Palud · 1624</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#jour">Plats du jour</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#hotel">L'hôtel</a></li>
+      <li><a href="#weekend">Week-end découverte</a></li>
+      <li><a href="#infos">Contact &amp; horaires</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213122756"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/salle.jpg" alt="La salle du Raisin, lustres et parquet" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Hôtel-restaurant · Place de la Palud, Lausanne · maison fondée en 1624</p>
+      <h1>Une table et des chambres <em>au cœur de la vieille ville.</em></h1>
+      <p class="lead">Abrité par une bâtisse de 1624 sur la place de la Palud, en zone piétonne, Le Raisin vous accueille tout au long de la journée : cuisine du marché, pizzas et pâtes maison, fondues, suggestions de la semaine. À l'étage, des chambres entièrement rénovées.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41213122756">Réserver une table · 021 312 27 56</a>
+        <a class="btn light" href="#hotel">Réserver une chambre</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi – samedi</b>8h30 – 23h30</div>
+        <div><b>Dimanche &amp; fériés</b>Fermé</div>
+        <div><b>Adresse</b>Place de la Palud 19, 1003 Lausanne</div>
+        <div><b>Parking</b>Riponne, à 50 m</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Cuisine du marché</span><span>Pizzas &amp; pâtes maison</span><span>Fondues moitié-moitié</span><span>Hôtel · chambres rénovées</span>
+  </div></div>
+
+  <section class="jour" id="jour">
+    <div class="wrap j-grid">
+      <div>
+        <p class="label">Du lundi au vendredi</p>
+        <h2>Les suggestions de la semaine.</h2>
+        <p>Chaque semaine, le chef propose ses plats de saison à midi et le soir. Cette page se met à jour en quelques mots : le plat du jour, le vin du mois, la soupe de la semaine.</p>
+        <p>Pour un déjeuner rapide à la Palud ou une fondue entre amis un soir d'hiver, pensez à réserver au 021 312 27 56.</p>
+        <a class="btn ghost" href="#carte">Voir toute la carte</a>
+      </div>
+      <div class="card">
+        <h3>Suggestions</h3>
+        <p class="sub">Servies du lundi au vendredi, midi et soir.</p>
+        <table>
+          <tr><td>Soupe / potage de la semaine<small>Variation du chef</small></td><td>13.–</td></tr>
+          <tr><td>Salade chèvre chaud<small>Salade, crudités, pommes, noix, feuille de brick</small></td><td>28.–</td></tr>
+          <tr><td>Burger Le Raisin<small>Salade, oignons confits, cornichons, cheddar, frites</small></td><td>27.–</td></tr>
+          <tr><td>Tartare de bœuf Le Raisin<small>Aromatisé à la truffe noire, Grana Padano, roquette, pignons, toasts, frites</small></td><td>38.–</td></tr>
+          <tr><td>Moules marinière<small>Moules bouchot, vin blanc, ail, frites</small></td><td>27.–</td></tr>
+          <tr><td>Moules au curry<small>Moules bouchot, crème au curry, frites</small></td><td>28.–</td></tr>
+          <tr><td>Risotto aux champignons<small>Crème, Grana Padano</small></td><td>27.–</td></tr>
+        </table>
+        <p class="foot">Vin du mois : demandez-nous la sélection en cours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte d'hiver</p>
+        <h2>Entrées, fondues, pâtes, pizzas.</h2>
+        <p>Prix en francs suisses, service compris.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#entrees">Entrées</a><a href="#fondues">Fondues</a><a href="#pates">Pâtes</a><a href="#pizzas">Pizzas</a><a href="#desserts">Desserts</a><a href="#enfants">Enfants</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="entrees">
+      <div class="two">
+        <div>
+          <h2>Entrées &amp; à partager</h2>
+          <p class="note">Pour commencer, ou pour l'apéro.</p>
+          <div class="items one">
+            <div class="item"><div class="item-head"><span class="n">Salade mêlée</span><span class="dots"></span><span class="p">10.–</span></div><p class="d">Crudités, sauce salade maison.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Soupe / potage de la semaine</span><span class="dots"></span><span class="p">13.–</span></div><p class="d">Variation du chef.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Salade chèvre chaud (entrée)</span><span class="dots"></span><span class="p">16.–</span></div><p class="d">Salade, pommes, noix, feuille de brick.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Planchette charcuterie, à partager</span><span class="dots"></span><span class="p">24.–</span></div><p class="d">Bresaola, Gruyère, cornichons, oignons.</p></div>
+          </div>
+        </div>
+        <div id="fondues">
+          <h2>Fondues</h2>
+          <p class="note">Minimum 2 personnes, prix par personne.</p>
+          <div class="items one">
+            <div class="item"><div class="item-head"><span class="n">Fondue moitié-moitié</span><span class="dots"></span><span class="p">26.– p.p.</span></div><p class="d">Mélange moitié-moitié « fromagerie Le Gîte », vin blanc, kirsch, ail.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Fondue à la truffe</span><span class="dots"></span><span class="p">27.– p.p.</span></div><p class="d">Le même mélange, aromatisé à la truffe noire.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="pates">
+      <h2>Pâtes</h2>
+      <p class="note">Composez : penne, spaghetti ou tagliolini, avec la sauce de votre choix.</p>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">Napolitaine</span><span class="dots"></span><span class="p">21.–</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Arrabiata</span><span class="dots"></span><span class="p">22.–</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Carbonara</span><span class="dots"></span><span class="p">22.–</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Bolognaise</span><span class="dots"></span><span class="p">23.–</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Pesto</span><span class="dots"></span><span class="p">23.–</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Fromages et basilic</span><span class="dots"></span><span class="p">24.–</span></div></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="pizzas">
+      <h2>Pizzas</h2>
+      <p class="note">Pâte maison, base tomate et mozzarella.</p>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">Margarita</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Mozzarella.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Fungi</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Mozzarella, champignons, olives.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Végétarienne</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Assortiment du chef.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Prosciutto</span><span class="dots"></span><span class="p">20.–</span></div><p class="d">Mozzarella, jambon.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Napolitaine</span><span class="dots"></span><span class="p">20.–</span></div><p class="d">Mozzarella, anchois, câpres, olives.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Le Raisin</span><span class="dots"></span><span class="p">21.–</span></div><p class="d">Mozzarella, jambon, champignons.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Thon</span><span class="dots"></span><span class="p">21.–</span></div><p class="d">Mozzarella, thon, oignons rouges, olives.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Diavola</span><span class="dots"></span><span class="p">22.–</span></div><p class="d">Mozzarella, salami piquant, oignons rouges, olives.</p></div>
+        <div class="item"><div class="item-head"><span class="n">4 saisons</span><span class="dots"></span><span class="p">23.–</span></div><p class="d">Mozzarella, jambon, champignons, poivrons, anchois.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Genovese</span><span class="dots"></span><span class="p">23.–</span></div><p class="d">Mozzarella, Grana Padano, ail, pesto, tomates.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Bresaola</span><span class="dots"></span><span class="p">25.–</span></div><p class="d">Mozzarella, parmesan, bresaola, roquette.</p></div>
+        <div class="item"><div class="item-head"><span class="n">4 fromages</span><span class="dots"></span><span class="p">25.–</span></div><p class="d">Variation de fromages.</p></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="two">
+        <div>
+          <h2>Desserts</h2>
+          <p class="note">Et les glaces Mövenpick, à la boule.</p>
+          <div class="items one">
+            <div class="item"><div class="item-head"><span class="n">Tarte tatin</span><span class="dots"></span><span class="p">14.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Fondant au chocolat</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Cheesecake</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Glaces et sorbets, la boule</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Avec chantilly + 1.50</p></div>
+          </div>
+          <div class="glaces"><span>Vanilla Dream</span><span>Swiss Chocolate</span><span>Espresso Croquant</span><span>Caramelita</span><span>Strawberry</span><span>Chocolate &amp; Salted Caramel</span><span>Stracciatella</span><span>Passion Fruit &amp; Mango</span><span>Lemon &amp; Lime</span><span>Apricot</span><span>Rhum Raisin</span><span>Pruneau</span></div>
+        </div>
+        <div id="enfants">
+          <h2>Pour les enfants</h2>
+          <p class="note">Des portions à leur taille.</p>
+          <div class="items one">
+            <div class="item"><div class="item-head"><span class="n">Kid Pizza</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Margarita.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Kid Pasta</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">À la crème.</p></div>
+          </div>
+          <p class="legal">Carte des vins : chasselas et rouges vaudois, sélection italienne et française. Demandez la carte à table ou laissez-vous conseiller.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hotel" id="hotel">
+    <div class="wrap h-grid">
+      <img src="img/chambre.jpg" alt="Une chambre rénovée de l'hôtel du Raisin">
+      <div>
+        <p class="label">L'hôtel</p>
+        <h2>Dormir au centre historique, à 80 m du métro Riponne.</h2>
+        <p>Toutes les chambres ont été rénovées. Elles disposent d'une salle de bain privative, d'une télévision par câble et du Wi-Fi gratuit. Les suites avec kitchenette conviennent aux longs séjours. Petit-déjeuner et restaurant au rez-de-chaussée.</p>
+        <table class="rates">
+          <tr><td>Chambre 1 lit</td><td>110.–</td></tr>
+          <tr><td>Chambre 2 lits<small>1 personne 110.– à 160.– · 2 personnes 160.– à 180.–</small></td><td>dès 110.–</td></tr>
+          <tr><td>Chambre 4 lits<small>3 personnes 220.– · 4 personnes 290.–</small></td><td>dès 220.–</td></tr>
+          <tr><td>Suite avec cuisine<small>Pour les longs séjours</small></td><td>180.– à 250.–</td></tr>
+        </table>
+        <p class="foot">Prix par nuit. Réduction week-end 25 % et réduction entreprise 25 %, non cumulables.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+41213122756">Réserver une chambre · 021 312 27 56</a>
+          <a class="btn ghost" href="mailto:info@leraisin-lausanne.ch?subject=R%C3%A9servation%20de%20chambre">Écrire à l'hôtel</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="weekend" id="weekend">
+    <div class="wrap">
+      <p class="label">Offre week-end</p>
+      <h2>Découvrez Lausanne, sa vieille ville et le Lavaux.</h2>
+      <p class="intro">Un week-end clé en main depuis la Palud : le marché du samedi, le vignoble en terrasses du Lavaux, un souper au Raisin, une nuit à l'hôtel et le Musée Olympique le dimanche.</p>
+      <div class="steps">
+        <div class="step"><small>Samedi matin</small><b>Lausanne, son marché &amp; sa vieille ville</b><p>Un visage de terroir, local et pittoresque. Le marché invite à la flânerie, la vieille ville vous fait voyager dans le temps.</p></div>
+        <div class="step"><small>Samedi après-midi</small><b>Le Lavaux, vignoble en terrasses</b><p>Classé au patrimoine mondial de l'UNESCO, un paysage à couper le souffle. Un tour en Lavaux Express vous le fait découvrir.</p></div>
+        <div class="step"><small>Dimanche</small><b>Le Musée Olympique</b><p>Après le souper avec menu dégustation et une nuit délassante à l'hôtel, le Musée Olympique vous divertit, instruit et étonne.</p></div>
+      </div>
+      <div class="offer">
+        <div>
+          <div class="price">390.– pour 2 personnes</div>
+          <ul><li>Visite du Lavaux en petit train</li><li>Souper avec apéritif de bienvenue</li><li>Nuit d'hôtel</li><li>Visite du Musée Olympique</li><li>Carte des transports publics</li></ul>
+          <p style="margin:8px 0 0;font-size:.86rem;color:#c9b8cf">Non compris : le trajet aller-retour jusqu'à Lausanne.</p>
+        </div>
+        <a class="btn" href="mailto:info@leraisin-lausanne.ch?subject=Offre%20week-end%20d%C3%A9couverte">Réserver le week-end</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Contact &amp; horaires</p>
+      <h2>Place de la Palud 19.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Lundi – samedi</td><td>08:30 – 23:30</td></tr>
+            <tr><td>Dimanche</td><td class="closed">fermé</td></tr>
+            <tr><td>Jours fériés</td><td class="closed">fermé</td></tr>
+          </table>
+          <p class="tip">Réservation de table au 021 312 27 56 ou par e-mail, 24 heures à l'avance. Espace privé pour banquets, séminaires et cocktails.</p>
+        </div>
+        <div class="info">
+          <h3>Accès</h3>
+          <p>Le Raisin<br>Place de la Palud 19<br>1003 Lausanne</p>
+          <p class="tip">Zone piétonne. Métro M2, arrêt Riponne – Maurice Béjart, à 80 m. Parking Riponne à 50 m.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Le+Raisin,+Place+de+la+Palud+19,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Nous contacter</h3>
+          <p><a class="plain big" href="tel:+41213122756">021 312 27 56</a></p>
+          <p><a class="plain" href="mailto:info@leraisin-lausanne.ch">info@leraisin-lausanne.ch</a></p>
+          <p class="tip">Suggestions et commentaires bienvenus.</p>
+          <a class="btn" href="tel:+41213122756">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Le Raisin · Hôtel-restaurant · Place de la Palud 19, 1003 Lausanne · maison fondée en 1624</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Le Raisin · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
