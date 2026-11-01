@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Oh! Liban · Restaurant &amp; traiteur libanais · Lausanne</title>
+<meta name="description" content="Oh! Liban, premier restaurant libanais de Lausanne, depuis 2009. Buffet de mezzés au poids à midi, buffet et grillades le soir, traiteur pour vos événements. Avenue de la Gare 29. 021 311 57 56.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#faf6ef; --cream-2:#f1eadc; --ink:#231f1c; --muted:#6a625a; --line:#e1d8c8;
+  --cedar:#1f6b3a; --cedar-2:#17522c; --red:#c8102e; --red-2:#a30d25; --gold:#c9a24d; --white:#fff;
+  --serif:"Playfair Display",Georgia,serif; --sans:Raleway,Inter,system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;line-height:1.1}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:6px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--red);font-size:.92rem;transition:.2s}
+.btn:hover{background:var(--red-2);border-color:var(--red-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.green{background:var(--cedar);border-color:var(--cedar)}
+.btn.green:hover{background:var(--cedar-2);border-color:var(--cedar-2)}
+.btn.light{background:#fff;color:var(--cedar-2);border-color:#fff}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(250,246,239,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand img{height:50px;width:auto}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.88rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--red)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(84vh,720px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,14,10,.25) 0%,rgba(20,14,10,.3) 40%,rgba(20,14,10,.85) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:#f3d58a}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.4rem);max-width:16ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{font-style:italic;color:#f3d58a}
+.hero .lead{font-size:1.12rem;max-width:54ch;margin:18px 0 0;color:#f1eadc}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.93rem}
+.hero .quick b{display:block;font-weight:700;color:#f3d58a;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:3px}
+
+.formules{padding:70px 0 20px}
+.formules h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 28px;max-width:26ch;text-wrap:balance}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.f{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.f img{aspect-ratio:16/9;object-fit:cover}
+.f .b{padding:26px 28px 28px}
+.f .when{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cedar);font-weight:700}
+.f h3{font-size:1.7rem;margin:6px 0 10px}
+.f p{margin:0 0 10px;color:var(--muted)}
+.f .pill{display:inline-block;background:var(--cream-2);border-radius:999px;padding:4px 12px;font-size:.84rem;font-weight:600;margin:8px 8px 0 0}
+
+.sugg{padding:60px 0}
+.sugg-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.sugg .card{background:var(--cedar-2);color:#fff;border-radius:16px;padding:34px 36px;position:relative;overflow:hidden}
+.sugg .card::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.06)}
+.sugg .card .label{color:#f3d58a}
+.sugg .card h2{font-size:2.2rem;margin:6px 0 10px}
+.sugg .card p{margin:0 0 10px;color:#e3ecdf}
+.sugg .card .wk{font-size:.82rem;color:#b9d2bf;margin-top:14px}
+.sugg h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 16px}
+.sugg p{color:var(--muted);margin:0 0 12px}
+
+.carte{padding:40px 0 80px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2rem,3.8vw,3.1rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:78px;z-index:10;background:var(--cream);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--red);color:var(--red)}
+.section{padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:140px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:320px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(1.7rem,2.8vw,2.3rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-family:var(--serif)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:16px 36px}
+.item b{display:block;font-family:var(--serif);font-weight:600;font-size:1.08rem}
+.item b i{font-style:normal;font-family:var(--sans);font-weight:600;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cedar);margin-left:8px;vertical-align:middle}
+.item p{margin:3px 0 0;color:var(--muted);font-size:.93rem;line-height:1.45}
+.sec-photo{position:sticky;top:140px}
+.sec-photo img{aspect-ratio:4/5;object-fit:cover;border-radius:12px;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-family:var(--serif);font-size:.92rem;color:var(--muted)}
+.legal{font-size:.86rem;color:var(--muted);border-left:3px solid var(--cedar);padding-left:14px;margin-top:28px}
+
+.galerie{padding:0 0 80px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.gal img{aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+
+.traiteur{background:var(--cedar-2);color:#fff;padding:80px 0}
+.traiteur .label{color:#f3d58a}
+.t-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.traiteur h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 18px}
+.traiteur p{margin:0 0 14px;color:#dfe9e0}
+.traiteur ul{margin:16px 0 22px;padding:0;list-style:none;display:grid;gap:8px}
+.traiteur li{padding-left:24px;position:relative}
+.traiteur li::before{content:"✓";position:absolute;left:0;color:#f3d58a;font-weight:700}
+.traiteur .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.traiteur .pics img{border-radius:12px;aspect-ratio:3/4;object-fit:cover}
+.traiteur .pics img:nth-child(2){margin-top:34px}
+
+.histoire{padding:80px 0}
+.h-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.histoire h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 18px}
+.histoire p{color:var(--muted);margin:0 0 14px}
+.histoire img{border-radius:16px;aspect-ratio:4/5;object-fit:cover}
+.avis{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.quote p{font-family:var(--serif);font-style:italic;margin:0 0 8px;font-size:1rem;color:var(--ink)}
+.quote cite{font-style:normal;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700}
+
+.infos{background:var(--cream-2);padding:80px 0}
+.infos h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:600;color:var(--cedar-2)}
+.hours td.closed{color:var(--muted);font-weight:400}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--line)}
+.info .big{font-family:var(--serif);font-size:1.6rem;font-weight:600;color:var(--cedar-2)}
+.info .tip{font-size:.9rem;color:var(--muted);margin-top:10px}
+
+footer{background:#17221b;padding:34px 0 28px;font-size:.88rem;color:#aab8ad}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot .soc{display:flex;gap:18px}
+.foot .soc a{text-decoration:none;font-weight:600;color:#fff}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .f-grid,.sugg-grid,.t-grid,.h-grid{grid-template-columns:1fr;gap:34px}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:66px}
+  .brand img{height:42px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:66px;flex-direction:column;gap:0;background:var(--cream);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .formules{padding:46px 0 10px}
+  .sugg,.histoire{padding:46px 0}
+  .carte{padding:30px 0 50px}
+  .traiteur,.infos{padding:46px 0}
+  .galerie{padding:0 0 50px}
+  .sugg .card{padding:26px 22px}
+  .sec-nav{top:66px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:124px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .gal{grid-template-columns:repeat(2,1fr);gap:8px}
+  .traiteur .pics img:nth-child(2){margin-top:20px}
+  .avis{grid-template-columns:1fr}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Oh! Liban, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Oh! Liban, accueil"><img src="img/logo.png" alt="Oh! Liban, depuis 2009"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#formules">Midi &amp; soir</a></li>
+      <li><a href="#carte">Le buffet</a></li>
+      <li><a href="#traiteur">Traiteur</a></li>
+      <li><a href="#histoire">Notre histoire</a></li>
+      <li><a href="#infos">Horaires &amp; accès</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213115756"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/buffet.jpg" alt="Le buffet de mezzés libanais d'Oh! Liban" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Restaurant &amp; traiteur libanais · Lausanne, depuis 2009</p>
+      <h1>Ahlan wa sahlan. <em>Bienvenue.</em></h1>
+      <p class="lead">Le premier restaurant libanais de Lausanne. Une cuisine familiale et maison, préparée par une maman libanaise selon la pure tradition : à midi un buffet d'une vingtaine de mezzés que vous pesez selon votre faim, le soir buffet, grillades et plats traditionnels.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41213115756">Réserver · 021 311 57 56</a>
+        <a class="btn light" href="#carte">Découvrir le buffet</a>
+      </div>
+      <div class="quick">
+        <div><b>Midi</b>Lun – ven 11h30 – 14h</div>
+        <div><b>Soir</b>Jeu – sam 18h30 – 22h</div>
+        <div><b>Adresse</b>Av. de la Gare 29, 1003 Lausanne</div>
+        <div><b>À l'emporter</b>Buffet et plats, tous les jours d'ouverture</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="formules" id="formules">
+    <div class="wrap">
+      <p class="label">Notre concept</p>
+      <h2>Le buffet, à midi comme le soir. Chacun mange selon sa faim.</h2>
+      <div class="f-grid">
+        <div class="f">
+          <img src="img/buffet-soir.jpg" alt="Le buffet dressé dans la salle">
+          <div class="b">
+            <p class="when">Le midi · lundi au vendredi</p>
+            <h3>Buffet de mezzés au poids</h3>
+            <p>Chaque midi, un grand buffet d'une vingtaine de plats chauds et froids. Vous composez votre assiette, elle est pesée : chacun mange selon sa faim, sans gaspillage.</p>
+            <p>Chaque semaine aussi, une suggestion de la cheffe entre 20 et 25 francs : un vrai plat principal libanais, hors mezzés.</p>
+            <span class="pill">Buffet au poids</span><span class="pill">Plat du jour 20–25.–</span><span class="pill">Aussi à l'emporter</span>
+          </div>
+        </div>
+        <div class="f">
+          <img src="img/grande-table.jpg" alt="Une grande table dressée pour le soir">
+          <div class="b">
+            <p class="when">Le soir · jeudi au samedi</p>
+            <h3>Buffet, grillades &amp; plats traditionnels</h3>
+            <p>Le buffet du soir est de retour : une variété de mets libanais raffinés, complétée par des grillades à la carte (shawarma, sikh kabeb, chich taouk) et un ou deux plats traditionnels selon la saison.</p>
+            <p>Pour accompagner, une sélection de vins libanais et locaux, et l'arak, le plus traditionnel des compagnons du mezzé.</p>
+            <span class="pill">Mezzés à volonté</span><span class="pill">Grillades à la carte</span><span class="pill">Vins libanais</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sugg">
+    <div class="wrap sugg-grid">
+      <div class="card">
+        <p class="label">Suggestion de la cheffe · cette semaine</p>
+        <h2>Mloukhié</h2>
+        <p>Recette familiale de mouloukhia : feuilles de corète mijotées avec des morceaux de poulet tendres, ail et coriandre, garnies d'oignons ciselés au vinaigre et de morceaux de pain croustillant. Servie avec du riz aux vermicelles.</p>
+        <p>Un plat réconfortant, un voyage au cœur de la tradition orientale.</p>
+        <p class="wk">Semaine du 3 novembre · entre 20 et 25 francs, sur place ou à l'emporter.</p>
+      </div>
+      <div>
+        <p class="label">Chaque semaine</p>
+        <h2>Un plat traditionnel, hors mezzés.</h2>
+        <p>Aubergines farcies, haricots à la sauce tomate fraîche et viande de veau hachée, riz au poulet et noix, choux-fleurs à la sauce coriandre, fatté… La cheffe change de plat chaque semaine, au gré de son inspiration et de la saison.</p>
+        <p>Le plat de la semaine se met à jour ici chaque lundi, en même temps que l'ardoise du restaurant.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte du buffet</p>
+        <h2>Les mezzés de la maison</h2>
+        <p>Froids, chauds, grillades et desserts : tout est fait maison, selon des recettes transmises de génération en génération. Certains mets changent en fonction de l'inspiration de la cheffe.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections du buffet">
+        <a href="#froids">Mezzés froids</a><a href="#chauds">Mezzés chauds</a><a href="#grillades">Grillades &amp; plats</a><a href="#desserts">Desserts</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="froids">
+      <div class="sec-grid">
+        <div>
+          <h2>Mezzés froids</h2>
+          <p class="note">Huile d'olive, citron, herbes fraîches.</p>
+          <div class="items">
+            <div class="item"><b>Taboulé</b><p>Salade de persil, tomates, menthe, oignons de printemps, blé concassé, épices maison, huile d'olive et citron.</p></div>
+            <div class="item"><b>Houmous</b><p>Purée de pois chiches assaisonnée à la crème de sésame et citron.</p></div>
+            <div class="item"><b>M'tabal</b><p>Caviar d'aubergines cuites au four, crème de sésame et citron.</p></div>
+            <div class="item"><b>Wara' inab</b><p>Feuilles de vigne à l'huile d'olive et citron, farcies de riz, tomates, oignons et persil.</p></div>
+            <div class="item"><b>Mousakaa</b><p>Aubergines fondantes, poivrons et pois chiches dans une sauce de tomate fraîche, oignons et ail, parfumée au cumin.</p></div>
+            <div class="item"><b>Moujadarah</b><p>Salade de lentilles et blé concassé à l'huile d'olive, épices et citron, parsemée d'oignons frits.</p></div>
+            <div class="item"><b>Ardi chaouki</b><p>Salade de cœurs d'artichauts, huile d'olive, ail, citron et persil.</p></div>
+            <div class="item"><b>Coussa bel zeit</b><p>Mini courgettes farcies de riz, tomates, oignons et persil, huile d'olive, citron et menthe séchée.</p></div>
+            <div class="item"><b>Sbenegh bel zeit</b><p>Épinards cuisinés à l'huile d'olive, oignons, ail, épices et citron, oignons frits.</p></div>
+            <div class="item"><b>Salatet malfouf</b><p>Salade de chou blanc cru et tomates à la menthe séchée, ail, huile d'olive et citron.</p></div>
+            <div class="item"><b>Loubia bel zeit</b><p>Haricots verts dans une sauce tomate fraîche aux poivrons, oignons, ail et épices libanaises.</p></div>
+            <div class="item"><b>Makdous</b><p>Pickles de mini aubergines à l'huile d'olive, farcies de noix, poivrons et ail.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/mezzes-table.jpg" alt="Une table couverte de mezzés libanais"><figcaption>Une vingtaine de mezzés chaque midi.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="chauds">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/g-falafel.jpg" alt="Falafels et sauce au sésame"><figcaption>Falafels croquants, sauce à la crème de sésame.</figcaption></figure>
+        <div>
+          <h2>Mezzés chauds</h2>
+          <p class="note">Rissoles, falafels et fèves, tout juste sortis de cuisine.</p>
+          <div class="items">
+            <div class="item"><b>Falafel</b><p>Boulettes croquantes de pois chiches aux herbes et épices, sauce à la crème de sésame.</p></div>
+            <div class="item"><b>Batata harra</b><p>Pommes de terre en dés, coriandre, citron, ail et huile d'olive.</p></div>
+            <div class="item"><b>Rkakat bel jebné</b><p>Rissoles farcies de fromages de brebis, de chèvre et de vache, persil, oignons et épices.</p></div>
+            <div class="item"><b>Rkakat bel sbenegh</b><p>Rissoles farcies d'épinards en feuilles, citron, oignons et huile d'olive.</p></div>
+            <div class="item"><b>Rkakat bel lahmé</b><p>Rissoles farcies de viande hachée de veau et amandes grillées.</p></div>
+            <div class="item"><b>Kebbé</b><p>Cônes de viande hachée de bœuf et blé concassé, farcis de veau haché et amandes grillées.</p></div>
+            <div class="item"><b>Ojé</b><p>Omelette de courgette, oignons de printemps et graines de fenouil aux épices libanaises.</p></div>
+            <div class="item"><b>Beitenjen me'li</b><p>Aubergines fondantes en morceaux.</p></div>
+            <div class="item"><b>Foul moudamas</b><p>Fèves et pois chiches cuits, citron, ail et crème de sésame.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="grillades">
+      <div class="sec-grid">
+        <div>
+          <h2>Grillades &amp; plats</h2>
+          <p class="note">Au buffet du soir, à la carte.</p>
+          <div class="items">
+            <div class="item"><b>Shawarma <i>traditionnel</i></b><p>Émincé de bœuf sauté aux oignons, cardamome, mastika et épices libanaises.</p></div>
+            <div class="item"><b>Sikh kabeb <i>pure saveur libanaise</i></b><p>Brochette de veau haché, oignons, persil et épices de la cheffe.</p></div>
+            <div class="item"><b>Sikh lahmé <i>incontournable</i></b><p>Brochette de morceaux d'agneau.</p></div>
+            <div class="item"><b>Chich taouk</b><p>Brochette de blancs de poulet aux épices libanaises, sauce aïoli.</p></div>
+            <div class="item"><b>Chich taouk façon Oh! Liban</b><p>Émincé de poulet avec une sauce aux épices libanaises.</p></div>
+            <div class="item"><b>Kafta</b><p>Galettes de veau haché au persil, oignons et épices libanaises, poivrons grillés.</p></div>
+            <div class="item"><b>Riz bel che'rié</b><p>Riz jasmin et vermicelles de blé.</p></div>
+            <div class="item"><b>Riz bel lahmé</b><p>Riz jasmin cuisiné avec du veau haché, amandes grillées et épices libanaises.</p></div>
+            <div class="item"><b>Fatté</b><p>Pain croustillant, pois chiches, sauce onctueuse au yogourt et veau haché, amandes grillées, persil frais et grenade.</p></div>
+          </div>
+          <p class="legal">Origine des viandes : veau et bœuf Suisse · agneau Nouvelle-Zélande · poulet Suisse, Ukraine.</p>
+        </div>
+        <figure class="sec-photo"><img src="img/g-brochettes.jpg" alt="Assiette de grillades libanaises"><figcaption>Grillades à la carte, le soir.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/g-atayef.jpg" alt="Dessert libanais à la fleur d'oranger"><figcaption>Fleur d'oranger et pistaches.</figcaption></figure>
+        <div>
+          <h2>Desserts &amp; boissons</h2>
+          <p class="note">Pour finir en douceur, à la libanaise.</p>
+          <div class="items">
+            <div class="item"><b>Oussmalieh</b><p>Cheveux d'ange garnis d'une crème onctueuse, pistaches et sirop de sucre, parfumé ou non à l'eau de fleur d'oranger.</p></div>
+            <div class="item"><b>M'halabié</b><p>Flan doux au lait, eau de fleur d'oranger, fruits à coque.</p></div>
+            <div class="item"><b>Atayef</b><p>Crêpes libanaises garnies d'une crème à la fleur d'oranger et de pistaches.</p></div>
+            <div class="item"><b>Mini baklawas</b><p>Assortiment au goût fin.</p></div>
+            <div class="item"><b>Vins libanais</b><p>Château Ksara, Château Kefraya, Massaya : blancs, rouges ou rosés, et une sélection de vins locaux.</p></div>
+            <div class="item"><b>Arak</b><p>Boisson anisée à couper d'eau, le compagnon le plus traditionnel du mezzé.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galerie">
+    <div class="wrap gal">
+      <img src="img/g-houmous.jpg" alt="Houmous">
+      <img src="img/g-taboule.jpg" alt="Taboulé">
+      <img src="img/g-feuilles.jpg" alt="Feuilles de vigne roulées à la main">
+      <img src="img/g-fatte.jpg" alt="Fatté">
+      <img src="img/g-kebbe.jpg" alt="Kebbé">
+      <img src="img/g-riz.jpg" alt="Riz aux amandes">
+    </div>
+  </section>
+
+  <section class="traiteur" id="traiteur">
+    <div class="wrap t-grid">
+      <div>
+        <p class="label">Le traiteur</p>
+        <h2>Vos événements, avec les saveurs du Liban.</h2>
+        <p>Anniversaire, mariage, souper de boîte : notre équipe est rodée et heureuse de cuisiner pour vous. Mezzés froids et chauds, viandes et accompagnements, desserts et vins libanais, servis chez vous ou dans vos locaux.</p>
+        <ul>
+          <li>Disponibles du lundi au dimanche, horaires très flexibles</li>
+          <li>Commande dès 300 francs</li>
+          <li>Tout le buffet et tous nos plats existent aussi à l'emporter</li>
+        </ul>
+        <a class="btn light" href="tel:+41767197019">Demander une offre · 076 719 70 19</a>
+      </div>
+      <div class="pics">
+        <img src="img/g-buffet.jpg" alt="Buffet traiteur">
+        <img src="img/terrasse.jpg" alt="La terrasse du restaurant">
+      </div>
+    </div>
+  </section>
+
+  <section class="histoire" id="histoire">
+    <div class="wrap h-grid">
+      <img src="img/facade.jpg" alt="La façade d'Oh! Liban, avenue de la Gare">
+      <div>
+        <p class="label">Notre histoire</p>
+        <h2>Le premier restaurant libanais de Lausanne.</h2>
+        <p>Créé le 17 août 2009, Oh! Liban est né d'une idée d'une famille libanaise installée en Suisse depuis 1990, gâtée depuis des dizaines d'années par les plats de sa maman, et qui souhaitait partager ce bonheur gastronomique quotidien avec les gens de la région. Il n'y avait alors aucun restaurant libanais à Lausanne et ses environs.</p>
+        <p>Le succès, dès le début et jusqu'à aujourd'hui, tient à l'amour et à la passion mis dans la préparation de chaque plat. La cuisine libanaise est connue pour sa finesse, sa variété et ses saveurs méditerranéennes : nous la préparons selon la pure tradition, avec un savoir-faire transmis de génération en génération et une exigence constante de fraîcheur.</p>
+        <div class="avis">
+          <div class="quote"><p>« La nourriture était très fine et les employés sont très sympathiques et très gentils, je recommande à tout le monde d'y manger. »</p><cite>Orhan F.</cite></div>
+          <div class="quote"><p>« Meilleur rapport qualité-prix et service de Romandie pour la cuisine libanaise. »</p><cite>Chadi A.</cite></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; accès</p>
+      <h2>À deux pas de la gare de Lausanne.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Lundi – mercredi</td><td>11:30 – 14:00</td></tr>
+            <tr><td>Jeudi – vendredi</td><td>11:30 – 14:00 · 18:30 – 22:00</td></tr>
+            <tr><td>Samedi</td><td>18:30 – 22:00</td></tr>
+            <tr><td>Dimanche</td><td class="closed">fermé</td></tr>
+          </table>
+          <p class="tip">Traiteur disponible 7 jours sur 7 sur commande.</p>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Oh! Liban<br>Avenue de la Gare 29<br>1003 Lausanne</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Oh!+Liban,+Avenue+de+la+Gare+29,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver · commander</h3>
+          <p><a class="plain big" href="tel:+41213115756">021 311 57 56</a></p>
+          <p><a class="plain" href="tel:+41767197019">076 719 70 19</a> (traiteur)</p>
+          <p><a class="plain" href="mailto:info@ohliban.ch">info@ohliban.ch</a></p>
+          <a class="btn green" href="https://wa.me/41767197019" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Oh! Liban · Restaurant &amp; traiteur libanais · Lausanne, depuis 2009</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Oh! Liban · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
