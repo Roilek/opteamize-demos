@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Au Canard Pékinois · Cuisine cantonaise de Hong Kong · Chauderon, Lausanne</title>
+<meta name="description" content="Au Canard Pékinois, Place Chauderon 16 à Lausanne, depuis 1996. Cuisine cantonaise de Hong Kong labellisée Fait Maison, dim sum, canard pékinois, et le plus grand choix de thés chinois dans un restaurant chinois en Suisse. 021 329 03 23.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=Figtree:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f8f4ec; --paper-2:#f0e9db; --ink:#1f1a17; --muted:#6c625a; --line:#dfd5c3;
+  --lacquer:#9b1b1b; --lacquer-2:#7a1414; --gold:#c49a3c; --tea:#4f6b4a; --wood:#2b1d16;
+  --serif:Cormorant,Georgia,serif; --sans:Figtree,Inter,system-ui,sans-serif; --tc:"Noto Serif TC",serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:500;line-height:1.08}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--lacquer);font-weight:600}
+.zh{font-family:var(--tc);color:var(--gold);font-size:.95em;letter-spacing:.2em;margin-left:10px;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:4px;background:var(--lacquer);color:#fff;font-weight:500;text-decoration:none;border:1px solid var(--lacquer);font-size:.92rem;transition:.2s}
+.btn:hover{background:var(--lacquer-2);border-color:var(--lacquer-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center;font-weight:400}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(248,244,236,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:50px;width:auto}
+.brand span{font-family:var(--serif);font-size:1.3rem;font-weight:600;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-top:3px}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:500;font-size:.86rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--gold)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(84vh,720px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(25,12,8,.25) 0%,rgba(25,12,8,.3) 40%,rgba(25,12,8,.88) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:var(--gold)}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);max-width:16ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{font-style:italic;color:#f0d79a}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:18px 0 0;color:#ece2d2}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.28);font-size:.93rem}
+.hero .quick b{display:block;font-weight:600;color:var(--gold);font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--lacquer);color:#fff;padding:16px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;font-weight:500;font-size:.93rem}
+.strip span::before{content:"◆ ";color:var(--gold);font-size:.7em;vertical-align:middle}
+
+.piliers{padding:70px 0 20px}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pil{position:relative;border-radius:14px;overflow:hidden;min-height:360px;display:grid;align-items:end;isolation:isolate;color:#fff;text-decoration:none}
+.pil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.pil:hover img{transform:scale(1.04)}
+.pil::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(25,12,8,.9) 100%)}
+.pil div{padding:24px}
+.pil h2{font-size:1.9rem;margin:4px 0 6px}
+.pil p{margin:0;color:#e4d9c8;font-size:.95rem}
+.pil .label{color:var(--gold)}
+
+.midi{padding:70px 0}
+.midi-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.midi h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 14px}
+.midi p{color:var(--muted);margin:0 0 12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+.card h3{font-size:1.5rem;margin-bottom:4px}
+.card .sub{font-size:.86rem;color:var(--muted);margin:0 0 14px}
+.card table{width:100%;border-collapse:collapse}
+.card td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:.95rem}
+.card td:first-child{font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.7rem;width:92px;padding-top:12px;color:var(--lacquer)}
+.card td:last-child{text-align:right;white-space:nowrap;font-weight:500}
+.card td small{display:block;color:var(--muted);font-weight:300}
+.card .foot{font-size:.84rem;color:var(--muted);margin:14px 0 0}
+
+.carte{padding:30px 0 70px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2rem,3.8vw,3.1rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:78px;z-index:10;background:var(--paper);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.8rem;font-weight:500;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--lacquer);color:var(--lacquer)}
+.section{padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:140px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:320px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(1.8rem,2.8vw,2.4rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-family:var(--serif);font-size:1.1rem}
+.group{margin-top:22px}
+.group h3{font-family:var(--sans);font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--lacquer);font-weight:600;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .no{font-size:.72rem;color:var(--muted);min-width:2.4em}
+.item-head .n{font-family:var(--serif);font-size:1.12rem;font-weight:600}
+.item-head .dots{flex:1;border-bottom:1px dotted #bdb09a;transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-size:.88rem;font-weight:500}
+.item .d{margin:2px 0 0 2.9em;color:var(--muted);font-size:.9rem;line-height:1.4}
+.sec-photo{position:sticky;top:140px}
+.sec-photo img{aspect-ratio:4/5;object-fit:cover;border-radius:12px;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-family:var(--serif);font-size:1rem;color:var(--muted)}
+.legal{font-size:.84rem;color:var(--muted);border-left:3px solid var(--gold);padding-left:14px;margin-top:26px}
+
+.the{background:var(--wood);color:#f3ebdd;padding:80px 0}
+.the .label{color:var(--gold)}
+.the-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.the h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:8px 0 16px;color:#fff}
+.the p{margin:0 0 14px;color:#d8ccb8}
+.the .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.the .pics img{border-radius:12px;aspect-ratio:3/4;object-fit:cover}
+.the .pics img:nth-child(2){margin-top:34px}
+.fam{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.fam div{border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:12px 14px}
+.fam b{display:block;font-family:var(--serif);font-size:1.15rem;font-weight:500;color:#fff}
+.fam span{font-size:.82rem;color:#c9bca6}
+.the .hours{margin-top:18px;font-size:.92rem;color:#e6dcc8}
+
+.maison{padding:80px 0}
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.maison h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 18px}
+.maison p{color:var(--muted);margin:0 0 14px}
+.maison img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.dist{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.dist span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:.84rem;font-weight:500}
+
+.galerie{padding:0 0 80px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{aspect-ratio:1;object-fit:cover;border-radius:10px}
+
+.infos{background:var(--paper-2);padding:80px 0}
+.infos h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--sans);font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--lacquer);font-weight:600;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours2{width:100%;border-collapse:collapse}
+.hours2 td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours2 td:last-child{text-align:right;white-space:nowrap;font-weight:500}
+.hours2 td.closed{color:var(--muted);font-weight:300}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--line)}
+.info .big{font-family:var(--serif);font-size:1.7rem;font-weight:600}
+.info .tip{font-size:.9rem;color:var(--muted);margin-top:10px}
+
+footer{background:var(--wood);padding:34px 0 28px;font-size:.88rem;color:#b9ad9a}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .p-grid{grid-template-columns:1fr}
+  .pil{min-height:260px}
+  .midi-grid,.the-grid,.m-grid{grid-template-columns:1fr;gap:34px}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:66px}
+  .brand img{height:42px}
+  .brand span{font-size:1.1rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:66px;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .piliers{padding:40px 0 0}
+  .midi,.maison{padding:46px 0}
+  .the,.infos{padding:46px 0}
+  .carte{padding:30px 0 40px}
+  .galerie{padding:0 0 46px}
+  .card{padding:20px}
+  .sec-nav{top:66px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:124px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .fam{grid-template-columns:1fr 1fr}
+  .the .pics img:nth-child(2){margin-top:20px}
+  .gal{gap:8px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pil img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Au Canard Pékinois, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Au Canard Pékinois<small>Cuisine cantonaise · Chauderon</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#midi">À midi</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#the">Espace thé</a></li>
+      <li><a href="#maison">La maison</a></li>
+      <li><a href="#infos">Horaires &amp; réservation</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213290323"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/salle.jpg" alt="La salle principale du Canard Pékinois" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Cuisine cantonaise de Hong Kong · Lausanne, depuis 1996</p>
+      <h1>Nous vous accueillons <em>avec joie et confiance.</em></h1>
+      <p class="lead">Au cœur du quartier de Chauderon, une cuisine cantonaise élaborée par nos soins depuis 1996 et labellisée « Fait Maison » : dim sum, canard pékinois, poulet au basilic. Et, dans notre espace thé, le plus grand choix de thés chinois d'un restaurant chinois en Suisse.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41213290323">Réserver · 021 329 03 23</a>
+        <a class="btn light" href="#carte">Voir la carte</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi – jeudi</b>12h – 14h · 19h – 22h</div>
+        <div><b>Vendredi – samedi</b>12h – 14h30 · 19h – 22h30</div>
+        <div><b>Dimanche</b>Fermé · ouvert les jours fériés</div>
+        <div><b>Adresse</b>Place Chauderon 16, 1003 Lausanne</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Label Fait Maison</span><span>Guide Bleu, La Suisse gourmande</span><span>Top Eats Uber Eats</span><span>Salle climatisée à eau glacée</span>
+  </div></div>
+
+  <section class="piliers">
+    <div class="wrap p-grid">
+      <a class="pil" href="#canard"><img src="img/canard.jpg" alt="Canard laqué"><div><p class="label">La spécialité</p><h2>Le canard pékinois</h2><p>Deux jours de préparation, peau croustillante, crêpes maison. 55.– le demi-canard.</p></div></a>
+      <a class="pil" href="#entrees"><img src="img/dimsum.jpg" alt="Dim sum à la vapeur"><div><p class="label">Faits maison</p><h2>Les dim sum</h2><p>Raviolis vapeur au canard et poivre noir, triangles de bœuf au curry de Hong Kong, rouleaux de printemps.</p></div></a>
+      <a class="pil" href="#the"><img src="img/the.jpg" alt="Service du thé"><div><p class="label">Espace thé &amp; café</p><h2>Plus de 60 thés chinois</h2><p>Importés directement par nos soins, servis à volonté, de 10h à minuit.</p></div></a>
+    </div>
+  </section>
+
+  <section class="midi" id="midi">
+    <div class="wrap midi-grid">
+      <div>
+        <p class="label">À midi</p>
+        <h2>Les propositions de midi<span class="zh">中午介紹</span></h2>
+        <p>Servies au restaurant tous les jours à midi sauf les jours fériés, et à l'espace thé et café tous les jours midi et soir, jours fériés compris.</p>
+        <div class="card">
+          <h3>Les assiettes du jour</h3>
+          <p class="sub">Assiette seule / avec une entrée au choix : salade chinoise, raviolis vapeur au canard et poivre noir, rouleau de printemps aux légumes ou triangles de bœuf au curry de Hong Kong.</p>
+          <table>
+            <tr><td>Lundi</td><td>Tofu sauté à l'ail et au sel de piment, légumes et riz parfumé</td><td>24.– / 31.–</td></tr>
+            <tr><td>Mardi</td><td>Porc laqué rôti à la cantonaise, légumes et riz parfumé</td><td>25.– / 32.–</td></tr>
+            <tr><td>Mercredi</td><td>Crevettes sautées à l'ail, piment séché et sel de piment</td><td>26.– / 33.–</td></tr>
+            <tr><td>Jeudi</td><td>Bœuf croustillant avec riz parfumé</td><td>26.– / 33.–</td></tr>
+            <tr><td>Vendredi</td><td>Le râpé de porc « Yu Xiang » aigre-piquant, riz parfumé</td><td>24.– / 31.–</td></tr>
+            <tr><td>Samedi</td><td>Côtes de porc laquées, légumes et riz parfumé</td><td>25.– / 32.–</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="card" style="margin-top:58px">
+        <h3>Les classiques de midi</h3>
+        <p class="sub">Avec riz parfumé. Riz cantonais à la place du riz vapeur + 5.–, légumes sautés + 6.–. Un supplément de riz est offert, signalez-le à la commande.</p>
+        <table>
+          <tr><td>61A</td><td>Poulet au basilic<small>Haut de cuisse de volaille fraîche suisse</small></td><td>24.–</td></tr>
+          <tr><td>53A</td><td>Canard sauce aigre-douce à l'ananas frais</td><td>24.50</td></tr>
+          <tr><td>56A</td><td>Canard laqué désossé à la minute, légumes</td><td>25.–</td></tr>
+          <tr><td>59A</td><td>Nouilles sautées de canard au soja noir</td><td>24.–</td></tr>
+          <tr><td>82A</td><td>Porc à la sauce aigre-douce</td><td>22.50</td></tr>
+          <tr><td>78A</td><td>Bœuf à la sauce saté</td><td>24.–</td></tr>
+          <tr><td>46A</td><td>Crevettes à la sauce aigre-piquante, légumes</td><td>25.–</td></tr>
+          <tr><td>98AV</td><td>Braisé d'aubergine aigre-piquante<small>Proposition végétarienne</small></td><td>23.–</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte</p>
+        <h2>Cuisine cantonaise, de Hong Kong.</h2>
+        <p>Selon les critères du label Fait Maison (FRC, GastroSuisse, Semaine du Goût, Slow Food), les mets de cette carte sont entièrement élaborés sur place à partir de produits bruts. Les plats marqués * n'y répondent pas.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#canard">Canard</a><a href="#crevettes">Crevettes</a><a href="#boeuf">Bœuf</a><a href="#entrees">Végétarien &amp; entrées</a><a href="#desserts">Desserts</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="canard">
+      <div class="sec-grid">
+        <div>
+          <h2>Canard<span class="zh">鴨類</span></h2>
+          <p class="note">Jadis un mets réservé à l'empereur et l'impératrice, dont la préparation nécessitait deux jours.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="no">北京</span><span class="n">Le canard pékinois</span><span class="dots"></span><span class="p">55.–</span></div><p class="d">La peau croustillante et la chair servies avec vermicelles de riz frits, lanières de cœur de poireau et sauce spéciale, enveloppées dans de fines crêpes maison. Le demi-canard, par personne.</p></div>
+            <div class="item"><div class="item-head"><span class="no">52</span><span class="n">Canard croustillant</span><span class="dots"></span><span class="p">55.–</span></div><p class="d">Avec crêpes maison. Le demi-canard.</p></div>
+            <div class="item"><div class="item-head"><span class="no">56</span><span class="n">Canard laqué à la cantonaise</span><span class="dots"></span><span class="p">38.–</span></div><p class="d">Sauce à l'abricot servie à part. Le demi-canard.</p></div>
+            <div class="item"><div class="item-head"><span class="no">53</span><span class="n">Canard sauté à l'ananas frais</span><span class="dots"></span><span class="p">39.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">55</span><span class="n">Canard au soja noir et poivron</span><span class="dots"></span><span class="p">38.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">57</span><span class="n">Ragoût de canard au piment frais</span><span class="dots"></span><span class="p">38.–</span></div></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/canards-laques.jpg" alt="Canards laqués suspendus en cuisine"><figcaption>Les canards laqués, en cuisine.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="crevettes">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/crevettes.jpg" alt="Crevettes sautées au sel de piment"><figcaption>Crevettes sautées à l'ail et au sel de piment.</figcaption></figure>
+        <div>
+          <h2>Crevettes<span class="zh">蝦類</span></h2>
+          <p class="note">Géantes, en beignets, au wok ou sur plaque chauffante.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="no">40</span><span class="n">Beignets de crevettes</span><span class="dots"></span><span class="p">41.– / 23.–</span></div><p class="d">Portion ou demi-portion.</p></div>
+            <div class="item"><div class="item-head"><span class="no">41</span><span class="n">Crevettes sautées à l'ail, piment séché et sel de piment</span><span class="dots"></span><span class="p">41.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">42</span><span class="n">Crevettes à l'aigre-douce, litchis et ananas frais</span><span class="dots"></span><span class="p">43.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">43</span><span class="n">Crevettes au curry de Hong Kong *</span><span class="dots"></span><span class="p">40.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">44</span><span class="n">Crevettes au gingembre et à l'oignon vert</span><span class="dots"></span><span class="p">40.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">45</span><span class="n">Crevettes au soja noir et aux poivrons</span><span class="dots"></span><span class="p">40.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">46</span><span class="n">Crevettes géantes grillées, sauce aigre-piquante</span><span class="dots"></span><span class="p">43.–</span></div><p class="d">Lait de coco, jus de citron, curry, piment et gingembre, sur plaque chauffante.</p></div>
+            <div class="item"><div class="item-head"><span class="no">47</span><span class="n">Crevettes sautées au piment frais</span><span class="dots"></span><span class="p">42.–</span></div><p class="d">Sur plaque chauffante.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="boeuf">
+      <div class="sec-grid">
+        <div>
+          <h2>Bœuf<span class="zh">牛肉</span></h2>
+          <p class="note">Croustillant, à l'orange, au basilic ou en marmite de terre cuite.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="no">71</span><span class="n">Bœuf croustillant</span><span class="dots"></span><span class="p">35.–</span></div><p class="d">Légèrement épicé.</p></div>
+            <div class="item"><div class="item-head"><span class="no">72</span><span class="n">Bœuf à l'orange caramélisée</span><span class="dots"></span><span class="p">35.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">74</span><span class="n">Bœuf au basilic frais</span><span class="dots"></span><span class="p">35.–</span></div><p class="d">Légèrement épicé.</p></div>
+            <div class="item"><div class="item-head"><span class="no">76</span><span class="n">Bœuf sauté aux piments frais</span><span class="dots"></span><span class="p">36.–</span></div><p class="d">Présenté sur plaque chaude.</p></div>
+            <div class="item"><div class="item-head"><span class="no">77</span><span class="n">Bœuf au curry de Hong Kong *</span><span class="dots"></span><span class="p">36.–</span></div><p class="d">En marmite de terre cuite.</p></div>
+            <div class="item"><div class="item-head"><span class="no">78</span><span class="n">Bœuf sauté à la sauce saté</span><span class="dots"></span><span class="p">36.–</span></div><p class="d">Présenté sur plaque chaude.</p></div>
+          </div>
+          <p class="legal">La carte complète (porc, poulet, poissons, nouilles et riz, menus dégustation) est disponible au restaurant. Volaille fraîche suisse.</p>
+        </div>
+        <figure class="sec-photo"><img src="img/aumonieres.jpg" alt="Aumônières croustillantes"><figcaption>Aumônières croustillantes.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="entrees">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/pousses.jpg" alt="Pousses de haricot mungo"><figcaption>Nos pousses de mungo vert, cultivées maison.</figcaption></figure>
+        <div>
+          <h2>La carte végétarienne<span class="zh">素食篇</span></h2>
+          <p class="note">Tofu, légumes chinois selon arrivage, nouilles et riz.</p>
+          <div class="group"><h3>Potages &amp; entrées</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="no">1V</span><span class="n">Velouté de tofu aux champignons assortis</span><span class="dots"></span><span class="p">13.–</span></div><p class="d">Aigre-piquant.</p></div>
+            <div class="item"><div class="item-head"><span class="no">5V</span><span class="n">Potage clair aux vermicelles et champignons parfumés</span><span class="dots"></span><span class="p">11.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">11V</span><span class="n">Salade à la chinoise</span><span class="dots"></span><span class="p">16.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">25V</span><span class="n">Raviolis vapeur et poêlés au tofu et gingembre (4)</span><span class="dots"></span><span class="p">15.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">26V</span><span class="n">Rouleaux de printemps aux légumes (2) *</span><span class="dots"></span><span class="p">15.–</span></div></div>
+          </div></div>
+          <div class="group"><h3>Plats principaux</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="no">90V</span><span class="n">Tofu à la vapeur sauce soja</span><span class="dots"></span><span class="p">26.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">91V</span><span class="n">Tofu braisé aux légumes verts</span><span class="dots"></span><span class="p">27.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">92V</span><span class="n">Tofu sauté à l'ail et au sel de piment</span><span class="dots"></span><span class="p">27.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">94V</span><span class="n">Légumes chinois</span><span class="dots"></span><span class="p">24.–</span></div><p class="d">Selon arrivage.</p></div>
+            <div class="item"><div class="item-head"><span class="no">95V</span><span class="n">Braisé de champignons parfumés aux légumes verts</span><span class="dots"></span><span class="p">28.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">96V</span><span class="n">Sauté de légumes « chop suey »</span><span class="dots"></span><span class="p">25.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">98V</span><span class="n">Braisé d'aubergine aigre-piquante</span><span class="dots"></span><span class="p">28.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">121V</span><span class="n">« Ma Po » tofu</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Sauté avec une sauce relevée.</p></div>
+            <div class="item"><div class="item-head"><span class="no">100V</span><span class="n">Nouilles de riz sautées, légumes et champignons parfumés</span><span class="dots"></span><span class="p">27.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">105V</span><span class="n">Vermicelles de riz à la mode Singapour</span><span class="dots"></span><span class="p">29.–</span></div><p class="d">Curry de Hong Kong.</p></div>
+            <div class="item"><div class="item-head"><span class="no">106V</span><span class="n">Nouilles aux germes de soja vert</span><span class="dots"></span><span class="p">17.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">110V</span><span class="n">Nouilles croustillantes grillées au wok aux légumes</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Sauce nature, poivre noir ou soja noir.</p></div>
+            <div class="item"><div class="item-head"><span class="no">107V</span><span class="n">Riz sauté végétarien (bol)</span><span class="dots"></span><span class="p">5.80</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">109V</span><span class="n">Riz parfumé à la vapeur (bol)</span><span class="dots"></span><span class="p">4.40</span></div></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="sec-grid">
+        <div>
+          <h2>Desserts<span class="zh">甜品</span></h2>
+          <p class="note">Fruits frais, beignets et desserts spéciaux.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="no">142</span><span class="n">Assiette de fruits frais</span><span class="dots"></span><span class="p">15.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">156</span><span class="n">Ananas frais</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">143</span><span class="n">Litchis *</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">144</span><span class="n">Beignets de pomme ou de banane, glace vanille *</span><span class="dots"></span><span class="p">15.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">146</span><span class="n">Beignets d'ananas, glace vanille *</span><span class="dots"></span><span class="p">16.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">147</span><span class="n">Pomme ou fraise caramélisée</span><span class="dots"></span><span class="p">18.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="no">150</span><span class="n">Glaces et sorbets 100 % naturels (1 boule) *</span><span class="dots"></span><span class="p">4.50</span></div><p class="d">Caramel, chocolat, fraise, mocca, noix de coco, pistache, vanille · sorbets citron, mangue, orange sanguine · sésame noir 5.60</p></div>
+            <div class="item"><div class="item-head"><span class="no">149</span><span class="n">Neige dans le soleil</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Glace vanille enrobée d'une pâte frite, fruits frais.</p></div>
+            <div class="item"><div class="item-head"><span class="no">151</span><span class="n">Purée d'haricot rouge à la noix de coco</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Chaud et froid.</p></div>
+            <div class="item"><div class="item-head"><span class="no">152</span><span class="n">Un trio mystique</span><span class="dots"></span><span class="p">11.–</span></div><p class="d">Dés de gingembre confit, sorbet citron, crème Chantilly.</p></div>
+            <div class="item"><div class="item-head"><span class="no">153</span><span class="n">La fête de la lune</span><span class="dots"></span><span class="p">17.–</span></div><p class="d">Glace à la noix de coco dans un bain de riz gluant noir sucré, fruits frais.</p></div>
+            <div class="item"><div class="item-head"><span class="no">155</span><span class="n">Gâteaux de châtaigne d'eau en beignet, glace vanille</span><span class="dots"></span><span class="p">15.–</span></div></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/rouleaux.jpg" alt="Rouleaux de printemps et dim sum"><figcaption>Rouleaux de printemps maison.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="the" id="the">
+    <div class="wrap the-grid">
+      <div>
+        <p class="label">Espace thé &amp; café · L'art du thé chinois<span class="zh">茶</span></p>
+        <h2>Le plus grand choix de thés chinois dans un restaurant chinois en Suisse.</h2>
+        <p>Installés au cœur d'une région viticole où la culture du vin est inséparable de la gastronomie, nous souhaitons vous faire découvrir notre boisson nationale. Thés importés directement par nos soins ; à Lausanne comme en Chine, le thé est proposé par personne et à volonté.</p>
+        <div class="fam">
+          <div><b>Thé vert</b><span>Huang Shan Mao Feng, Tai Ping Hou Kui, Lu'An Gua Pian, An Ji Bai Pian…</span></div>
+          <div><b>Thé rouge</b><span>Qi Men, Zheng Shan Xiao Zhong, Dian Hong, Ri Yue Tan de Taïwan</span></div>
+          <div><b>Thé qing</b><span>Tie Guan Yin, Wu Yi Yan Cha, Shan Lin Xi et Da Yu Ling d'altitude</span></div>
+          <div><b>Thé blanc &amp; jaune</b><span>Shou Mei, Bai Mu Dan, Bai Hao Yin Zhen, Jun Shan Yin Zhen</span></div>
+          <div><b>Thé noir</b><span>Pu Er 2003, Liu Bao Cha de 15 ans</span></div>
+          <div><b>Thés parfumés</b><span>Jasmin, osmanthe, boutons de rose, litchi, chrysanthème</span></div>
+        </div>
+        <p class="hours">De 7.– à 16.– la théière. Espace thé et café ouvert du lundi au samedi de 10h à minuit ; assiettes du jour servies midi et soir, jours fériés compris.</p>
+      </div>
+      <div class="pics">
+        <img src="img/bols.jpg" alt="Service du thé sur plateau de bambou">
+        <img src="img/huangshan.jpg" alt="Les monts Huang Shan dans la brume">
+      </div>
+    </div>
+  </section>
+
+  <section class="maison" id="maison">
+    <div class="wrap m-grid">
+      <img src="img/chef.jpg" alt="Le chef Lee Sik On devant les canards laqués">
+      <div>
+        <p class="label">La maison</p>
+        <h2>Une cuisine de qualité, depuis 1996.</h2>
+        <p>Afin d'être certains que nos plats soient succulents et parfaitement conçus, nous ne travaillons qu'avec des cuisiniers qui maîtrisent les épices et les différentes saveurs de notre pays. Que vous soyez végétarien ou amateur de viande, de poisson ou de crustacés, vous trouverez votre bonheur.</p>
+        <p>Salle principale climatisée à eau glacée, salon privé pour vos repas de groupe, et l'espace thé et café pour une pause à toute heure.</p>
+        <div class="dist"><span>Label Fait Maison</span><span>Guide Bleu</span><span>Prix du commerce 2014</span><span>Top Eats</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galerie">
+    <div class="wrap gal">
+      <img src="img/salle-rouge.jpg" alt="Banquettes rouges de la salle">
+      <img src="img/salon-prive.jpg" alt="Le salon privé">
+      <img src="img/salon-the.jpg" alt="L'espace thé">
+      <img src="img/bols-bleus.jpg" alt="Bols à thé en porcelaine">
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; réservation</p>
+      <h2>Place Chauderon 16.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Restauration</h3>
+          <table class="hours2">
+            <tr><td>Lundi – jeudi</td><td>12:00 – 14:00 · 19:00 – 22:00</td></tr>
+            <tr><td>Vendredi – samedi</td><td>12:00 – 14:30 · 19:00 – 22:30</td></tr>
+            <tr><td>Dimanche</td><td class="closed">fermé</td></tr>
+            <tr><td>Jours fériés</td><td>ouvert</td></tr>
+          </table>
+          <p class="tip">Espace thé et café : lundi au samedi, 10h à minuit.</p>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Au Canard Pékinois<br>Place Chauderon 16<br>1003 Lausanne</p>
+          <p class="tip">Métro M1 et bus, arrêt Chauderon. Parking Chauderon à côté.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Au+Canard+Pékinois,+Place+Chauderon+16,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41213290323">021 329 03 23</a></p>
+          <p class="tip">Réservation par téléphone, pour la salle comme pour le salon privé.</p>
+          <a class="btn" href="tel:+41213290323">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Au Canard Pékinois · Cuisine cantonaise de Hong Kong · Lausanne, depuis 1996</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Au Canard Pékinois · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
