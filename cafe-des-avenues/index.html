@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Café des Avenues · Brasserie des années 50 · Montchoisi, Lausanne</title>
+<meta name="description" content="Le Café des Avenues, brasserie familiale des années 50 au rond-point de Montchoisi à Lausanne. Cuisine fait maison, entrecôte parisienne à midi, fondues le dimanche soir, apéros et expos. Ouvert 6 jours sur 7. 021 616 11 11.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f3ea; --paper-2:#efe8da; --ink:#2a2420; --muted:#6b625a; --line:#dcd2c0;
+  --green:#7ea23a; --green-2:#5f7f27; --rust:#a7461f; --wood:#3b2a1e; --white:#fff;
+  --serif:"Bree Serif",Georgia,serif; --sans:"Source Sans 3",Inter,system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;line-height:1.1}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--green-2);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--rust);color:#fff;font-size:.95rem;font-weight:600;text-decoration:none;border:2px solid var(--rust);transition:.2s}
+.btn:hover{background:#8e3a18;border-color:#8e3a18}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(247,243,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{text-decoration:none;font-family:var(--serif);font-size:1.25rem;line-height:1;letter-spacing:.01em}
+.brand small{display:block;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-family:var(--sans);font-weight:600;margin-bottom:3px}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-size:.9rem;font-weight:600;letter-spacing:.02em;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--green)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(84vh,720px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,14,10,.15) 0%,rgba(20,14,10,.2) 40%,rgba(20,14,10,.82) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:#cfe39a}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.6rem);max-width:15ch;text-wrap:balance;margin-top:8px}
+.hero .lead{font-size:1.15rem;max-width:52ch;margin:18px 0 0;color:#efe8da}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.hero .quick b{display:block;font-weight:600;color:#cfe39a;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:3px}
+
+.badges{background:var(--green);color:#fff;padding:18px 0}
+.badges .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;font-weight:600;font-size:.95rem}
+.badges span::before{content:"✓ ";opacity:.8}
+
+.intro{padding:80px 0}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.intro h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:8px 0 20px}
+.intro p{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.intro .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.intro .pics img{border-radius:10px;aspect-ratio:4/5;object-fit:cover}
+.intro .pics img:nth-child(2){margin-top:40px}
+
+.midi{background:var(--wood);color:#f7f3ea;padding:70px 0}
+.midi-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.midi .label{color:#cfe39a}
+.midi h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 16px}
+.midi p{margin:0 0 12px;color:#e6dccb}
+.midi .price{font-family:var(--serif);font-size:3.4rem;line-height:1;color:#fff;margin:14px 0 6px}
+.midi .price small{font-size:1rem;font-family:var(--sans);color:#cfe39a;margin-left:8px}
+.midi img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.midi ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.midi li{padding-left:22px;position:relative}
+.midi li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--green)}
+
+.carte{padding:80px 0 30px}
+.carte-head{text-align:center;max-width:60ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2rem,3.8vw,3.1rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:76px;z-index:10;background:var(--paper);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.86rem;font-weight:600;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--green);color:var(--green-2)}
+.section{padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:140px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:320px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(1.7rem,2.8vw,2.3rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic}
+.items{display:grid;gap:14px}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-weight:600;font-size:1.03rem}
+.item-head .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-weight:600;color:var(--rust)}
+.item .d{margin:2px 0 0;color:var(--muted);font-size:.95rem;line-height:1.4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px 36px}
+.tag{display:inline-block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--green-2);background:#e4ecd0;padding:2px 8px;border-radius:4px;margin-left:6px;vertical-align:middle}
+.sec-photo{position:sticky;top:140px}
+.sec-photo img{aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-size:.92rem;color:var(--muted)}
+.legal{font-size:.86rem;color:var(--muted);border-left:3px solid var(--green);padding-left:14px;margin-top:30px}
+
+.fondue{background:var(--paper-2);padding:70px 0}
+.fondue-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.fondue h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 14px}
+.fondue p{color:var(--muted);margin:0 0 14px}
+.fondue img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.fondue table{width:100%;border-collapse:collapse;margin-top:10px}
+.fondue td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.fondue td:last-child{text-align:right;white-space:nowrap;font-weight:600;color:var(--rust)}
+.fondue td small{display:block;color:var(--muted);font-weight:400}
+
+.salon{padding:80px 0}
+.salon h2{font-size:clamp(2rem,3.6vw,3rem);margin:8px 0 30px;max-width:22ch}
+.salon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card img{aspect-ratio:3/2;object-fit:cover}
+.card div{padding:20px 22px 24px}
+.card h3{font-size:1.35rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+
+.presse{padding:60px 0 80px;border-top:1px solid var(--line)}
+.presse-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.quote p{margin:0 0 12px;font-size:1.02rem}
+.quote cite{font-style:normal;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green-2);font-weight:700}
+
+.galerie{padding:0 0 80px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{aspect-ratio:1;object-fit:cover;border-radius:10px}
+
+.infos{background:var(--wood);color:#f7f3ea;padding:80px 0}
+.infos .label{color:#cfe39a}
+.infos h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:8px 0 34px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--sans);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#cfe39a;font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px;color:#e6dccb}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;color:#fff}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.info .big{font-family:var(--serif);font-size:1.7rem;color:#fff}
+.info .tip{font-size:.92rem;color:#cfc3ad;margin-top:12px}
+
+footer{background:#2a1d14;padding:34px 0 28px;font-size:.88rem;color:#b9ad9a}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot .soc{display:flex;gap:18px}
+.foot .soc a{text-decoration:none;font-weight:600}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .intro-grid,.midi-grid,.fondue-grid{grid-template-columns:1fr;gap:34px}
+  .salon-grid,.presse-grid{grid-template-columns:1fr}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .infos-grid{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:66px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:66px;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .intro,.salon,.carte{padding:50px 0}
+  .midi,.fondue,.infos{padding:46px 0}
+  .presse{padding:46px 0 56px}
+  .galerie{padding:0 0 50px}
+  .intro .pics img:nth-child(2){margin-top:24px}
+  .sec-nav{top:66px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:124px}
+  .two{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+  .gal{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour le Café des Avenues, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><small>Lausanne · Montchoisi</small>Café des Avenues</a>
+    <ul class="menu" id="menu">
+      <li><a href="#maison">La maison</a></li>
+      <li><a href="#midi">À midi</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#fondue">Fondues</a></li>
+      <li><a href="#salon">Le salon</a></li>
+      <li><a href="#infos">Horaires &amp; accès</a></li>
+    </ul>
+    <a class="btn" href="tel:+41216161111"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 021 616 11 11</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/facade.jpg" alt="La façade du Café des Avenues au rond-point de Montchoisi" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Brasserie des années 50 · Sous-gare, Lausanne</p>
+      <h1>Un café de quartier, comme chez vous.</h1>
+      <p class="lead">À la croisée des avenues de Jurigoz, Fantaisie et Montchoisi, à mi-chemin entre le centre-ville et le lac. Entre amis ou en famille, pour le café du matin, l'entrecôte de midi ou l'apéro du soir.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41216161111">Réserver par téléphone</a>
+        <a class="btn light" href="#carte">Voir la carte</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi – vendredi</b>6h30 – 24h</div>
+        <div><b>Dimanche</b>8h30 – 24h</div>
+        <div><b>Samedi</b>Fermé</div>
+        <div><b>Adresse</b>Av. de Jurigoz 20, 1006 Lausanne</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="badges"><div class="wrap">
+    <span>Label « Fait Maison » depuis 2017</span><span>Label « Chic Kids »</span><span>44 cafés historiques du patrimoine lausannois</span><span>Guide Bleu · Guide du Routard</span>
+  </div></div>
+
+  <section class="intro" id="maison">
+    <div class="wrap intro-grid">
+      <div>
+        <p class="label">La maison</p>
+        <h2>Une brasserie d'antan, remise au goût du jour.</h2>
+        <p>Décoration boisée, objets chinés de part et d'autre, plafonds hauts et grand espace lumineux : cette brasserie des années 50 figure dans la liste des 44 cafés historiques du patrimoine lausannois et dans le guide des 50 plus beaux cafés du patrimoine suisse.</p>
+        <p>Le Café des Avenues est une entreprise familiale, le rêve d'un couple de restaurateurs, ouvert en 2010. Notre souhait : vous accueillir dans une ambiance cosy et sympathique, et que vous vous sentiez chez nous comme chez vous.</p>
+        <p>La cuisine est de saison, la carte change au gré des envies du patron. Labellisés « Fait Maison » depuis 2017, tous nos mets sont élaborés sur place à partir de produits bruts.</p>
+      </div>
+      <div class="pics">
+        <img src="img/salle.jpg" alt="La salle du café, bois et lumière">
+        <img src="img/patrons.jpg" alt="Les patrons du Café des Avenues devant la façade">
+      </div>
+    </div>
+  </section>
+
+  <section class="midi" id="midi">
+    <div class="wrap midi-grid">
+      <div>
+        <p class="label">Notre spécialité · du lundi au vendredi, à midi</p>
+        <h2>L'Entrecôte Parisienne</h2>
+        <p class="price">20.–<small>au lieu d'un plat du jour</small></p>
+        <p>Entrecôte parisienne de 180 g à la fleur de sel de Guérande, accompagnée d'une salade ou d'une soupe et de pommes frites maison. Uniquement à midi, du lundi au vendredi.</p>
+        <ul>
+          <li>Le soir, la version 250 g avec frites maison et légumes : 35.–</li>
+          <li>Supplément sauce Café de Paris ou poivre vert : 3.50</li>
+          <li>La Marmite des Avenues, fondue chinoise pur bœuf 220 g, bouillon maison, dès 2 personnes : 42.–</li>
+        </ul>
+      </div>
+      <img src="img/entrecote.jpg" alt="L'entrecôte parisienne avec ses frites maison">
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">Carte des mets</p>
+        <h2>Nos suggestions du moment</h2>
+        <p>Tout est fait maison, à partir de produits bruts. Pour les enfants, nos plats en demi-portion dans la mesure du possible.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#entrees">Entrées</a><a href="#plats">Plats</a><a href="#desserts">Desserts</a><a href="#fondue">Fondues du dimanche</a><a href="#boissons">Boissons &amp; grignotages</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="entrees">
+      <div class="sec-grid">
+        <div>
+          <h2>Nos entrées</h2>
+          <p class="note">En entrée ou en plat, selon l'appétit.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Bol de salade et crudités</span><span class="dots"></span><span class="p">7.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Soupe du moment</span><span class="dots"></span><span class="p">8.– / 13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Salade de chèvre chaud aux quatre saveurs</span><span class="dots"></span><span class="p">14.50 / 24.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Salade de gambas et calamars</span><span class="dots"></span><span class="p">15.– / 25.–</span></div><p class="d">Aux agrumes et sésame grillé.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Salade de magret de canard fumé</span><span class="dots"></span><span class="p">15.50 / 26.–</span></div><p class="d">Poire, noix et vinaigre balsamique.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tartare de bœuf avec pain grillé</span><span class="dots"></span><span class="p">19.– / 35.–</span></div><p class="d">Avec pommes frites maison pour la grande portion.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tartare de saumon au citron vert et à l'aneth</span><span class="dots"></span><span class="p">19.– / 35.–</span></div><p class="d">Pain grillé, frites maison pour la grande portion.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/salade.jpg" alt="Bol de salade et crudités"><figcaption>Prix entrée / plat.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="plats">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/cuisine.jpg" alt="L'équipe en cuisine"><figcaption>Tout est préparé sur place.</figcaption></figure>
+        <div>
+          <h2>Nos plats</h2>
+          <p class="note">Bœuf, poulet, porc, veau : CH · Canard, pintade : FR · Saumon : NOR · Truite : FR</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Carré d'agneau</span><span class="dots"></span><span class="p">43.–</span></div><p class="d">Sauce moutarde à l'ancienne.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tomates farcies à la viande de bœuf</span><span class="dots"></span><span class="p">23.–</span></div><p class="d">Sauce tomate et riz basmati.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Civet de cerf</span><span class="dots"></span><span class="p">29.50</span></div><p class="d">Spätzlis maison et choux de Bruxelles frais.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pavé de saumon pané à la noix de coco</span><span class="dots"></span><span class="p">32.–</span></div><p class="d">Beurre blanc à l'aneth, riz basmati et légumes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Gnocchi au gorgonzola, noix et parmesan<span class="tag">végétarien</span></span><span class="dots"></span><span class="p">26.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Feuilleté aux champignons frais<span class="tag">végétarien</span></span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Riz basmati et légumes.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="sec-grid">
+        <div>
+          <h2>Nos desserts</h2>
+          <p class="note">Glaces artisanales et pâtisseries maison.</p>
+          <div class="two">
+            <div class="item"><div class="item-head"><span class="n">Café gourmand</span><span class="dots"></span><span class="p">5.60</span></div><p class="d">Café ou expresso avec une madeleine à la vanille.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Panna cotta</span><span class="dots"></span><span class="p">7.–</span></div><p class="d">Chocolat blanc et coulis de mûre.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Crème brûlée</span><span class="dots"></span><span class="p">10.–</span></div><p class="d">À la vanille Bourbon.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Meringues et double crème</span><span class="dots"></span><span class="p">9.–</span></div><p class="d">Double crème de la Gruyère.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mousse au Toblerone brun</span><span class="dots"></span><span class="p">10.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Flan caramel</span><span class="dots"></span><span class="p">8.50</span></div><p class="d">Avec chantilly.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Moelleux au chocolat</span><span class="dots"></span><span class="p">10.50</span></div><p class="d">Et sa boule de glace panna.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Carpaccio d'ananas à la menthe</span><span class="dots"></span><span class="p">9.50</span></div><p class="d">Boule de sorbet mangue.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Coupe Limoncello</span><span class="dots"></span><span class="p">10.–</span></div><p class="d">Sorbet citron, limoncello maison.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Coupe Danemark</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Deux boules vanille, chocolat chaud et chantilly.</p></div>
+            <div class="item"><div class="item-head"><span class="n">La boule de glace artisanale</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Vanille, chocolat, noisette, caramel beurre salé, café, spéculoos, panna, citron, mangue, framboise.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Petite planchette de fromages</span><span class="dots"></span><span class="p">9.50</span></div><p class="d">Gruyère, emmental, tomme vaudoise, brebis.</p></div>
+          </div>
+          <p class="legal">Prix en francs suisses, TTC. Sur demande, nos collaborateurs vous renseignent volontiers sur les allergènes présents dans nos plats.</p>
+        </div>
+        <figure class="sec-photo"><img src="img/gateau.jpg" alt="Gâteau aux carottes maison"><figcaption>Gâteaux et madeleines maison, à toute heure.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="fondue" id="fondue">
+    <div class="wrap fondue-grid">
+      <img src="img/fondue.jpg" alt="Une tablée autour d'une fondue au Café des Avenues">
+      <div>
+        <p class="label">Les dimanches soirs · de septembre à avril</p>
+        <h2>Fondues aux fromages</h2>
+        <p>Le dimanche soir, le caquelon remplace la carte. Gruyère et vacherin pour la moitié-moitié, ou pur brebis pour changer.</p>
+        <table>
+          <tr><td>Fondue « Moitié-moitié » 200 g<small>Gruyère et vacherin</small></td><td>23.–</td></tr>
+          <tr><td>Fondue « Moitié-moitié » 250 g</td><td>27.–</td></tr>
+          <tr><td>Fondue « Pur brebis » 200 g<small>Fromage de brebis</small></td><td>27.–</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="salon" id="salon">
+    <div class="wrap">
+      <p class="label">À toute heure</p>
+      <h2>Du cappuccino du matin à l'apéro du soir.</h2>
+      <div class="salon-grid">
+        <div class="card"><img src="img/cappuccino.jpg" alt="Cappuccino"><div><h3>Cappuccino and co</h3><p>Café torréfié à Crissier, mousse de lait faite à la main : cappuccino, latte macchiato, café froid, mocha, caramel latte, et de très bons thés en théière.</p></div></div>
+        <div class="card" id="boissons"><img src="img/sirops.jpg" alt="Sirops maison"><div><h3>Un vaste choix de boissons</h3><p>Sirops maison, jus de fruits frais, notre fameux thé froid, limonades lausannoises, bières régionales, vins à déguster : de quoi faire pétiller votre apéro.</p></div></div>
+        <div class="card"><img src="img/madeleines.jpg" alt="Madeleines maison"><div><h3>Grignotages à toute heure</h3><p>Madeleines et gâteaux maison, tomme vaudoise et chorizo, viennoiseries artisanales, casse-croûtes. Pour combler toutes les petites faims.</p></div></div>
+        <div class="card"><img src="img/salon.jpg" alt="Le coin salon et ses canapés"><div><h3>Le coin salon</h3><p>Au fond du restaurant, canapés, journaux et bibliothèque d'échange. Idéal pour un apéro, un anniversaire ou simplement se relaxer.</p></div></div>
+        <div class="card"><img src="img/expo.jpg" alt="Exposition sur les murs du café"><div><h3>Expos d'artistes locaux</h3><p>Tous les deux mois, un nouvel artiste local sur nos murs. Photos, peintures : écrivez-nous pour exposer.</p></div></div>
+        <div class="card"><img src="img/terrasse.jpg" alt="Apéro sur la terrasse"><div><h3>Événements</h3><p>Concerts, anniversaires, apéros privés, réunions, vide-dressings, lectures pour enfants et matchs sur écran géant lors de l'Euro et de la Coupe du monde.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="presse">
+    <div class="wrap">
+      <p class="label">On parle de nous</p>
+      <div class="presse-grid">
+        <div class="quote"><p>Avec la note de 6 sur 9.5, le Café des Avenues figure dans la sélection des 23 établissements vaudois du Guide Bleu, catégorie « Les Sympas ».</p><cite>Le Guide Bleu</cite></div>
+        <div class="quote"><p>Le Café des Avenues fait partie des bons plans du Guide du Routard Suisse. Les voyageurs de tout horizon sont les bienvenus.</p><cite>Guide du Routard</cite></div>
+        <div class="quote"><p>En novembre 2019, notre collaboratrice Adélie Chatton a été élue Championne suisse de service 2020-2021, première Romande à remporter ce titre.</p><cite>Hôtel &amp; Gastro Union</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galerie">
+    <div class="wrap gal">
+      <img src="img/ambiance.jpg" alt="Ambiance de la salle">
+      <img src="img/tireuses.jpg" alt="Les tireuses à bière">
+      <img src="img/fenetre.jpg" alt="Fenêtre fleurie du café">
+      <img src="img/terrasse-rue.jpg" alt="La terrasse côté rue">
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; accès</p>
+      <h2>Rond-point de Montchoisi</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Lundi – vendredi</td><td>06:30 – 24:00</td></tr>
+            <tr><td>Samedi</td><td>fermé</td></tr>
+            <tr><td>Dimanche</td><td>08:30 – 24:00</td></tr>
+          </table>
+          <p class="tip">Entrecôte à 20.– : à midi, du lundi au vendredi. Fondues : dimanche soir, de septembre à avril.</p>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Café des Avenues<br>Avenue de Jurigoz 20<br>1006 Lausanne</p>
+          <p class="tip">Bus 8, 21 et 25, arrêt Montchoisi. Station de taxis juste en face. L'entrée principale se trouve sur l'avenue de Montchoisi.</p>
+          <a class="btn light" href="https://maps.google.com/?q=Café+des+Avenues,+Avenue+de+Jurigoz+20,+1006+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p>Pour tout renseignement ou réservation, un coup de fil, c'est plus facile.</p>
+          <p><a class="plain big" href="tel:+41216161111">021 616 11 11</a></p>
+          <p><a class="plain" href="mailto:info@cafe-des-avenues.ch">info@cafe-des-avenues.ch</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Café des Avenues Sàrl · Lausanne</div>
+    <div class="soc">
+      <a href="https://www.instagram.com/cafedesavenues/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/cafedesavenues/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Café des Avenues · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
