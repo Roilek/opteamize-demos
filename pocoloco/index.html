@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Poco Loco &amp; Movida · Restaurant mexicain et bar dancing latino · Chauderon, Lausanne</title>
+<meta name="description" content="Poco Loco, restaurant mexicain à la Place Chauderon 5 à Lausanne depuis plus de 20 ans : fajitas sizzling, enchiladas maison, mole poblano, spare ribs. Et Movida, le bar dancing latino : salsa, kizomba, bachata. 021 329 11 11.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Rubik:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff8ef; --bg-2:#fdeedc; --ink:#2b1a12; --muted:#75604f; --line:#ecdcc8;
+  --chili:#d7263d; --chili-2:#b11c30; --lime:#7cb342; --sun:#ffb300; --night:#1b0f2a; --night-2:#2d1a45; --pink:#ff3f8e;
+  --head:"Passion One",Impact,sans-serif; --body:Rubik,system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;line-height:1;letter-spacing:.01em}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--chili);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--chili);color:#fff;font-weight:500;text-decoration:none;border:2px solid var(--chili);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--chili-2);border-color:var(--chili-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:#2b1a12}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center;font-weight:400}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(255,248,239,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:44px;width:auto}
+.brand span{font-family:var(--head);font-size:1.5rem;line-height:1;color:var(--chili)}
+.brand small{display:block;font-family:var(--body);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:500;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--chili)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(84vh,720px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(43,20,15,.2) 0%,rgba(43,20,15,.4) 45%,rgba(43,20,15,.92) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:var(--sun)}
+.hero h1{font-size:clamp(3rem,7vw,5.8rem);max-width:13ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:18px 0 0;color:#f6e9dc}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:var(--sun);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--chili);color:#fff;padding:14px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;font-weight:500;font-size:.92rem;font-family:var(--head);letter-spacing:.06em;font-size:1.05rem}
+.strip span::before{content:"✶ ";color:var(--sun)}
+
+.piliers{padding:70px 0 20px}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pil{position:relative;border-radius:18px;overflow:hidden;min-height:380px;display:grid;align-items:end;isolation:isolate;color:#fff;text-decoration:none}
+.pil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.pil:hover img{transform:scale(1.04)}
+.pil::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(43,20,15,.92) 100%)}
+.pil div{padding:24px}
+.pil h2{font-size:2.3rem;margin:4px 0 6px}
+.pil p{margin:0;color:#f0e2d2;font-size:.95rem}
+.pil .label{color:var(--sun)}
+
+.carte{padding:60px 0 70px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 26px}
+.carte-head h2{font-size:clamp(2.6rem,5vw,4.2rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:74px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:500;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--chili);color:var(--chili)}
+.section{padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:136px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:340px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(2.2rem,3.6vw,3.2rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-size:1.02rem}
+.group{margin-top:22px}
+.group h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--chili);font-weight:700;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--sun);display:inline-block}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-weight:500;font-size:1.02rem}
+.item-head .dots{flex:1;border-bottom:1px dotted #cdb9a2;transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-weight:700;font-size:.95rem;font-family:var(--head);letter-spacing:.02em;font-size:1.1rem}
+.item .d{margin:2px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+.sec-photo{position:sticky;top:136px}
+.sec-photo img{aspect-ratio:1;object-fit:cover;border-radius:16px;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-size:.92rem;color:var(--muted)}
+.sec-photo.two{display:grid;gap:12px}
+.sec-photo.two img{aspect-ratio:4/3}
+.legal{font-size:.86rem;color:var(--muted);border-left:3px solid var(--sun);padding-left:14px;margin-top:22px}
+
+.movida{background:var(--night);color:#f3e9ff;padding:80px 0;position:relative;overflow:hidden}
+.movida .label{color:var(--pink)}
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.movida h2{font-size:clamp(2.8rem,5.4vw,4.6rem);margin:8px 0 16px;color:#fff}
+.movida h2 em{font-style:normal;color:var(--pink)}
+.movida p{margin:0 0 14px;color:#d6c8e8}
+.movida .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.movida .pics img{border-radius:14px;aspect-ratio:3/4;object-fit:cover}
+.movida .pics img:nth-child(2){margin-top:34px}
+.prog{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.prog div{border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 16px}
+.prog b{display:block;font-family:var(--head);font-size:1.4rem;color:var(--pink)}
+.prog span{font-size:.86rem;color:#cbbbdf}
+.movida .hours{margin-top:18px;font-size:.92rem;color:#e6dcf3}
+.movida .btn{background:var(--pink);border-color:var(--pink)}
+
+.groupes{padding:80px 0}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.groupes h2{font-size:clamp(2.4rem,4.2vw,3.6rem);margin:8px 0 16px}
+.groupes p{color:var(--muted);margin:0 0 14px}
+.groupes img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+
+.infos{background:var(--bg-2);padding:80px 0}
+.infos h2{font-size:clamp(2.4rem,4.2vw,3.6rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--chili);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours2{width:100%;border-collapse:collapse}
+.hours2 td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours2 td:last-child{text-align:right;white-space:nowrap;font-weight:500}
+.hours2 td.closed{color:var(--muted);font-weight:300}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--sun)}
+.info .big{font-family:var(--head);font-size:1.9rem}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+
+footer{background:var(--ink);padding:34px 0 28px;font-size:.88rem;color:#c9b7a6}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .p-grid{grid-template-columns:1fr}
+  .pil{min-height:260px}
+  .m-grid,.g-grid{grid-template-columns:1fr;gap:34px}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:36px}
+  .brand span{font-size:1.3rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .piliers{padding:40px 0 0}
+  .carte{padding:40px 0}
+  .movida,.groupes,.infos{padding:46px 0}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:120px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .sec-photo.two{grid-template-columns:1fr 1fr}
+  .prog{grid-template-columns:1fr}
+  .movida .pics img:nth-child(2){margin-top:20px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pil img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Poco Loco &amp; Movida, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Poco Loco<small>Mexicain &amp; Movida · Chauderon</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#movida">Movida</a></li>
+      <li><a href="#groupes">Groupes</a></li>
+      <li><a href="#infos">Horaires &amp; réservation</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213291111"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/salle-rouge.jpg" alt="La salle du Poco Loco" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Restaurant mexicain · Place Chauderon 5, Lausanne · depuis plus de 20 ans</p>
+      <h1>La vraie cuisine mexicaine, <em>muy muy mexicano.</em></h1>
+      <p class="lead">Depuis plus de 20 ans, nos recettes et notre chef n'ont pas changé : fajitas servies sizzling hot, enchiladas de maïs maison, mole poblano, spare ribs coupe Poco Loco. Produits frais suisses, toujours faits maison. Et juste à côté, Movida, le bar dancing latino.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41213291111">Réserver · 021 329 11 11</a>
+        <a class="btn light" href="#carte">Voir la carte</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi – mercredi</b>11h30 – 14h · 18h – 24h</div>
+        <div><b>Jeudi</b>11h30 – 14h · 18h – 1h</div>
+        <div><b>Vendredi</b>11h30 – 14h · 18h – 2h</div>
+        <div><b>Samedi</b>18h – 2h</div>
+        <div><b>Dimanche</b>Fermé</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Plats du jour à midi</span><span>Fajitas sizzling hot</span><span>Tortillas de maïs maison</span><span>Banquets &amp; groupes</span><span>Movida : salsa, kizomba, bachata</span>
+  </div></div>
+
+  <section class="piliers">
+    <div class="wrap p-grid">
+      <a class="pil" href="#fajitas"><img src="img/steak.jpg" alt="Steak ranchero"><div><p class="label">La spécialité</p><h2>Fajitas S.O.B.</h2><p>Roule ton propre taco : viande, poisson ou légumes dans une poêle sizzling hot. Help yourself !</p></div></a>
+      <a class="pil" href="#tortillero"><img src="img/enchiladas.jpg" alt="Enchiladas Poco Loco"><div><p class="label">Faits maison</p><h2>Tortillero</h2><p>Enchiladas, burritos, chimichangas et tacos, avec arroz amarillo, frijoles et drapeau mexicain.</p></div></a>
+      <a class="pil" href="#movida"><img src="img/bar.jpg" alt="Le bar Movida"><div><p class="label">Après le repas</p><h2>Movida dancing</h2><p>Tous les soirs un DJ latino : salsa, kizomba, bachata, et de très bons cocktails.</p></div></a>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte des mets</p>
+        <h2>Real food, la gastronomie à la mexicaine.</h2>
+        <p>Si vous ne connaissez pas encore la vraie cuisine mexicaine, venez faire un tour chez Poco Loco. Prix en francs suisses. À midi, plats du jour.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#entrees">Entrées</a><a href="#fajitas">Fajitas</a><a href="#salads">Tacosalads</a><a href="#tortillero">Tortillero</a><a href="#cocina">Carbon &amp; cocina</a><a href="#desserts">Desserts</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="entrees">
+      <div class="sec-grid">
+        <div>
+          <h2>Entrées</h2>
+          <p class="note">Nos entrées mexicaines vous surprendront par leur originalité.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Sopa de tortillas</span><span class="dots"></span><span class="p">9.70</span></div><p class="d">Soupe de poulet garnie de tortillas de maïs, tomates, citron vert, avocat en dés et feta.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Nachos Deluxe</span><span class="dots"></span><span class="p">10.90</span></div><p class="d">Chips de maïs gratinées au fromage, nappées de frijoles, salsas, purée d'avocats, crème aigre et jalapeños.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Nachos Sonora</span><span class="dots"></span><span class="p">9.50</span></div><p class="d">Tortilla de maïs frite recouverte de frijoles, gratinée au fromage avec du chorizo maison.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Quesadilla Norteña</span><span class="dots"></span><span class="p">9.–</span></div><p class="d">Tortilla de farine farcie de fromage, salsa et purée d'avocats. Con jamón 10.–</p></div>
+            <div class="item"><div class="item-head"><span class="n">Garlic bread</span><span class="dots"></span><span class="p">8.50</span></div><p class="d">Baguette entière grillée au beurre à l'ail.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Guacamole con totopos</span><span class="dots"></span><span class="p">11.50</span></div><p class="d">Purée d'avocats, tomates, oignons, coriandre, chili frais et chips de maïs.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ensalada de nopales</span><span class="dots"></span><span class="p">10.50</span></div><p class="d">Salade de cactus (sans épines) en vinaigrette.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ceviche de pescado</span><span class="dots"></span><span class="p">12.50</span></div><p class="d">Filet de sole mariné au lime, tortillas frites, coriandre, salsa et peperoncino.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo two"><img src="img/sopa.jpg" alt="Sopa de tortillas"><img src="img/guacamole.jpg" alt="Guacamole con totopos"><figcaption>Sopa de tortillas et guacamole con totopos.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="fajitas">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/steak.jpg" alt="Steak grillé"><figcaption>Servies dans une poêle sizzling hot.</figcaption></figure>
+        <div>
+          <h2>Fajitas S.O.B.</h2>
+          <p class="note">South of the Border Fajitas (fa-chi-tas). Roule ton propre taco !</p>
+          <p class="d" style="color:var(--muted);margin:0 0 14px;font-size:.95rem">Viande, poisson ou légumes dans une marinade spéciale, sur un lit de poivrons et d'oignons caramélisés, servis dans une poêle « sizzling hot ». Avec tortillas de farine, salsa mexicana, iceberg, purée d'avocats, crème aigre, riz jaune et frijoles refritos. Help yourself !</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Estilo Laredo</span><span class="dots"></span><span class="p">37.–</span></div><p class="d">Steak de bœuf grillé.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Estilo Morelia</span><span class="dots"></span><span class="p">34.–</span></div><p class="d">Suprême de poulet grillé.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Estilo California</span><span class="dots"></span><span class="p">38.–</span></div><p class="d">Crevettes sautées.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Texas' Best</span><span class="dots"></span><span class="p">36.–</span></div><p class="d">Steak de bœuf et suprême de poulet.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Estilo Coyoacán</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Légumes croquants.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Border Combo</span><span class="dots"></span><span class="p">28.–</span></div><p class="d">Légumes croquants.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="salads">
+      <div class="sec-grid">
+        <div>
+          <h2>Tacosalads</h2>
+          <p class="note">Composition de salades croquantes servie dans une corbeille XXL de farine frite.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Fajitas Salad</span><span class="dots"></span><span class="p">24.50</span></div><p class="d">Tranches de rumpsteak de bœuf grillé, feta, rondelles d'oignons et maïs.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Gulf Dream</span><span class="dots"></span><span class="p">23.90</span></div><p class="d">Crevettes black tiger marinées, ananas, bananes et noix de cajou grillées.</p></div>
+            <div class="item"><div class="item-head"><span class="n">BBQ Chicken</span><span class="dots"></span><span class="p">23.80</span></div><p class="d">Poitrine de poulet grillée, dés de jambon, oranges, kiwis et mangues.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ensalada de Ceviche</span><span class="dots"></span><span class="p">23.80</span></div><p class="d">Poisson mariné au jus de lime, légumes, citrons, olives et piments.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo two"><img src="img/fajitas-salad.jpg" alt="Fajitas salad"><img src="img/gulf-dream.jpg" alt="Gulf Dream"><figcaption>Fajitas Salad et Gulf Dream, dans leur corbeille.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="tortillero">
+      <div class="sec-grid flip">
+        <figure class="sec-photo two"><img src="img/burrito.jpg" alt="Burrito de res"><img src="img/spinach-wrap.jpg" alt="Spinach wrap"><figcaption>Burrito de res et spinach wrap.</figcaption></figure>
+        <div>
+          <h2>Tortillero</h2>
+          <p class="note">Nos fameuses tortillas de maïs « maison ». Avec arroz amarillo, frijoles refritos et drapeau mexicain.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Las 4 Enchiladas Poco Loco</span><span class="dots"></span><span class="p">27.50</span></div><p class="d">4 farces et 4 sauces. Muy muy mexicano !</p></div>
+            <div class="item"><div class="item-head"><span class="n">Burrito de res</span><span class="dots"></span><span class="p">25.50</span></div><p class="d">L'éternel et imbattable : farce « style Charles Bronson », sauce de chile ancho, gratiné.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chimichanga de res</span><span class="dots"></span><span class="p">25.50</span></div><p class="d">Le même rouleau « Bronson style », frit, garni de tomates et feta.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chicken burrito</span><span class="dots"></span><span class="p">25.50</span></div><p class="d">Poulet, salsa de tomatillos verdes, gratiné au fromage.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tacos California</span><span class="dots"></span><span class="p">25.50</span></div><p class="d">Deux tortillas de maïs frites en « U », poulet, bœuf haché, iceberg, fromage et salsas.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chimichanga Veganito</span><span class="dots"></span><span class="p">26.50</span></div><p class="d">Tortilla frite, épinards et fromage frais, riz yucateco.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Spinach wrap</span><span class="dots"></span><span class="p">24.–</span></div><p class="d">Le hit des USA : tortilla aux épinards, légumes, pleurotes et riz amarillo, crème aigre.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Combo Puebla</span><span class="dots"></span><span class="p">31.–</span></div><p class="d">Taco au poulet, burrito de res, quesadilla, enchilada de chorizo, guacamole, arroz et frijoles.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="cocina">
+      <div class="sec-grid">
+        <div>
+          <h2>Carbon &amp; Tía María cocina</h2>
+          <p class="note">Grillades au charbon et recettes de la casa.</p>
+          <div class="group"><h3>Carbon</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Rumpsteak de bœuf</span><span class="dots"></span><span class="p">31.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Filet de poulet</span><span class="dots"></span><span class="p">28.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Crevettes black tiger</span><span class="dots"></span><span class="p">32.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Steak ranchero 200 g</span><span class="dots"></span><span class="p">36.–</span></div><p class="d">Entrecôte de bœuf grillée, mousse aux herbes, papasitas ou riz jaune.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Carnitas, US style spare ribs</span><span class="dots"></span><span class="p">31.–</span></div><p class="d">Le vrai travers de porc « coupe spéciale Poco Loco », papasitas et crème aigre. Retroussez vos manches !</p></div>
+          </div></div>
+          <div class="group"><h3>Tía María cocina</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Pollo a la ranchera</span><span class="dots"></span><span class="p">29.50</span></div><p class="d">Poulet sauté, oignons, ail, tomates, chile frais, coriandre et persil.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pollo pibil</span><span class="dots"></span><span class="p">29.50</span></div><p class="d">Sauce d'oranges confites, graines d'axiote et miel.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pollo con piña y plátano</span><span class="dots"></span><span class="p">29.50</span></div><p class="d">Ananas, banane, oignons, sherry et sauce de chiles pasilla.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pollo al coco</span><span class="dots"></span><span class="p">29.50</span></div><p class="d">Coulis de tomates, oignons, coco et épices.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pollo en mole poblano</span><span class="dots"></span><span class="p">29.50</span></div><p class="d">À ne pas manquer ! Sauce de chiles séchés, noix et chocolat Ibarra.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Carne de res a la ranchera</span><span class="dots"></span><span class="p">32.50</span></div><p class="d">Steak de bœuf grillé en lamelles, tomates, oignons, ail, chile frais.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Carne en chiles colorados</span><span class="dots"></span><span class="p">32.50</span></div><p class="d">Notre recette spéciale : dés de rumpsteak, sauce muy secreto de chiles séchés et haricots noirs.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Bife de cuadril al chipotle</span><span class="dots"></span><span class="p">32.50</span></div><p class="d">Dés de rumpsteak, sauce fumée piquante de chipotles et tomates.</p></div>
+          </div></div>
+          <div class="group"><h3>Órdenes</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Guacamole</span><span class="dots"></span><span class="p">4.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Crème aigre · Salsa mexicana</span><span class="dots"></span><span class="p">3.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Tortillas de farine (3)</span><span class="dots"></span><span class="p">3.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Tortillas de maïs (3)</span><span class="dots"></span><span class="p">4.–</span></div></div>
+          </div></div>
+        </div>
+        <figure class="sec-photo two"><img src="img/mole.jpg" alt="Pollo en mole poblano"><img src="img/ranchera.jpg" alt="Carne a la ranchera"><figcaption>Mole poblano et carne a la ranchera.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/pina-coco.jpg" alt="Piña con coco y miel"><figcaption>Piña con coco y miel.</figcaption></figure>
+        <div>
+          <h2>Desserts</h2>
+          <p class="note">Brownies chauds, sorbets arrosés et crèmes parfumées.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Choc Choc</span><span class="dots"></span><span class="p">9.80</span></div><p class="d">Brownie chaud, glace chocolat, chantilly, sauce chocolat chaud.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Como Agua para Chocolate</span><span class="dots"></span><span class="p">6.50</span></div><p class="d">Brownie chaud et chantilly. Avec glace vanille 9.20.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Crema Mexicana</span><span class="dots"></span><span class="p">9.80</span></div><p class="d">Crème citron-cannelle, fruits des bois, gratinée au sucre de canne.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tocino de Cielo</span><span class="dots"></span><span class="p">8.80</span></div><p class="d">Crème parfumée au caramel.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Piña con coco y miel</span><span class="dots"></span><span class="p">9.80</span></div><p class="d">Ananas frais, sauce crème de coco, miel et poivre.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Nieve de Lima Cancún Breeze</span><span class="dots"></span><span class="p">8.50</span></div><p class="d">Sorbet citron arrosé de curaçao bleu. Garibaldi, à la tequila Cuervo : 9.50.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Banana Split</span><span class="dots"></span><span class="p">10.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Fruits &amp; Passion</span><span class="dots"></span><span class="p">9.90</span></div><p class="d">Sorbet abricot, kiwi, pamplemousse et ananas.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sorbet / glace, la boule</span><span class="dots"></span><span class="p">3.50</span></div><p class="d">Abricot, citron, chocoduja, fraise, vanille.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="movida" id="movida">
+    <div class="wrap m-grid">
+      <div>
+        <p class="label">Movida · music bar café</p>
+        <h2>Le bar dancing <em>latino</em> de Chauderon.</h2>
+        <p>Chez Movida, vous trouverez toujours cette bonne ambiance festive latino. Tous les soirs, un nouveau DJ vous propose salsa, kizomba et bachata pour vous faire voyager en Amérique latine. Après un bon vin chez Poco Loco, continuez la soirée avec de la bonne musique et de très bons cocktails.</p>
+        <div class="prog">
+          <div><b>Salsa cubaine</b><span>Cours avec Franco, francosalsa.ch. Dates de reprise annoncées ici et sur Facebook.</span></div>
+          <div><b>DJ latino</b><span>Tous les soirs : salsa, kizomba, bachata.</span></div>
+          <div><b>Soirées privées</b><span>Anniversaires et événements, sur demande.</span></div>
+        </div>
+        <p class="hours">Lun–mer 7h–24h · jeu 7h–1h · ven 7h–2h · sam 16h–2h · dim 17h–24h.</p>
+        <a class="btn" href="tel:+41213291112">Movida · 021 329 11 12</a>
+      </div>
+      <div class="pics">
+        <img src="img/bar.jpg" alt="Le bar Movida">
+        <img src="img/bar-bougies.jpg" alt="Bougies au bar">
+      </div>
+    </div>
+  </section>
+
+  <section class="groupes" id="groupes">
+    <div class="wrap g-grid">
+      <img src="img/salle-chaude.jpg" alt="La salle du restaurant">
+      <div>
+        <p class="label">Groupes &amp; banquets</p>
+        <h2>Anniversaires, soupers d'entreprise, enterrements de vie de garçon et de jeune fille.</h2>
+        <p>Nous sommes les spécialistes de vos soirées spéciales. Les menus de groupe sont servis sur plats, disposés à votre table sur des réchauds, accompagnés de riz mexicain et de purée de haricots noirs. Un seul menu pour tout le groupe, ou un menu spécial concocté selon vos désirs.</p>
+        <a class="btn ghost" href="mailto:info@pocoloco-movida.ch?subject=Demande%20pour%20un%20groupe">Demander une offre</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; réservation</p>
+      <h2>Place Chauderon 5.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Poco Loco · restaurant</h3>
+          <table class="hours2">
+            <tr><td>Lundi – mercredi</td><td>11:30 – 14:00 · 18:00 – 24:00</td></tr>
+            <tr><td>Jeudi</td><td>11:30 – 14:00 · 18:00 – 01:00</td></tr>
+            <tr><td>Vendredi</td><td>11:30 – 14:00 · 18:00 – 02:00</td></tr>
+            <tr><td>Samedi</td><td>18:00 – 02:00</td></tr>
+            <tr><td>Dimanche</td><td class="closed">fermé</td></tr>
+          </table>
+          <p class="tip">Réservations pour le jour même après 14h : par téléphone.</p>
+        </div>
+        <div class="info">
+          <h3>Adresse</h3>
+          <p>Poco Loco &amp; Movida<br>Place Chauderon 5<br>1003 Lausanne</p>
+          <p class="tip">Métro M1 et bus, arrêt Chauderon. Parking Chauderon.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Poco+Loco,+Place+Chauderon+5,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41213291111">021 329 11 11</a></p>
+          <p class="tip">Movida : <a class="plain" href="tel:+41213291112">021 329 11 12</a> · <a class="plain" href="mailto:info@pocoloco-movida.ch">info@pocoloco-movida.ch</a> · <a class="plain" href="https://www.facebook.com/pocoloco41" target="_blank" rel="noopener">Facebook</a></p>
+          <a class="btn" href="tel:+41213291111">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Poco Loco · Movida · Place Chauderon 5, 1003 Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Poco Loco &amp; Movida · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
