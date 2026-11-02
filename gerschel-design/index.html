@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gerschel Design · Furniture by Giulia Gerschel</title>
+<meta name="description" content="Gerschel Design, furniture design and building by Giulia Gerschel: a lamp, an artist's case, a shelf, a spice rack and more.">
+<link rel="icon" href="img/lamp.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f1ea; --bg-2:#ece3d6; --ink:#211a14; --muted:#6e6255; --line:#ddd1c1;
+  --wood:#b06f2e; --wood-2:#8a541f; --night:#0d0b09;
+  --head:Fraunces,Georgia,serif; --body:Inter,system-ui,sans-serif; --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;line-height:1.05}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--wood);font-weight:600}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(13,11,9,.92);backdrop-filter:blur(8px);color:#f3ebe0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.brand{text-decoration:none;font-family:var(--head);font-size:1.45rem;letter-spacing:.02em}
+.brand span{color:#e0a467;font-style:italic}
+.menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-size:.9rem;font-weight:500;color:#d9cdbd}
+.menu a:hover{color:#fff}
+.hero{background:var(--night);color:#f3ebe0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:min(80vh,680px);padding:40px 0}
+.hero .label{color:#e0a467}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);margin-top:14px;font-weight:300;text-wrap:balance}
+.hero h1 em{color:#e0a467}
+.hero p{max-width:46ch;color:#c9bcab;font-size:1.08rem;margin:20px 0 0}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:2px;background:var(--wood);color:#fff;font-weight:600;text-decoration:none;border:1px solid var(--wood);font-size:.92rem;letter-spacing:.04em}
+.btn:hover{background:var(--wood-2);border-color:var(--wood-2)}
+.btn.ghost{background:transparent;border-color:#6b5c4c;color:#f3ebe0}
+.btn.ghost:hover{border-color:#f3ebe0}
+.hero figure{margin:0;justify-self:center}
+.hero figure img{max-height:min(70vh,600px);width:auto}
+.about{padding:100px 0}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.about h2{font-size:clamp(2.2rem,4.5vw,3.4rem);margin-top:12px}
+.about p{margin:0 0 18px;font-size:1.08rem}
+.about .made{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
+.about .made li{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:.92rem}
+.tools{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}
+.tools b{color:var(--ink);font-weight:600}
+.work{padding:90px 0;background:var(--bg-2)}
+.work h2{font-size:clamp(2.2rem,4.5vw,3.4rem);margin:12px 0 34px}
+.w-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.proj{background:#fff;border:1px solid var(--line);padding:26px 22px 28px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+.proj .n{font-family:var(--head);color:var(--wood);font-size:1rem}
+.proj h3{font-size:1.6rem;margin-top:30px}
+.work .note{margin-top:22px;color:var(--muted);font-size:.95rem}
+.contact{padding:90px 0;background:var(--night);color:#f3ebe0;text-align:center}
+.contact .label{color:#e0a467}
+.contact h2{font-size:clamp(2.2rem,5vw,3.8rem);margin:14px auto 18px;max-width:18ch;font-weight:300}
+.contact p{color:#c9bcab;max-width:50ch;margin:0 auto 26px}
+footer{background:#000;color:#8f8476;padding:28px 0;font-size:.86rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.credit a{color:#F5C400;text-decoration:none}
+@media (max-width:900px){
+  .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:30px}
+  .hero .wrap{min-height:0;padding:50px 0}
+  .hero figure img{max-height:420px}
+  .w-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu{display:none}
+  .about,.work,.contact{padding:56px 0}
+  .w-grid{grid-template-columns:1fr}
+  .proj{min-height:0}
+  .proj h3{margin-top:14px}
+}
+</style>
+</head>
+<body>
+<div class="demo-banner">Proposal for a new Gerschel Design website, made by <a href="https://opteamize.ch">Opteamize</a>. This is a demo, not the official site.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Gerschel<span>Design</span></a>
+    <ul class="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">My Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Furniture design &amp; building</p>
+        <h1>Giulia Gerschel, <em>furniture.</em></h1>
+        <p>Furniture design and building has been a true passion since high school: pieces drawn in 3D, then built by hand in wood.</p>
+        <div class="actions">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn ghost" href="https://www.instagram.com/gerscheldesign/" target="_blank" rel="noopener">@gerscheldesign</a>
+        </div>
+      </div>
+      <figure><img src="img/lamp.jpg" alt="Floor lamp made of four stacked wooden dodecahedra with white panels" fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <p class="label">About</p>
+        <h2>From a high school class to a true passion.</h2>
+      </div>
+      <div>
+        <p>My name is Giulia Gerschel and I began doing Furniture Design as a freshman in high school at Princeton Day School in New Jersey. In the class, I learned valuable techniques for furniture-building, while also strengthening my design skills.</p>
+        <p>In the several years since, I have made multiple pieces. After high school, I continued where I could, with the limited tools that I had, to make smaller projects out of spare pieces.</p>
+        <ul class="made"><li>A lamp</li><li>An artist's case</li><li>A shelf</li><li>A spice rack</li></ul>
+        <p class="tools"><b>Design tools:</b> Google SketchUp and SolidWorks, to visualize design ideas in 3D before building.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <p class="label">My Work</p>
+      <h2>Selected projects.</h2>
+      <div class="w-grid">
+        <article class="proj"><span class="n">01</span><h3>DoDici</h3></article>
+        <article class="proj"><span class="n">02</span><h3>Guggenheim Table</h3></article>
+        <article class="proj"><span class="n">03</span><h3>Rabbit's Window</h3></article>
+        <article class="proj"><span class="n">04</span><h3>Culinary Encyclopedia</h3></article>
+      </div>
+      <p class="note">Photos and stories of each project to be added. Follow the latest pieces on Instagram.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <h2>Interested in a piece?</h2>
+      <p>Get in touch on Instagram to talk about a project or a commission.</p>
+      <a class="btn" href="https://www.instagram.com/gerscheldesign/" target="_blank" rel="noopener">Message @gerscheldesign</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>Gerschel Design · Giulia Gerschel</div>
+    <p class="credit">Demo made by <a href="https://opteamize.ch">Opteamize</a> · Photos and texts © Giulia Gerschel · Not the official site.</p>
+  </div>
+</footer>
+</body>
+</html>
