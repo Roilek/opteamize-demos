@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Savoie &amp; l'Union · Restaurant et hôtel · Morges</title>
+<meta name="description" content="Restaurant de l'Union et Hôtel Savoie, Grand-Rue 7, 1110 Morges : viandes sur ardoise et sur réchaud, fondues, filets de perche, menu du jour. Hôtel 3 étoiles, 19 chambres.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f1e8; --paper:#fffaf3; --ink:#24170f; --muted:#6a5a4c; --line:#e3d6c4;
+  --bordeaux:#8b1e2b; --bordeaux-2:#6a1420; --green:#1f5a4a; --sand:#efe2cf; --dark:#1d140e;
+  --head:Alegreya,Georgia,serif; --body:"Alegreya Sans",system-ui,sans-serif; --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:700;line-height:1.08;text-wrap:balance}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--bordeaux);font-weight:700}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+.topbar{background:var(--dark);color:#d9c9b4;font-size:.88rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:7px 0;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:none}
+header{position:sticky;top:0;z-index:30;background:rgba(255,250,243,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{text-decoration:none;font-family:var(--head);font-size:1.5rem;font-weight:700;letter-spacing:.02em}
+.brand span{color:var(--bordeaux)}
+.brand small{display:block;font-family:var(--body);font-weight:500;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0;align-items:center}
+.menu a{text-decoration:none;font-weight:500;color:var(--muted)}
+.menu a:hover{color:var(--bordeaux)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:6px;background:var(--bordeaux);color:#fff !important;font-weight:700;text-decoration:none;border:1.5px solid var(--bordeaux)}
+.btn:hover{background:var(--bordeaux-2)}
+.btn.line{background:transparent;color:var(--ink) !important;border-color:var(--ink)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:44px;height:44px;font-size:20px}
+.hero{padding:44px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);margin:12px 0 18px}
+.hero h1 em{color:var(--bordeaux);font-style:italic;font-weight:500}
+.hero p{color:var(--muted);font-size:1.15rem;margin:0;max-width:44ch}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-pics{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+.hero-pics img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.hero-pics img:first-child{grid-row:span 2;aspect-ratio:4/5}
+.hero-pics img:not(:first-child){aspect-ratio:4/3}
+.today{background:var(--green);color:#e9f2ee}
+.today .wrap{display:grid;grid-template-columns:auto 1fr 1fr;gap:20px 40px;padding:28px 0;align-items:start}
+.today h2{font-size:1.7rem;color:#fff}
+.today h2 small{display:block;font-family:var(--body);font-size:.85rem;font-weight:500;color:#b9d6cb;letter-spacing:.06em;margin-top:4px}
+.plate{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:16px 18px}
+.plate .top{display:flex;justify-content:space-between;gap:10px;font-weight:700;color:#fff}
+.plate p{margin:6px 0 0;color:#d4e6de}
+section{padding:84px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.1rem,4.4vw,3.3rem);margin-top:10px}
+.sec-head p{max-width:46ch;margin:0;color:var(--muted)}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.spec figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.spec img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.spec figcaption{padding:12px 16px;font-family:var(--head);font-weight:700;font-size:1.08rem}
+.sec-nav{position:sticky;top:74px;z-index:20;background:rgba(247,241,232,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.sec-nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.sec-nav a{flex:none;text-decoration:none;font-size:.92rem;font-weight:700;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper)}
+.carte{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.block{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:26px 28px;scroll-margin-top:140px}
+.block h3{font-size:1.6rem;color:var(--bordeaux);margin-bottom:6px}
+.block .note{font-size:.92rem;color:var(--muted);margin:0 0 8px}
+.full{grid-column:1/-1}
+.item{display:flex;align-items:baseline;gap:10px;padding:8px 0}
+.item .nm{font-weight:500}
+.item .nm small{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.item .dots{flex:1;border-bottom:1px dotted #c7b49b;transform:translateY(-4px);min-width:16px}
+.item b{white-space:nowrap}
+.menus{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.mcard{background:var(--sand);border-radius:12px;padding:26px 28px;text-align:center}
+.mcard h3{font-size:1.6rem}
+.mcard .price{font-family:var(--head);font-size:2rem;color:var(--bordeaux);margin:4px 0 12px}
+.mcard ol{list-style:none;margin:0;padding:0}
+.mcard li{padding:7px 0;border-bottom:1px solid #dccab0}
+.mcard li:last-child{border-bottom:0}
+.hint{margin-top:14px;font-size:.92rem;color:var(--muted)}
+.place{background:var(--paper)}
+.ph-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ph-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.ph-grid img:first-child{grid-column:span 2;grid-row:span 2;height:100%}
+.hotel .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:start}
+.hotel h2{font-size:clamp(2.1rem,4.4vw,3.3rem);margin:10px 0 18px}
+.hotel p{margin:0 0 14px}
+.rooms{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.rooms span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;font-weight:500}
+.tarifs{background:var(--sand);border-radius:12px;padding:18px 22px;margin-top:10px}
+.h-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.h-pics img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+.h-pics img:first-child{grid-column:span 2}
+.contact{background:var(--dark);color:#e2d4c1}
+.contact .label{color:#e8a1a9}
+.contact h2{color:#fff;font-size:clamp(2.1rem,4.4vw,3.3rem);margin:10px 0 26px}
+.contact .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:22px 24px}
+.card b{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#e8a1a9;margin-bottom:10px}
+.card a{color:#fff}
+.card p{margin:0 0 8px}
+footer{background:#120c08;color:#9b8a77;padding:28px 0;font-size:.9rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.foot p{margin:0}
+.credit a{color:#F5C400;text-decoration:none}
+@media (max-width:960px){
+  .hero .wrap,.hotel .grid,.carte,.menus{grid-template-columns:1fr}
+  .today .wrap{grid-template-columns:1fr 1fr}
+  .today h2{grid-column:1/-1}
+  .spec{grid-template-columns:1fr 1fr}
+  .contact .grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu{display:none;position:absolute;top:74px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:flex-start;padding:18px 16px 24px;gap:16px;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .burger{display:block}
+  section{padding:58px 0}
+  .hero{padding:28px 0 50px}
+  .today .wrap{grid-template-columns:1fr}
+  .block,.mcard{padding:22px 20px}
+  .ph-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="demo-banner">Proposition de nouveau site pour Savoie &amp; l'Union, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<div class="topbar"><div class="wrap"><a href="tel:+41218012155">+41 (0)21 801 21 55</a><span>Grand-Rue 7, 1110 Morges</span></div></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Savoie <span>&amp;</span> l'Union<small>Restaurant · Hôtel · Morges</small></a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="#jour">Menu du jour</a></li>
+      <li><a href="#specialites">Spécialités</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#hotel">Hôtel</a></li>
+      <li><a class="btn" href="tel:+41218012155">Réserver une table</a></li>
+    </ul>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Restaurant de l'Union · Hôtel Savoie</p>
+        <h1>Un cadre agréable au bord du <em>lac Léman</em></h1>
+        <p>Viandes sur ardoise et sur réchaud, fondues, filets de perche et menu du jour, en terrasse sur la Grand-Rue de Morges ou en salle. Et 19 chambres pour prolonger le séjour.</p>
+        <div class="actions"><a class="btn" href="tel:+41218012155">Réserver une table</a><a class="btn line" href="#carte">Voir la carte</a></div>
+      </div>
+      <div class="hero-pics">
+        <img src="img/terrasse.jpg" alt="La terrasse du Restaurant de l'Union sur la Grand-Rue" fetchpriority="high">
+        <img src="img/entrecote.jpg" alt="Entrecôte café de Paris">
+        <img src="img/salle.jpg" alt="La salle du restaurant">
+      </div>
+    </div>
+  </section>
+
+  <div class="today" id="jour"><div class="wrap">
+    <h2>Menu du jour<small>Lundi 2 novembre 2026</small></h2>
+    <div class="plate"><div class="top"><span>Assiette du jour</span><span>24.–</span></div><p>Bol de salade · Émincé de cheval au paprika · Pommes frites et légumes</p></div>
+    <div class="plate"><div class="top"><span>Assiette de la semaine</span><span>27.–</span></div><p>Bol de salade · Filet de poulet aux champignons · Tagliatelles et légumes</p></div>
+  </div></div>
+
+  <section id="specialites">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Nouvelles !</p><h2>Les spécialités de l'Union</h2></div></div>
+      <div class="spec"><figure><img src="img/entrecote.jpg" alt="Entrecôte café de Paris servie sur réchaud" loading="lazy"><figcaption>Entrecôte café de Paris servie sur réchaud</figcaption></figure><figure><img src="img/rosti.jpg" alt="Rösti bernois" loading="lazy"><figcaption>Rösti bernois</figcaption></figure><figure><img src="img/supreme.jpg" alt="Suprême de volaille au vin jaune et morilles" loading="lazy"><figcaption>Suprême de volaille au vin jaune et morilles</figcaption></figure><figure><img src="img/fromages.jpg" alt="Assiette de fromages affinés de J. Alain Dufaux" loading="lazy"><figcaption>Assiette de fromages affinés de J. Alain Dufaux</figcaption></figure><figure><img src="img/ardoise.jpg" alt="Les viandes sur ardoise et leurs quatre sauces" loading="lazy"><figcaption>Les viandes sur ardoise et leurs quatre sauces</figcaption></figure><figure><img src="img/perches.jpg" alt="Filets de perche meunière" loading="lazy"><figcaption>Filets de perche meunière</figcaption></figure><figure><img src="img/os-moelle.jpg" alt="Os à moelle rôti" loading="lazy"><figcaption>Os à moelle rôti</figcaption></figure><figure><img src="img/fondue.jpg" alt="La fondue au fromage" loading="lazy"><figcaption>La fondue au fromage</figcaption></figure><figure><img src="img/bourguignonne.jpg" alt="La fondue bourguignonne" loading="lazy"><figcaption>La fondue bourguignonne</figcaption></figure></div>
+    </div>
+  </section>
+
+  <nav class="sec-nav" aria-label="Rubriques de la carte"><div class="wrap">
+    <a href="#ardoises">Ardoises</a><a href="#rechaud">Sur réchaud</a><a href="#fondues">Fondues</a><a href="#hors">Hors-d’œuvre</a><a href="#plats">Plats</a><a href="#suggestions">Suggestions</a><a href="#desserts">Desserts</a><a href="#enfants">Enfants</a>
+  </div></nav>
+
+  <section id="carte" style="padding-top:50px">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Menu</p><h2>La carte complète de nos mets</h2></div><p>Prix en francs. Entrée / plat quand deux prix sont indiqués.</p></div>
+      <div class="carte">
+        <div class="block" id="ardoises"><h3>Ardoises</h3><p class="note">Nos planches sont accompagnées de salade. Quatre sauces : tartare, poivre, café de Paris, ail. Pommes frites, riz, pâtes ou pommes grenailles ; supplément de garniture 4.50.</p><div class="item"><div class="nm">Filet de bœuf 260 g<small>sur assiette 200 g, 1 sauce, frites-légumes</small></div><span class="dots"></span><b>52.– / 48.–</b></div>
+<div class="item"><div class="nm">Entrecôte de bœuf 260 g<small>sur assiette 200 g, 1 sauce, frites-légumes</small></div><span class="dots"></span><b>50.– / 45.–</b></div>
+<div class="item"><div class="nm">Filet de cheval 260 g<small>sur assiette 200 g, 1 sauce, frites-légumes</small></div><span class="dots"></span><b>48.– / 43.–</b></div>
+<div class="item"><div class="nm">Mix grill (filets, bœuf et cheval) 260 g / 200 g</div><span class="dots"></span><b>50.– / 45.–</b></div>
+</div>
+        <div class="block" id="rechaud"><h3>Nos viandes servies sur réchaud</h3><p class="note">Sauce à choix : café de Paris de l’Union ou poivre. Servies avec pommes frites et salade verte.</p><div class="item"><div class="nm">Filet de bœuf 200 g</div><span class="dots"></span><b>45.–</b></div>
+<div class="item"><div class="nm">Entrecôte de bœuf 200 g</div><span class="dots"></span><b>42.–</b></div>
+<div class="item"><div class="nm">Filet de cheval 200 g</div><span class="dots"></span><b>40.–</b></div>
+<div class="item"><div class="nm">Mix grill (filets, bœuf et cheval) 200 g</div><span class="dots"></span><b>42.–</b></div>
+</div>
+        <div class="block full" id="fondues"><h3>Fondues</h3><p class="note">Bourguignonne, Chinoise, Paysanne et Vigneronne avec pommes frites, cinq sauces froides (tartare, curry, ail, cocktail, piment) et salade verte. Pour une seule personne, majoration 4.–.</p><div class="item"><div class="nm">Fondue moitié-moitié au fromage, 220 g<small>du maître fromager J. Alain Dufaux, vacherin fribourgeois et gruyère, servie avec pain ; pommes nature +2.50</small></div><span class="dots"></span><b>27.–</b></div>
+<div class="item"><div class="nm">La Bourguignonne, bœuf ou cheval, 220 g<small>rumpsteak à cuire dans l’huile chaude, pommes frites, cinq sauces froides et salade verte ; supplément 100 g 9.–</small></div><span class="dots"></span><b>42.–</b></div>
+<div class="item"><div class="nm">La Chinoise, bœuf ou cheval, 220 g<small>fines tranches à cuire dans un bouillon, julienne de légumes, vermicelles de riz, champignons ; supplément 100 g 9.–</small></div><span class="dots"></span><b>42.–</b></div>
+<div class="item"><div class="nm">La Paysanne, poulet, 220 g<small>morceaux de poulet panés à cuire dans l’huile chaude ; supplément 100 g 7.–</small></div><span class="dots"></span><b>39.–</b></div>
+<div class="item"><div class="nm">La Vigneronne au vin rouge, bœuf ou cheval, 220 g<small>à cuire dans un bouillon de vin rouge épicé ; supplément 100 g 9.–</small></div><span class="dots"></span><b>42.–</b></div>
+</div>
+        <div class="block" id="hors"><h3>Hors-d’œuvre et salades</h3><div class="item"><div class="nm">Salade verte</div><span class="dots"></span><b>6.– / 10.–</b></div>
+<div class="item"><div class="nm">Salade mêlée</div><span class="dots"></span><b>9.– / 16.–</b></div>
+<div class="item"><div class="nm">Os à moelle rôti, fleur de sel et moutarde (15 min !)</div><span class="dots"></span><b>14.–</b></div>
+<div class="item"><div class="nm">Planchette valaisanne</div><span class="dots"></span><b>20.– / 28.–</b></div>
+<div class="item"><div class="nm">Planchette de viande séchée</div><span class="dots"></span><b>23.– / 31.–</b></div>
+<div class="item"><div class="nm">Fitness : salade mêlée et entrecôte de bœuf grillée (150 g)</div><span class="dots"></span><b>27.–</b></div>
+</div>
+        <div class="block" id="plats"><h3>Plats</h3><div class="item"><div class="nm">Poêlée de gambas flambées au whisky et tagliatelles</div><span class="dots"></span><b>26.– / 35.–</b></div>
+<div class="item"><div class="nm">Filets de perche meunière<small>frites, sauce tartare et légumes</small></div><span class="dots"></span><b>34.–</b></div>
+<div class="item"><div class="nm">Cordon bleu de poulet maison (min. 15 min !)<small>pommes frites et salade</small></div><span class="dots"></span><b>28.–</b></div>
+<div class="item"><div class="nm">Filet de daurade cuit à l’unilatéral, sauce vierge<small>riz sauvage et légumes</small></div><span class="dots"></span><b>39.–</b></div>
+</div>
+        <div class="block full" id="suggestions"><h3>Nos suggestions du moment</h3><div class="carte" style="gap:0 40px"><div><div class="item"><div class="nm">Roastbeef froid, sauce tartare, pommes frites et salade</div><span class="dots"></span><b>21.– / 28.–</b></div>
+<div class="item"><div class="nm">Vitello tonnato, pommes frites et salade</div><span class="dots"></span><b>22.– / 29.–</b></div>
+<div class="item"><div class="nm">Carpaccio de bœuf, roquette, parmesan, tomates cerises et frites</div><span class="dots"></span><b>29.–</b></div>
+<div class="item"><div class="nm">Tagliata de bœuf, roquette, parmesan, tomates cerises et frites</div><span class="dots"></span><b>33.–</b></div>
+<div class="item"><div class="nm">Tartare de bœuf, toasts et frites</div><span class="dots"></span><b>26.– / 35.–</b></div>
+<div class="item"><div class="nm">Tartare de saumon, huile d’olive, citron vert</div><span class="dots"></span><b>22.– / 29.–</b></div>
+</div><div><div class="item"><div class="nm">Tartare de daurade à l’aneth et au poivre rose</div><span class="dots"></span><b>22.– / 29.–</b></div>
+<div class="item"><div class="nm">Tartare d’avocat, tomate, gingembre</div><span class="dots"></span><b>17.– / 25.–</b></div>
+<div class="item"><div class="nm">Salade César<small>filet de poulet grillé, parmesan, croûtons et œuf</small></div><span class="dots"></span><b>19.– / 28.–</b></div>
+<div class="item"><div class="nm">Salade Océane<small>saumon fumé, avocat et tomates</small></div><span class="dots"></span><b>19.– / 28.–</b></div>
+<div class="item"><div class="nm">Salade Randonneur<small>cervelas, pommes de terre, oignons rouges, cornichons, gruyère, vinaigrette à la moutarde</small></div><span class="dots"></span><b>15.– / 24.–</b></div>
+</div></div></div>
+        <div class="block" id="desserts"><h3>Desserts et fromage</h3><div class="item"><div class="nm">Crème brûlée à la pistache</div><span class="dots"></span><b>12.–</b></div>
+<div class="item"><div class="nm">Meringue crème double</div><span class="dots"></span><b>12.–</b></div>
+<div class="item"><div class="nm">Café gourmand</div><span class="dots"></span><b>13.–</b></div>
+<div class="item"><div class="nm">Moelleux chocolat, glace vanille (13 min)</div><span class="dots"></span><b>13.–</b></div>
+<div class="item"><div class="nm">Salade de fruits frais et sa boule de sorbet</div><span class="dots"></span><b>11.–</b></div>
+<div class="item"><div class="nm">Tarte du jour, avec ou sans glace</div><span class="dots"></span><b>8.– / 12.–</b></div>
+<div class="item"><div class="nm">Assiette de fromages affinés de M. Dufaux</div><span class="dots"></span><b>13.–</b></div>
+</div>
+        <div class="block" id="enfants"><h3>Le coin des enfants</h3><p class="note">Jusqu’à 12 ans.</p><div class="item"><div class="nm">Nuggets de volaille maison et pommes frites</div><span class="dots"></span><b>14.–</b></div>
+<div class="item"><div class="nm">Jambon à l’os et pommes frites</div><span class="dots"></span><b>14.–</b></div>
+<div class="item"><div class="nm">Filets de perche, pommes frites et légumes</div><span class="dots"></span><b>21.–</b></div>
+<div class="item"><div class="nm">Pâtes à la sauce tomate</div><span class="dots"></span><b>14.–</b></div>
+</div>
+      </div>
+      <div class="menus">
+        <div class="mcard"><h3>Menu estival</h3><p class="price">42.–</p><ol><li>Salade mêlée</li><li>Filets de perche meunière, sauce tartare, pommes frites et légumes</li><li>Salade de fruits frais</li></ol></div>
+        <div class="mcard"><h3>Menu tartare</h3><p class="price">52.–</p><ol><li>Petit tartare d’avocat, tomate et gingembre, toasts</li><li>Tartare de bœuf ou tartare de saumon, toasts et pommes frites</li><li>Salade de fruits frais</li></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="place">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Photos</p><h2>En terrasse ou en salle</h2></div></div>
+      <div class="ph-grid">
+        <img src="img/facade.jpg" alt="La façade et la terrasse de l'Union" loading="lazy">
+        <img src="img/terrasse-soir.jpg" alt="La terrasse le soir" loading="lazy">
+        <img src="img/paella.jpg" alt="Soirée en terrasse" loading="lazy">
+        <img src="img/salle-2.jpg" alt="La salle" loading="lazy">
+        <img src="img/port.jpg" alt="Le port de Morges" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="hotel" id="hotel">
+    <div class="wrap grid">
+      <div>
+        <p class="label">Hôtel Savoie ★★★</p>
+        <h2>19 chambres à côté du lac Léman</h2>
+        <p>Notre hôtel 3 étoiles, entièrement rénové en mai 2013, est situé à côté du lac Léman, ce qui permet de se plonger dans l’ambiance chaleureuse de Morges. Le cadre y est agréable et paisible, mélangeant art, culture et histoire.</p>
+        <p>L’hôtel offre 19 chambres, dont une avec cuisine-terrasse et une avec terrasse, côté rue Louis-de-Savoie ou côté rue piétonne. Notre équipe vous proposera un séjour en demi-pension ou en pension complète dans notre restaurant.</p>
+        <div class="rooms"><span>Chambre simple</span><span>Chambre double</span><span>Chambre triple</span><span>Junior suite</span></div>
+        <p style="font-size:.95rem;color:var(--muted)">Wifi, coffre-fort, salle de bain avec douche, télévision à écran plat, bureau, téléphone. Notre établissement n’accepte pas les animaux domestiques.</p>
+        <div class="tarifs"><div class="item"><div class="nm">Petit-déjeuner</div><span class="dots"></span><b>15.–</b></div>
+<div class="item"><div class="nm">Demi-pension</div><span class="dots"></span><b>44.–</b></div>
+<div class="item"><div class="nm">Pension complète</div><span class="dots"></span><b>71.–</b></div>
+<div class="item"><div class="nm">Taxe de séjour, par nuit et par personne</div><span class="dots"></span><b>3.–</b></div>
+</div>
+      </div>
+      <div class="h-pics">
+        <img src="img/chambre-2.jpg" alt="Chambre de l'Hôtel Savoie" loading="lazy">
+        <img src="img/chambre-1.jpg" alt="Chambre" loading="lazy">
+        <img src="img/chambre-3.jpg" alt="Chambre" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="label">Contactez-nous</p>
+      <h2>Réservez une table ou une chambre</h2>
+      <div class="grid">
+        <div class="card"><b>Adresse</b><p>Savoie &amp; l'Union<br>Grand-Rue 7<br>1110 Morges</p><p><a href="https://maps.google.com/?q=Grand-Rue+7,+1110+Morges" target="_blank" rel="noopener">Itinéraire</a></p></div>
+        <div class="card"><b>Téléphone</b><p><a href="tel:+41218012155">+41 (0)21 801 21 55</a></p><p><a class="btn" href="tel:+41218012155">Appeler</a></p></div>
+        <div class="card"><b>E-mail</b><p><a href="mailto:info@hotelsavoie.ch">info@hotelsavoie.ch</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>Savoie &amp; l'Union, Hôtel et Restaurant · Grand-Rue 7, 1110 Morges · 021 801 21 55</p>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Savoie &amp; l'Union · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
