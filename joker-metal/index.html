@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Joker Metal SA · Serrurerie et construction métallique · Cheseaux-sur-Lausanne</title>
+<meta name="description" content="Joker Metal SA, serrurerie et construction métallique à Cheseaux-sur-Lausanne depuis 1987. Barrières, escaliers, portails, vérandas, vitrages et portes, éléments anti-feu EI 30 à EI 90 (Jansen). Acier, aluminium, inox. Devis sur demande : 021 731 19 51.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f5f6; --bg-2:#e9ebee; --ink:#171a1d; --muted:#5f6871; --line:#d8dde2;
+  --steel:#2b3139; --steel-2:#1c2127; --orange:#f07a1f; --orange-2:#d1650f; --zinc:#8d98a3;
+  --head:"Barlow Condensed","Arial Narrow",sans-serif; --body:Barlow,system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:700;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:4px;background:var(--orange);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--orange);font-size:.95rem;transition:.2s;text-transform:uppercase;letter-spacing:.06em;font-family:var(--head);font-size:1.05rem}
+.btn:hover{background:var(--orange-2);border-color:var(--orange-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(244,245,246,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand .mark{width:40px;height:40px;background:var(--steel);color:var(--orange);font-family:var(--head);font-weight:800;font-size:1.5rem;display:grid;place-items:center;border-radius:4px}
+.brand span{font-family:var(--head);font-size:1.45rem;line-height:1;text-transform:uppercase;font-weight:800}
+.brand small{display:block;font-family:var(--body);font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:3px}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--orange)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{background:var(--steel-2);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 28px,rgba(255,255,255,.025) 28px 29px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:70px 0 60px;position:relative}
+.hero .label{color:#ffb677}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);font-weight:800;margin-top:10px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .lead{font-size:1.12rem;max-width:52ch;margin:18px 0 0;color:#cfd6dd}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:#ffb677;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:2px}
+.hero .visual{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hero .visual img{aspect-ratio:3/4;object-fit:cover;border:1px solid rgba(255,255,255,.1)}
+.hero .visual img:nth-child(2){margin-top:40px}
+
+.strip{background:var(--orange);color:#1b1206;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:700;font-size:1rem;font-family:var(--head);text-transform:uppercase;letter-spacing:.06em}
+.strip span::before{content:"■ ";font-size:.6em;vertical-align:middle}
+
+.presta{padding:70px 0}
+.sec-head{max-width:64ch;margin-bottom:34px}
+.sec-head h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin-top:8px}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#fff;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card div{padding:16px 18px 18px}
+.card h3{font-size:1.45rem;margin-bottom:6px}
+.card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45}
+.card:hover{border-color:var(--orange)}
+
+.atelier{background:var(--steel);color:#fff;padding:80px 0}
+.a-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.atelier .label{color:#ffb677}
+.atelier h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin:8px 0 16px}
+.atelier p{color:#cfd6dd;margin:0 0 14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.facts div{border:1px solid rgba(255,255,255,.15);padding:16px 18px}
+.facts b{display:block;font-family:var(--head);font-size:2.2rem;color:var(--orange);line-height:1}
+.facts span{font-size:.86rem;color:#b9c3cc}
+.mat{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.mat span{border:1px solid rgba(255,255,255,.25);padding:5px 12px;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.atelier .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.atelier .pics img{aspect-ratio:3/4;object-fit:cover}
+.atelier .pics img:nth-child(2){margin-top:30px}
+
+.real{padding:70px 0}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gal figure{margin:0;position:relative;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.gal img{aspect-ratio:1;object-fit:cover;width:100%}
+.gal figcaption{padding:10px 12px;font-size:.84rem;color:var(--muted);line-height:1.35;min-height:52px}
+.gal figure.tall img{aspect-ratio:1}
+
+.devis{padding:80px 0;background:#fff;border-top:1px solid var(--line)}
+.d-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.devis h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin:8px 0 16px}
+.devis p{color:var(--muted);margin:0 0 14px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--head);font-weight:800;font-size:1.8rem;color:var(--orange);line-height:1}
+.steps li>div{min-width:0}
+.steps b{display:block;font-family:var(--head);font-size:1.3rem;text-transform:uppercase}
+.steps span{color:var(--muted);font-size:.95rem}
+
+.infos{padding:70px 0}
+.infos h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--orange)}
+.info .big{font-family:var(--head);font-size:2rem;font-weight:800}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+.info .btn{margin-top:14px}
+
+footer{background:var(--steel-2);padding:30px 0 26px;font-size:.88rem;color:#aeb7bf}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .grid{grid-template-columns:1fr 1fr}
+  .a-grid,.d-grid{grid-template-columns:1fr;gap:34px}
+  .gal{grid-template-columns:1fr 1fr 1fr}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero .wrap{padding:44px 0 40px}
+  .hero .visual img:nth-child(2){margin-top:20px}
+  .presta,.atelier,.real,.devis,.infos{padding:46px 0}
+  .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .card div{padding:12px}
+  .card h3{font-size:1.2rem}
+  .card p{display:none}
+  .facts{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Joker Metal SA, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark">JM</span><span>Joker Metal SA<small>Serrurerie · construction métallique</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#prestations">Prestations</a></li>
+      <li><a href="#atelier">L'atelier</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#devis">Devis</a></li>
+      <li><a href="#infos">Contact</a></li>
+    </ul>
+    <a class="btn" href="tel:+41217311951"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 021 731 19 51</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Serrurerie · construction métallique · Cheseaux-sur-Lausanne · depuis 1987</p>
+        <h1>Acier, alu, inox : <em>fabriqué sur mesure</em> dans notre atelier.</h1>
+        <p class="lead">Barrières, escaliers, portails, vérandas, vitrages et portes d'immeuble. Une petite entreprise familiale, des machines récentes, et l'homologation pour les éléments anti-feu EI 30, EI 60 et EI 90 du système Jansen.</p>
+        <div class="actions">
+          <a class="btn" href="#devis">Demander un devis</a>
+          <a class="btn light" href="#realisations">Voir les réalisations</a>
+        </div>
+        <div class="quick">
+          <div><b>Atelier</b>Chemin de Praz-Lau 3, 1033 Cheseaux</div>
+          <div><b>Téléphone</b>021 731 19 51</div>
+          <div><b>Mobile</b>079 278 54 09</div>
+          <div><b>E-mail</b>jokermetal@bluewin.ch</div>
+        </div>
+      </div>
+      <div class="visual">
+        <img src="img/colimacon.jpg" alt="Escalier colimaçon réalisé sur place" fetchpriority="high">
+        <img src="img/barriere-detail.jpg" alt="Détail d'une barrière inox">
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Acier · aluminium · inox · laiton</span><span>Anti-feu EI 30 / 60 / 90 Jansen</span><span>Entreprise familiale</span><span>Deux apprentis en formation</span>
+  </div></div>
+
+  <section class="presta" id="prestations">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Nos prestations</p>
+        <h2>Tous travaux de serrurerie, du portail à la verrière.</h2>
+        <p>Chaque pièce est dessinée, fabriquée à l'atelier et posée par nos soins. Le métal s'associe au verre, au bois, à la pierre ou au carrelage selon votre projet.</p>
+      </div>
+      <div class="grid">
+        <a class="card" href="#realisations"><img src="img/barriere-inox.jpg" alt=""><div><h3>Barrières &amp; garde-corps</h3><p>Barreaudage droit, câbles inox, tôles perforées, thermolaquage à la couleur de votre choix.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/barriere-verre.jpg" alt=""><div><h3>Barrières en verre</h3><p>Verre feuilleté clair ou mat, main-courante inox, séparations de balcon, pare-vent.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/fer-forge-escalier.jpg" alt=""><div><h3>Fer forgé</h3><p>Barrières débillardées, astragales, éléments décoratifs à l'ancienne.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/colimacon-detail.jpg" alt=""><div><h3>Escaliers métalliques</h3><p>Colimaçons réalisés sur place, marches en verre, tout acier brut ou thermolaqué.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/escalier-bois-metal.jpg" alt=""><div><h3>Escaliers bois / métal</h3><p>Crémaillères, limons centraux, marches bois, verre ou caillebotis.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/portail-inox-verre.jpg" alt=""><div><h3>Portails &amp; clôtures</h3><p>Battants ou coulissants autoportants, motorisation, boîte aux lettres intégrée, découpe laser.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/veranda.jpg" alt=""><div><h3>Vérandas</h3><p>Aluminium et verres thermiques, à facettes ou à trois pans, posées en applique sur façade.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/porte-immeuble.jpg" alt=""><div><h3>Vitrages &amp; portes</h3><p>Portes d'entrée d'immeuble, verrières, profilés extra-fins Secco, vitrages anti-feu EI 30.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/couvert-verre.jpg" alt=""><div><h3>Couverts d'entrée</h3><p>En verre ou en tôle, d'immeuble ou de villa, à un ou trois pans.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/grille.jpg" alt=""><div><h3>Grilles de fenêtres</h3><p>Plusieurs variantes, fixes ou ouvrantes, assorties aux volets.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/brise-soleil.jpg" alt=""><div><h3>Brise-soleil</h3><p>Bois/métal, tubes aluminium, lames pliées, version motorisée.</p></div></a>
+        <a class="card" href="#realisations"><img src="img/boites-aux-lettres.jpg" alt=""><div><h3>Produits normalisés</h3><p>Boîtes aux lettres avec digicode, portes de garage sectionnelles, caillebotis, abris à vélos. Catalogues à disposition.</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="atelier" id="atelier">
+    <div class="wrap a-grid">
+      <div>
+        <p class="label">L'atelier</p>
+        <h2>Une entreprise familiale, depuis 1987.</h2>
+        <p>Joker Metal SA a été fondée en 1987 par Jacques Metzger et reprise par Georges Grando le 1er juillet 2003. Avec plus de 30 ans d'expérience dans la serrurerie et la construction métallique, nous sommes une petite entreprise familiale équipée de machines récentes et performantes.</p>
+        <p>Nous exécutons tous travaux de serrurerie sur acier, aluminium et inox, ainsi que tout ce qui touche aux produits normalisés. Nous détenons l'homologation pour la fabrication d'éléments anti-feu de type EI 30, EI 60 et EI 90 du système Jansen.</p>
+        <p>Pour transmettre notre savoir-faire et notre passion du métier, nous formons en permanence deux apprentis constructeurs métalliques.</p>
+        <div class="facts">
+          <div><b>1987</b><span>Année de fondation</span></div>
+          <div><b>30+</b><span>Ans d'expérience</span></div>
+          <div><b>EI 90</b><span>Homologation anti-feu Jansen</span></div>
+          <div><b>2</b><span>Apprentis en formation</span></div>
+        </div>
+        <div class="mat"><span>Acier</span><span>Aluminium</span><span>Inox</span><span>Laiton</span><span>Verre</span><span>Bois</span><span>Pierre</span></div>
+      </div>
+      <div class="pics">
+        <img src="img/fer-forge.jpg" alt="Élément en fer forgé">
+        <img src="img/escalier-cremaillere.jpg" alt="Escalier à crémaillère">
+      </div>
+    </div>
+  </section>
+
+  <section class="real" id="realisations">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Nos réalisations</p>
+        <h2>Une sélection de chantiers.</h2>
+        <p>Villas, immeubles, terrasses et cages d'escalier de la région lausannoise. D'autres photos sur demande, par catégorie.</p>
+      </div>
+      <div class="gal">
+        <figure><img src="img/barriere-inox.jpg" alt=""><figcaption>Barrière inox à barreaudage droit</figcaption></figure>
+        <figure><img src="img/garde-corps-terrasse.jpg" alt=""><figcaption>Barrière à barreaudage droit et filière intermédiaire avec élément décor</figcaption></figure>
+        <figure><img src="img/balcon-verre.jpg" alt=""><figcaption>Barrière coupe-vent en verre</figcaption></figure>
+        <figure><img src="img/colimacon.jpg" alt=""><figcaption>Escalier colimaçon, réalisé sur place</figcaption></figure>
+        <figure><img src="img/portail-bois.jpg" alt=""><figcaption>Portail en acier avec remplissage en lames de bois et porte de service</figcaption></figure>
+        <figure><img src="img/portail-coulissant.jpg" alt=""><figcaption>Portail automatisé à deux vantaux en tôles planes</figcaption></figure>
+        <figure><img src="img/veranda-2.jpg" alt=""><figcaption>Véranda en aluminium avec verres thermiques et décors insérés dans le verre</figcaption></figure>
+        <figure><img src="img/vitrage-porte.jpg" alt=""><figcaption>Vitrage avec porte de service et éléments de décoration intégrés</figcaption></figure>
+        <figure><img src="img/couvert-2.jpg" alt=""><figcaption>Couvert d'entrée, variante en tôle</figcaption></figure>
+        <figure><img src="img/grille-2.jpg" alt=""><figcaption>Grille de fenêtre, variante 9</figcaption></figure>
+        <figure><img src="img/brise-soleil-2.jpg" alt=""><figcaption>Brise-soleil, lames en tôles pliées aluminium</figcaption></figure>
+        <figure><img src="img/porte-garage.jpg" alt=""><figcaption>Porte de garage sectionnelle intégrée à la couleur de façade</figcaption></figure>
+        <figure><img src="img/pergola.jpg" alt=""><figcaption>Pergola</figcaption></figure>
+        <figure><img src="img/passerelle.jpg" alt=""><figcaption>Passerelle d'accès avec barrière et plancher en teck</figcaption></figure>
+        <figure><img src="img/support-floral.jpg" alt=""><figcaption>Support floral, structure métallique et câbles inox</figcaption></figure>
+        <figure><img src="img/fer-forge-escalier.jpg" alt=""><figcaption>Barrière débillardée avec astragales décoratives</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="devis" id="devis">
+    <div class="wrap d-grid">
+      <div>
+        <p class="label">Devis &amp; soumissions</p>
+        <h2>Un projet ? Parlons-en.</h2>
+        <p>Nous nous tenons à votre disposition pour tout devis, soumission ou renseignement technique. Architectes, régies, particuliers : envoyez-nous vos plans ou une photo de l'existant.</p>
+        <a class="btn" href="mailto:jokermetal@bluewin.ch?subject=Demande%20de%20devis">Écrire à jokermetal@bluewin.ch</a>
+      </div>
+      <ol class="steps">
+        <li><div><b>Vous nous décrivez le projet</b><span>Par téléphone ou e-mail, avec les dimensions approximatives et quelques photos.</span></div></li>
+        <li><div><b>Prise de mesures sur place</b><span>Nous passons relever les cotes et discuter matériaux, finitions et couleur de thermolaquage.</span></div></li>
+        <li><div><b>Devis détaillé</b><span>Fabrication, traitement de surface et pose, en francs suisses, TVA comprise.</span></div></li>
+        <li><div><b>Fabrication à l'atelier et pose</b><span>À Cheseaux, puis montage par notre équipe, dans les délais convenus.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <h2>Chemin de Praz-Lau 3, Cheseaux-sur-Lausanne.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Nous appeler</h3>
+          <p><a class="plain big" href="tel:+41217311951">021 731 19 51</a></p>
+          <p>Mobile : <a class="plain" href="tel:+41792785409">079 278 54 09</a><br>Fax : 021 731 19 52</p>
+          <p class="tip">Atelier ouvert en semaine. Pour une visite, un appel avant de passer nous permet de vous recevoir.</p>
+        </div>
+        <div class="info">
+          <h3>Nous écrire</h3>
+          <p><a class="plain" href="mailto:jokermetal@bluewin.ch">jokermetal@bluewin.ch</a></p>
+          <p class="tip">Devis, soumissions, renseignements techniques et catalogues des produits normalisés.</p>
+          <a class="btn ghost" href="mailto:jokermetal@bluewin.ch">Envoyer un e-mail</a>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Joker Metal SA<br>Bel-Air, chemin de Praz-Lau 3<br>1033 Cheseaux-sur-Lausanne</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Joker+Metal+SA,+Chemin+de+Praz-Lau+3,+1033+Cheseaux-sur-Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Joker Metal SA · Serrurerie, construction métallique · 1033 Cheseaux-sur-Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Joker Metal SA · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
