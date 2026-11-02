@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sopoong · Take-away coréen comme à la maison · Lausanne</title>
+<meta name="description" content="Sopoong, ton take-away coréen comme à la maison, rue Caroline 12 à Lausanne. Bibimbap, dosirak, gimbap, japchae, kimchi, préparés par une mère et sa fille. Mardi à samedi, 11h à 15h.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f3; --bg-2:#f3eee6; --ink:#2a2440; --muted:#6f6880; --line:#e6e0d6;
+  --violet:#5f55b0; --violet-2:#4a4192; --violet-soft:#ece9f7; --yellow:#f6c84c; --coral:#ed6942; --cream:#fff;
+  --body:Poppins,system-ui,sans-serif; --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--violet);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--violet);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--violet);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--violet-2);border-color:var(--violet-2)}
+.btn.ghost{background:transparent;color:var(--violet);border-color:var(--violet)}
+.btn.ghost:hover{background:var(--violet);color:#fff}
+.btn.yellow{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chili{display:inline-block;color:var(--coral);font-size:.85em;margin-left:4px}
+.v{display:inline-block;width:16px;height:16px;border-radius:50%;background:#5f8f4e;color:#fff;font-size:.6rem;font-weight:800;text-align:center;line-height:16px;vertical-align:middle;margin-left:6px}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(251,248,243,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:44px;width:44px}
+.brand span{font-weight:600;font-size:1.25rem;letter-spacing:.08em;text-transform:uppercase;color:var(--violet)}
+.brand small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-top:2px}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:500;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--violet)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{padding:70px 0 60px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.2rem);text-wrap:balance;margin-top:12px}
+.hero h1 em{font-style:italic;font-weight:300;color:var(--violet)}
+.hero .lead{font-size:1.1rem;max-width:50ch;margin:18px 0 0;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:.95rem}
+.hero .quick b{display:block;font-weight:600;color:var(--violet);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+.hero-pic{position:relative}
+.hero-pic img{aspect-ratio:4/5;object-fit:cover;border-radius:24px;width:100%}
+.hero-pic .badge{position:absolute;left:-18px;bottom:28px;background:var(--yellow);color:var(--ink);padding:14px 18px;border-radius:16px;font-weight:600;font-size:.9rem;line-height:1.3;box-shadow:0 10px 30px rgba(42,36,64,.15);max-width:220px}
+.hero-pic .badge small{display:block;font-weight:400;font-size:.78rem}
+
+.strip{background:var(--violet);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:500;font-size:.92rem}
+.strip span::before{content:"✿ ";color:var(--yellow)}
+
+.story{padding:90px 0}
+.story .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.story h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 20px;text-wrap:balance}
+.story p{margin:0 0 14px;max-width:60ch}
+.story .pic{position:relative;background:var(--violet-soft);border-radius:24px;padding:30px}
+.story .pic img.portrait{width:100%}
+.story .pic .box{position:absolute;right:-10px;bottom:-16px;background:var(--yellow);width:120px;height:80px;border-radius:12px;box-shadow:0 10px 30px rgba(42,36,64,.15);display:grid;place-items:center;font-size:.72rem;font-weight:600;text-align:center;letter-spacing:.06em;text-transform:uppercase;padding:8px}
+.story blockquote{margin:22px 0 0;padding-left:18px;border-left:3px solid var(--yellow);font-style:italic;font-weight:300;font-size:1.25rem;line-height:1.4;color:var(--violet)}
+
+.carte{padding:80px 0;background:var(--bg-2)}
+.carte .head{text-align:center;max-width:62ch;margin:0 auto 20px}
+.carte h2{font-size:clamp(2rem,4.4vw,3.2rem);margin-top:10px}
+.carte .head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:72px;z-index:10;background:var(--bg-2);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:500;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--violet);color:var(--violet)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}
+.block{background:#fff;border-radius:20px;padding:28px 28px 30px;border:1px solid var(--line);scroll-margin-top:140px}
+.block.wide{grid-column:span 2}
+.block h3{font-size:1.6rem;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.block h3 small{font-size:.9rem;font-weight:400;font-style:italic;color:var(--muted)}
+.block .note{margin:6px 0 14px;color:var(--muted);font-size:.92rem}
+.block .note.strong{color:var(--ink);font-weight:500}
+.items{display:grid;grid-template-columns:1fr;gap:0}
+.block.wide .items{grid-template-columns:1fr 1fr;gap:0 40px}
+.item{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.block.wide .item:nth-child(2){border-top:0}
+.item .n{font-weight:500}
+.item .d{color:var(--muted);font-size:.9rem;font-style:italic}
+.item .dots{flex:1;border-bottom:1px dotted #c9c2d8;transform:translateY(-5px);min-width:16px}
+.item .p{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
+.carte .legal{text-align:center;color:var(--muted);font-size:.88rem;margin:26px auto 0;max-width:60ch}
+
+.lieu{padding:90px 0}
+.lieu .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.lieu h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 18px}
+.lieu p{margin:0 0 14px;color:var(--muted)}
+.lieu .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lieu .pics img{border-radius:18px;object-fit:cover;aspect-ratio:3/4}
+.lieu .pics img:nth-child(2){margin-top:34px}
+
+.infos{padding:0 0 90px}
+.infos h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 36px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--violet);font-weight:600;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--yellow)}
+.info .big{font-size:1.6rem;font-weight:600}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+
+footer{background:var(--violet-2);color:#d9d4ee;padding:34px 0 28px;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero .wrap,.story .wrap,.lieu .wrap{grid-template-columns:1fr;gap:34px}
+  .hero-pic img{aspect-ratio:4/3}
+  .hero-pic .badge{left:16px;bottom:16px}
+  .c-grid{grid-template-columns:1fr}
+  .block.wide{grid-column:span 1}
+  .block.wide .items{grid-template-columns:1fr}
+  .block.wide .item:nth-child(2){border-top:1px solid var(--line)}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:36px;width:36px}
+  .brand span{font-size:1.05rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{padding:36px 0 40px}
+  .hero .quick{gap:12px 22px}
+  .story,.lieu{padding:50px 0}
+  .carte{padding:46px 0}
+  .infos{padding:0 0 50px}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .block{padding:20px 18px 22px;scroll-margin-top:120px}
+  .story .pic{padding:20px}
+  .lieu .pics img:nth-child(2){margin-top:20px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Sopoong, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Sopoong<small>소풍 · take-away coréen</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#histoire">Notre histoire</a></li>
+      <li><a href="#carte">Le menu</a></li>
+      <li><a href="#lieu">Le lieu</a></li>
+      <li><a href="#infos">Horaires &amp; contact</a></li>
+    </ul>
+    <a class="btn" href="tel:+41796769109"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Commander</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Rue Caroline 12 · Lausanne</p>
+        <h1>Ton take-away coréen <em>comme à la maison.</em></h1>
+        <p class="lead">Bienvenu.es chez Sopoong. Une mère et sa fille vous préparent et vous servent vos repas avec amour : bibimbap, dosirak, gimbap, japchae et kimchi maison, comme si vous veniez à la maison et que vous repartiez avec votre propre petite boîte jaune.</p>
+        <div class="actions">
+          <a class="btn" href="#carte">Voir le menu</a>
+          <a class="btn ghost" href="tel:+41796769109">Commander · 079 676 91 09</a>
+        </div>
+        <div class="quick">
+          <div><b>Mardi – samedi</b>11h – 15h</div>
+          <div><b>Dimanche – lundi</b>Fermé</div>
+          <div><b>Gimbap</b>Sur commande ou selon la vitrine</div>
+        </div>
+      </div>
+      <div class="hero-pic">
+        <img src="img/bibimbap.jpg" alt="Bol de bibimbap au bulgogi" fetchpriority="high">
+        <div class="badge">Dosirak 도시락<small>La lunchbox coréenne, servie avec banchan et riz nature</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Fait maison</span><span>Mère &amp; fille</span><span>Sur place ou à l'emporter</span><span>Options végétariennes</span>
+  </div></div>
+
+  <section class="story" id="histoire">
+    <div class="wrap">
+      <div class="pic"><img class="portrait" src="img/portrait.png" alt="Illustration Sopoong"><div class="box">La petite boîte jaune</div></div>
+      <div>
+        <p class="label">Notre histoire</p>
+        <h2>Une petite boîte jaune, Timon et Pumbaa, et des gimbap.</h2>
+        <p>Quand j'étais petite, ma mère remplissait toujours ma petite boîte jaune Timon et Pumbaa de petits gimbap. C'est avec ce fameux dosirak que je partais en course d'école et c'est aussi lui que j'ai partagé avec mes ami.e.s pendant toute mon enfance.</p>
+        <p>Ma Oemma 엄마, qui signifie maman, que vous connaissez peut-être déjà sous le prénom Nami, a toujours mis en avant le partage à travers sa cuisine coréenne, déjà à son premier restaurant, le Arirang, jusqu'en 2016.</p>
+        <p>Elle me rappelle chaque jour que beaucoup d'amour se transmet par la nourriture et que cette dernière nous marque souvent de souvenirs forts.</p>
+        <blockquote>Alors aujourd'hui, ce sont mère et fille qui vous préparent et vous servent vos repas avec amour, comme si vous veniez à la maison.</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Le menu</p>
+        <h2>Bibimbap, dosirak, gimbap.</h2>
+        <p>Prix en francs. <span class="chili">🌶</span> plat pimenté · <span class="v">V</span> végétarien.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections du menu">
+        <a href="#bibimbap">Bibimbap</a><a href="#dosirak">Dosirak</a><a href="#gimbap">Gimbap</a><a href="#autres">Autres</a><a href="#surplace">Sur place</a><a href="#boissons">Boissons</a>
+      </nav>
+      <div class="c-grid">
+        <div class="block" id="bibimbap">
+          <h3>Bibimbap <small>Riz mêlé aux légumes</small></h3>
+          <p class="note">Servi avec gochujang (soja pimenté).</p>
+          <div class="items">
+            <div class="item"><span class="n">Bulgogi de bœuf mariné à la sauce soja</span><span class="dots"></span><span class="p">22</span></div>
+            <div class="item"><span class="n">Bulgogi de porc <span class="chili">🌶</span></span><span class="dots"></span><span class="p">21</span></div>
+            <div class="item"><span class="n">Bulgogi de poulet <span class="chili">🌶</span></span><span class="dots"></span><span class="p">21</span></div>
+            <div class="item"><span class="n">Végétarien <span class="v">V</span></span><span class="dots"></span><span class="p">18</span></div>
+          </div>
+        </div>
+        <div class="block" id="dosirak">
+          <h3>Dosirak <small>La lunchbox coréenne</small></h3>
+          <p class="note">Servi avec banchan et riz nature.</p>
+          <div class="items">
+            <div class="item"><span class="n">Bulgogi de bœuf mariné à la sauce soja</span><span class="dots"></span><span class="p">22</span></div>
+            <div class="item"><span class="n">Bulgogi de porc <span class="chili">🌶</span></span><span class="dots"></span><span class="p">21</span></div>
+            <div class="item"><span class="n">Bulgogi de poulet <span class="chili">🌶</span></span><span class="dots"></span><span class="p">21</span></div>
+          </div>
+        </div>
+        <div class="block" id="gimbap">
+          <h3>Gimbap <small>Rouleaux de riz coréens</small></h3>
+          <p class="note strong">Commande à l'avance ou selon les disponibilités en vitrine.</p>
+          <div class="items">
+            <div class="item"><span class="n">Bulgogi de bœuf mariné à la sauce soja</span><span class="dots"></span><span class="p">14</span></div>
+            <div class="item"><span class="n">Bulgogi de poulet <span class="chili">🌶</span></span><span class="dots"></span><span class="p">14</span></div>
+            <div class="item"><span class="n">Bulgogi de porc <span class="chili">🌶</span></span><span class="dots"></span><span class="p">14</span></div>
+            <div class="item"><span class="n">Kimchi <span class="chili">🌶</span></span><span class="dots"></span><span class="p">13</span></div>
+            <div class="item"><span class="n">Thon mayonnaise</span><span class="dots"></span><span class="p">13</span></div>
+            <div class="item"><span class="n">Végétarien <span class="v">V</span></span><span class="dots"></span><span class="p">12</span></div>
+          </div>
+        </div>
+        <div class="block" id="autres">
+          <h3>Autres</h3>
+          <div class="items">
+            <div class="item"><span class="n">Japchae <span class="d">Nouilles de patate douce aux légumes</span></span><span class="dots"></span><span class="p">18</span></div>
+            <div class="item"><span class="n">Pajeon <span class="d">Crêpe aux légumes</span></span><span class="dots"></span><span class="p">12</span></div>
+            <div class="item"><span class="n">Kimchijeon <span class="d">Crêpe au kimchi</span> <span class="chili">🌶</span></span><span class="dots"></span><span class="p">14</span></div>
+          </div>
+          <h3 style="margin-top:26px;font-size:1.2rem">Accompagnements / extras</h3>
+          <div class="items">
+            <div class="item"><span class="n">Banchan <span class="d">Petits plats d'accompagnement</span></span><span class="dots"></span><span class="p">4</span></div>
+            <div class="item"><span class="n">Riz nature</span><span class="dots"></span><span class="p">3</span></div>
+            <div class="item"><span class="n">Kimchi <span class="d">Chou chinois piquant fermenté, les 100 g</span> <span class="chili">🌶</span></span><span class="dots"></span><span class="p">4</span></div>
+          </div>
+        </div>
+        <div class="block" id="surplace">
+          <h3>Sur place uniquement</h3>
+          <div class="items">
+            <div class="item"><span class="n">Dolsotbibimbap <span class="d">Riz mêlé au bœuf dans la pierre chaude</span></span><span class="dots"></span><span class="p">28</span></div>
+            <div class="item"><span class="n">Kimchi ramyeon <span class="d">Soupe de nouilles au kimchi</span> <span class="chili">🌶</span></span><span class="dots"></span><span class="p">18</span></div>
+            <div class="item"><span class="n">Kimchijjigae <span class="d">Pot-au-feu au kimchi et porc</span> <span class="chili">🌶</span></span><span class="dots"></span><span class="p">28</span></div>
+          </div>
+        </div>
+        <div class="block" id="boissons">
+          <h3>Boissons</h3>
+          <p class="note">Chaudes</p>
+          <div class="items">
+            <div class="item"><span class="n">Espresso / café</span><span class="dots"></span><span class="p">3.9</span></div>
+            <div class="item"><span class="n">Cappuccino / renversé</span><span class="dots"></span><span class="p">4.5</span></div>
+            <div class="item"><span class="n">Latte macchiato</span><span class="dots"></span><span class="p">6</span></div>
+            <div class="item"><span class="n">Thés chauds</span><span class="dots"></span><span class="p">4</span></div>
+            <div class="item"><span class="n">Thés chauds coréens <span class="d">Yuzu, gingembre, dunggullae (thé de racine)</span></span><span class="dots"></span><span class="p">5</span></div>
+          </div>
+          <p class="note" style="margin-top:16px">Froides</p>
+          <div class="items">
+            <div class="item"><span class="n">Iced coffee</span><span class="dots"></span><span class="p">4.5</span></div>
+            <div class="item"><span class="n">Iced latte</span><span class="dots"></span><span class="p">6</span></div>
+            <div class="item"><span class="n">Iced latte au lait de riz grillé sucré</span><span class="dots"></span><span class="p">7.5</span></div>
+            <div class="item"><span class="n">Softs en bouteille <span class="d">Coca / zéro, thé froid citron / pêche, eau gazeuse / plate</span></span><span class="dots"></span><span class="p">3.5</span></div>
+            <div class="item"><span class="n">Boissons coréennes en bouteille <span class="d">Thé froid prune / riz grillé / orge / maïs, lait de riz grillé, Milkis</span></span><span class="dots"></span><span class="p">5</span></div>
+            <div class="item"><span class="n">Canettes <span class="d">Cider, Welch's, Sikhye, BongBong, poire coréenne, lait de soja</span></span><span class="dots"></span><span class="p">3.5</span></div>
+            <div class="item"><span class="n">Sirop</span><span class="dots"></span><span class="p">3</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="legal">Menu Sopoong 소풍. Les gimbap se commandent à l'avance par téléphone ou se prennent selon les disponibilités en vitrine.</p>
+    </div>
+  </section>
+
+  <section class="lieu" id="lieu">
+    <div class="wrap">
+      <div>
+        <p class="label">Le lieu</p>
+        <h2>Rue Caroline 12, à deux pas de Bessières.</h2>
+        <p>Une petite salle claire, du bois blond, quelques tabourets pour manger sur place, et une vitrine où patientent les gimbap du jour. Le reste part dans votre boîte, comme à la maison.</p>
+        <a class="btn ghost" href="#infos">Horaires &amp; contact</a>
+      </div>
+      <div class="pics">
+        <img src="img/salle.jpg" alt="La salle de Sopoong">
+        <img src="img/vitrine.jpg" alt="La vitrine, rue Caroline">
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; contact</p>
+      <h2>On vous attend du mardi au samedi.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Mardi – samedi</td><td>11:00 – 15:00</td></tr>
+            <tr><td>Dimanche – lundi</td><td>Fermé</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Sopoong<br>Rue Caroline 12<br>1003 Lausanne</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Sopoong,+Rue+Caroline+12,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Commander</h3>
+          <p><a class="plain big" href="tel:+41796769109">079 676 91 09</a></p>
+          <p><a class="plain" href="mailto:info@sopoong-lausanne.ch">info@sopoong-lausanne.ch</a></p>
+          <p class="tip"><a class="plain" href="https://www.instagram.com/sopoong_lausanne/" target="_blank" rel="noopener">Instagram @sopoong_lausanne</a></p>
+          <a class="btn yellow" href="tel:+41796769109">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Sopoong 소풍 · Rue Caroline 12, 1003 Lausanne · 079 676 91 09</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Sopoong · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
