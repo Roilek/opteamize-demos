@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Restaurant du Club Nautique · Morges</title>
+<meta name="description" content="Restaurant du Club Nautique, Place de la Navigation 1, 1110 Morges. Cuisine de saison, carte d'automne, chasse, menu de la semaine, La Paillote au bord du lac.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f3ee; --paper:#fff; --ink:#122438; --muted:#5b6774; --line:#dfe2e4;
+  --navy:#183f68; --navy-2:#0f2a47; --lake:#5c9cc4; --lake-soft:#e7f0f6; --brass:#b88a3e;
+  --head:Marcellus,Georgia,serif; --body:Karla,system-ui,sans-serif; --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;line-height:1.1;text-wrap:balance}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:80px}
+.brand img{height:62px;width:auto}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0;align-items:center}
+.menu a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--muted)}
+.menu a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;background:var(--navy);color:#fff !important;font-weight:700;text-decoration:none;border:1.5px solid var(--navy);font-size:.92rem}
+.btn:hover{background:var(--navy-2)}
+.btn.line{background:transparent;color:var(--navy) !important;border-color:var(--navy)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:20px}
+.hero{position:relative;color:#fff;min-height:min(78vh,640px);display:flex;align-items:flex-end;background:#0f2a47 url(img/salle.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,42,71,.15) 0%,rgba(15,42,71,.85) 100%)}
+.hero .wrap{position:relative;padding:60px 0 56px}
+.hero .label{color:#e7c27f}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);margin:14px 0 14px;max-width:16ch}
+.hero p{max-width:52ch;font-size:1.1rem;color:#dce6ef;margin:0}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .btn{background:#fff;color:var(--navy) !important;border-color:#fff}
+.hero .btn.line{background:transparent;color:#fff !important;border-color:rgba(255,255,255,.6)}
+.quick{background:var(--navy-2);color:#cfdbe6}
+.quick .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:22px 0;font-size:.95rem}
+.quick b{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#e7c27f;margin-bottom:4px}
+section{padding:84px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2rem,4vw,3rem);margin-top:10px}
+.sec-head p{max-width:46ch;margin:0;color:var(--muted)}
+.week{display:grid;grid-template-columns:1.25fr .75fr;gap:22px}
+.week-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px 32px}
+.week-card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:8px}
+.week-card .top h3{font-size:1.5rem}
+.week-card .top b{font-family:var(--head);font-size:1.6rem;color:var(--navy)}
+.day{display:grid;grid-template-columns:100px 1fr;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.day:last-child{border-bottom:0}
+.day b{color:var(--lake);text-transform:uppercase;font-size:.82rem;letter-spacing:.1em;padding-top:2px}
+.day p{margin:0}
+.sugg{background:var(--navy);color:#e3ebf2;border-radius:22px;padding:30px 30px}
+.sugg h3{font-size:1.5rem;color:#fff;margin-bottom:4px}
+.sugg small{color:#9fb8cf}
+.sugg .item b{color:#fff}
+.sugg .dots{border-color:rgba(255,255,255,.3)}
+.sec-nav{position:sticky;top:80px;z-index:20;background:rgba(245,243,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.sec-nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.sec-nav a{flex:none;text-decoration:none;font-size:.88rem;font-weight:700;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy)}
+.carte{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.block{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px 30px;scroll-margin-top:150px}
+.block h3{font-size:1.55rem;color:var(--navy);margin-bottom:6px}
+.block .note{font-size:.88rem;color:var(--muted);margin:0 0 8px}
+.item{display:flex;align-items:baseline;gap:10px;padding:9px 0}
+.item .nm{font-weight:500}
+.item .nm small{display:block;font-weight:400;color:var(--muted);font-size:.86rem}
+.sugg .item .nm small{color:#9fb8cf}
+.item .dots{flex:1;border-bottom:1px dotted #b9c1c8;transform:translateY(-4px);min-width:16px}
+.item b{white-space:nowrap;color:var(--navy)}
+.org{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;color:var(--brass);border:1px solid #e4d2ad;border-radius:4px;padding:0 4px;margin-right:7px;transform:translateY(-2px)}
+.menus{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.menu-card{background:var(--lake-soft);border-radius:22px;padding:30px 32px;text-align:center}
+.menu-card .price{font-family:var(--head);font-size:2.4rem;color:var(--navy)}
+.menu-card .price small{font-family:var(--body);font-size:.9rem;color:var(--muted)}
+.menu-card h3{font-size:1.6rem;margin:6px 0 14px}
+.menu-card ol{list-style:none;margin:0;padding:0}
+.menu-card li{padding:8px 0;border-bottom:1px solid #cfe0eb}
+.menu-card li:last-child{border-bottom:0}
+.menu-card .cond{font-size:.86rem;color:var(--muted);margin-top:12px}
+.full{grid-column:1/-1}
+.tva{margin-top:18px;font-size:.88rem;color:var(--muted)}
+.paillote{background:var(--lake-soft)}
+.pa{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.pa img{border-radius:22px;width:100%;aspect-ratio:2/1;object-fit:cover}
+.pa h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 16px}
+.pa p{margin:0 0 12px}
+.pa .when{display:inline-block;background:#fff;border-radius:14px;padding:12px 16px;font-weight:700;color:var(--navy);margin:6px 0 14px}
+.house{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.house img{border-radius:22px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.house h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 16px}
+.house p{margin:0 0 12px}
+.house blockquote{margin:20px 0 0;padding-left:18px;border-left:3px solid var(--brass);font-family:var(--head);font-size:1.25rem}
+.house blockquote small{display:block;font-family:var(--body);font-size:.85rem;color:var(--muted);margin-top:6px}
+.press{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.press div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.press b{display:block;font-family:var(--head);font-size:1.15rem}
+.press span{color:var(--muted);font-size:.9rem}
+.contact{background:var(--navy-2);color:#d6e1ea}
+.contact .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact h2{color:#fff;font-size:clamp(2rem,4vw,3rem);margin:10px 0 26px}
+.contact .label{color:#e7c27f}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px 24px}
+.card b{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#e7c27f;margin-bottom:10px}
+.card a{color:#fff}
+.card p{margin:0 0 8px}
+.contact .btn{background:#fff;color:var(--navy) !important;border-color:#fff}
+footer{background:#0a1b2e;color:#8aa0b5;padding:28px 0;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.foot p{margin:0}
+.credit a{color:#F5C400;text-decoration:none}
+@media (max-width:960px){
+  .week,.carte,.menus,.pa,.house,.contact .grid{grid-template-columns:1fr}
+  .quick .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu{display:none;position:absolute;top:80px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 16px 24px;gap:16px;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .burger{display:block}
+  .brand img{height:52px}
+  section{padding:58px 0}
+  .week-card,.sugg,.block,.menu-card{padding:22px 20px}
+  .day{grid-template-columns:1fr;gap:2px}
+  .press{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="demo-banner">Proposition de nouveau site pour le Restaurant du Club Nautique, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Restaurant du Club Nautique, Morges"></a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="#semaine">Menu de la semaine</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#paillote">La Paillote</a></li>
+      <li><a href="#maison">La maison</a></li>
+      <li><a class="btn" href="tel:+41218015151">Réserver</a></li>
+    </ul>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="label">Morges · au bord du Léman</p>
+      <h1>Bienvenue au Restaurant du Club Nautique</h1>
+      <p>Prenez le temps de vous détendre dans un cadre unique et laissez-vous surprendre par une cuisine qui suit les saisons, afin de toujours vous offrir des produits régionaux de qualité et d’une extrême fraîcheur.</p>
+      <div class="actions"><a class="btn" href="tel:+41218015151">Réserver · 021 801 51 51</a><a class="btn line" href="#carte">Voir la carte d’automne</a></div>
+    </div>
+  </section>
+  <div class="quick"><div class="wrap">
+    <div><b>Mardi à jeudi</b>09:00 – 23:00</div>
+    <div><b>Vendredi et samedi</b>09:00 – 24:00</div>
+    <div><b>Cuisine chaude</b>11:45 – 13:45 · 18:45 – 21:45</div>
+    <div><b>Fermé</b>Dimanche et lundi</div>
+  </div></div>
+
+  <section id="semaine">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">À midi</p><h2>Menu de la semaine</h2></div><p>Du 3 au 7 novembre, uniquement le midi. Les suggestions sont servies midi et soir.</p></div>
+      <div class="week">
+        <div class="week-card"><div class="top"><h3>Du 3 au 7 novembre</h3><b>23.–</b></div><div class="day"><b>Mardi</b><p>Meat-balls de bœuf (CH), coulis de tomate au basilic, mousseline de pommes de terre et poivrons rôtis</p></div><div class="day"><b>Mercredi</b><p>Curry rouge de poulet (CH) au lait de coco, raisins secs et cajou, dôme de riz basmati, pousses de soja et pois gourmands</p></div><div class="day"><b>Jeudi</b><p>Côtelette de porc entremêlée (CH) marinée au miel et thym, pommes au four à la crème aigre et gratin de chou-fleur</p></div><div class="day"><b>Vendredi</b><p>Vol-au-vent à la saucisse de veau (CH), champignons des bois et comté, pommes frites et fondue de poireaux</p></div></div>
+        <div class="sugg"><h3>Suggestions</h3><small>Servies midi et soir</small>
+          <div class="item"><div class="nm"><span class=org>UR</span>Entrecôte de cheval grillée, beurre café de Paris<small>pommes grelots rôties au romarin et farandole de légumes</small></div><span class="dots"></span><b>30.–</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Osso bucco de veau à la milanaise et gremolata<small>polenta crémeuse et brunoise de petits légumes</small></div><span class="dots"></span><b>39.–</b></div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="sec-nav" aria-label="Rubriques de la carte"><div class="wrap">
+    <a href="#chasse">Chasse</a><a href="#suggestions">Suggestions</a><a href="#froides">Entrées froides</a><a href="#chaudes">Entrées chaudes</a><a href="#viandes">Viandes</a><a href="#lac">Lac et mer</a><a href="#menus">Menus</a><a href="#boissons">Boissons</a>
+  </div></nav>
+
+  <section id="carte" style="padding-top:50px">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Carte d’automne</p><h2>Une cuisine qui suit les saisons</h2></div><p>Sur demande, nos collaborateurs vous communiqueront volontiers des informations sur les mets qui peuvent déclencher des allergies ou des intolérances.</p></div>
+      <div class="carte">
+        <div class="block full" id="chasse"><h3>Nos propositions de chasse</h3><p class="note">Garnitures : mousseline de potimarron, chou rouge confit aux pommes, choux de Bruxelles, marrons glacés, poire pochée au vin rouge, confiture d’airelles et spätzlis.</p><div class="item"><div class="nm"><span class=org>EU</span>Noisette de chevreuil, sauce Mirza</div><span class="dots"></span><b>48</b></div>
+<div class="item"><div class="nm"><span class=org>EU</span>Filet de cerf, sauce Grand veneur</div><span class="dots"></span><b>49</b></div>
+<div class="item"><div class="nm"><span class=org>AR</span>Filet de lièvre, sauce Poivrade</div><span class="dots"></span><b>46</b></div>
+<div class="item"><div class="nm">Assiette de garnitures chasse (végétarien)</div><span class="dots"></span><b>34</b></div>
+<div class="item"><div class="nm"><span class=org>EU</span>Selle de chevreuil (dès 2 personnes) en deux services<small>set de 3 sauces : Mirza, Grand veneur, Poivrade</small></div><span class="dots"></span><b>65.– / pers.</b></div>
+<div class="item"><div class="nm"><span class=org>AT</span>Selle de chamois (dès 2 personnes), uniquement sur réservation<small>set de 3 sauces : Mirza, Grand veneur, Poivrade</small></div><span class="dots"></span><b>72.– / pers.</b></div>
+</div>
+        <div class="block" id="suggestions"><h3>Nos suggestions du moment</h3><div class="item"><div class="nm">Crème de courge, espuma au lard, éclats de marrons et cébette</div><span class="dots"></span><b>21</b></div>
+<div class="item"><div class="nm"><span class=org>FR</span>Magret de canard, réduction de vin rouge<small>palets de polenta, champignons farcis au beurre persillé et carottes fanes confites</small></div><span class="dots"></span><b>39</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Coquelet entier rôti et son jus corsé au thym et à l’ail<small>pommes grelots rôties au romarin et trilogie de salade</small></div><span class="dots"></span><b>35</b></div>
+<div class="item"><div class="nm"><span class=org>SK</span>Tartare de filet de thon rouge au teriyaki et sésame<small>lit d’avocat à la mangue, algues wakame, œufs de lumps, pommes grelots</small></div><span class="dots"></span><b>41</b></div>
+<div class="item"><div class="nm">Risotto crémeux aux trésors de nos sous-bois directement dans la meule<small>œuf parfait 63°, émulsion vacherin Mont d’Or et huile à l’arôme de truffe</small></div><span class="dots"></span><b>40</b></div>
+<div class="item"><div class="nm">Tagliatelles fraîches aux morilles et au cognac<small>biseaux de cébette, quenelle de crème double et pignons de pin torréfiés</small></div><span class="dots"></span><b>38</b></div>
+</div>
+        <div class="block" id="froides"><h3>Nos entrées froides</h3><div class="item"><div class="nm">Salade de jeunes pousses croquantes et graines torréfiées</div><span class="dots"></span><b>9</b></div>
+<div class="item"><div class="nm"><span class=org>DK</span>Tartare d’écrevisses<small>avocats au citron vert, carpaccio de tomate et pickles de radis</small></div><span class="dots"></span><b>24</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Gravlax de truite de Vionnaz, mousse de raifort<small>poivrons gouttes, vinaigrette au citron vert et billes de yuzu</small></div><span class="dots"></span><b>26</b></div>
+<div class="item"><div class="nm"><span class=org>FR</span>Mosaïque de gibier au foie gras<small>croustillant d’oignons confits et moutarde savora</small></div><span class="dots"></span><b>27</b></div>
+<div class="item"><div class="nm"><span class=org>FR</span>Médaillons de foie gras de canard mi-cuit au sauternes<small>insert à la figue séchée et brioche au miel de forêt</small></div><span class="dots"></span><b>29</b></div>
+<div class="item"><div class="nm"><span class=org>AT</span>Planchette chasseur<small>viande fumée de chevreuil, viande séchée de cerf, jambon cru de sanglier et tomme de la Venoge à la figue</small></div><span class="dots"></span><b>39</b></div>
+<div class="item"><div class="nm"><span class=org>ES</span>Jambon cru Serrano Mattonella (16 mois d’affinage)</div><span class="dots"></span><b>30</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Viande séchée du Valais</div><span class="dots"></span><b>30</b></div>
+</div>
+        <div class="block" id="chaudes"><h3>Nos entrées chaudes</h3><div class="item"><div class="nm">Malakoff<small>jeunes pousses croquantes, pickles d’oignons rouges</small></div><span class="dots"></span><b>23</b></div>
+<div class="item"><div class="nm"><span class=org>FR</span>Escargots de Bourgogne en feuilleté<small>beurre persillé et émulsion d’ail confit</small></div><span class="dots"></span><b>24</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Œuf fermier parfait 63°, crème de parmesan<small>dés de guanciale poivré, trésors de nos sous-bois rôtis et croûtons à l’ail noir</small></div><span class="dots"></span><b>25</b></div>
+<div class="item"><div class="nm"><span class=org>FR</span>Escalope de foie gras à la fleur de sel<small>pommes flambées au calvados et réduction de vin rouge à la raisinée</small></div><span class="dots"></span><b>26</b></div>
+<div class="item"><div class="nm"><span class=org>FR</span>Noix de Saint-Jacques normande, émulsion de corail<small>tombée d’épinards aux trésors de sous-bois</small></div><span class="dots"></span><b>29</b></div>
+</div>
+        <div class="block" id="viandes"><h3>Nos viandes</h3><div class="item"><div class="nm"><span class=org>CH</span>Tartare de bœuf au couteau (bavette d’aloyau)<small>glace à la moutarde à l’ancienne et piment d’Espelette, tuile de parmesan, toasts, beurre, pommes grelots</small></div><span class="dots"></span><b>39</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Éventail de bœuf « École de voile »<small>pommes grelots rôties au romarin, farandole de légumes</small></div><span class="dots"></span><b>39</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Rognons de veau sautés au beurre<small>riz parfumé, farandole de légumes</small></div><span class="dots"></span><b>38</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Côte de veau (300/350 g) aux trésors de nos sous-bois et sauce morilles<small>mille-feuille de pommes de terre, farandole de légumes</small></div><span class="dots"></span><b>59</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Cœur de filet de bœuf Rossini, caviar de truffes noires<small>sauce marchand de vin, mousseline de pommes de terre, carottes fanes confites</small></div><span class="dots"></span><b>57</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Côte de bœuf (1000/1200 g), set de 3 sauces · 2/3 pers.<small>réduction de vin rouge, sauce morilles, sauce café de Paris ; mille-feuille de pommes de terre</small></div><span class="dots"></span><b>179</b></div>
+</div>
+        <div class="block" id="lac"><h3>Le lac et la mer</h3><div class="item"><div class="nm"><span class=org>CH</span>Filet d’omble chevalier meunière<small>pommes grelots rôties au romarin et farandole de légumes</small></div><span class="dots"></span><b>43</b></div>
+<div class="item"><div class="nm"><span class=org>FR</span>Sole meunière entière, beurre blanc au fumet citronné<small>mousseline de panais, croustillant de risotto au safran et carottes fanes glacées à l’érable</small></div><span class="dots"></span><b>59</b></div>
+</div>
+        <div class="block"><h3>Pour les juniors</h3><p class="note">Jusqu’à 12 ans, avec pommes grelots rôties au romarin et farandole de légumes.</p><div class="item"><div class="nm"><span class=org>FR</span>Chicken nuggets (blanc de poulet)</div><span class="dots"></span><b>17</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Éventail de bœuf « École de voile »</div><span class="dots"></span><b>22</b></div>
+<div class="item"><div class="nm"><span class=org>CH</span>Filet d’omble chevalier</div><span class="dots"></span><b>24</b></div>
+</div>
+      </div>
+      <div class="menus" id="menus">
+        <div class="menu-card"><p class="label">Dès 2 personnes</p><h3>Menu automnal</h3><ol><li>Crème de courge, espuma au lard, éclats de marrons et cébette</li><li>Médaillons de dos de cerf, sauce grand veneur, spätzlis et garnitures automnales</li><li>Chariot de fromages ou crème brûlée à la pistache</li></ol><p class="price">68 <small>par personne</small></p></div>
+        <div class="menu-card"><p class="label">Le soir, sur réservation</p><h3>Menu dégustation</h3><ol><li>Mosaïque de gibier au foie gras, croustillant d’oignons confits et moutarde savora</li><li>Œuf fermier parfait 63°, crème de parmesan, guanciale poivré, champignons des bois et croûtons à l’ail noir</li><li>Noix de Saint-Jacques normande, émulsion de corail et tombée d’épinards</li><li>Désossée de selle de chamois, sauce mirza, spätzlis et garnitures automnales</li><li>Chariot de fromage</li><li>Nougat glacé au miel, amandes et pistaches</li><li>Café et digestif</li></ol><p class="price">149</p><p class="cond">Servi uniquement le soir sur réservation et pour l’ensemble de la table.</p></div>
+      </div>
+      <p class="tva">Prix en francs suisses, TVA 8.1 % incluse.</p>
+    </div>
+  </section>
+
+  <section id="boissons" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Carte des boissons</p><h2>Au verre, au bar, au café</h2></div><p>Demandez notre carte des vins : sélections de nos terroirs et vins français, italiens et espagnols. Un grand choix vous est proposé au verre.</p></div>
+      <div class="carte">
+        <div class="block"><h3>Apéritifs</h3><div class="item"><div class="nm">Pastis, Ricard 2 cl / 4 cl</div><span class="dots"></span><b>4.– / 7.50</b></div>
+<div class="item"><div class="nm">Martini blanc, rouge</div><span class="dots"></span><b>7.–</b></div>
+<div class="item"><div class="nm">Campari orange</div><span class="dots"></span><b>8.50</b></div>
+<div class="item"><div class="nm">Appenzeller</div><span class="dots"></span><b>8.–</b></div>
+<div class="item"><div class="nm">Kir</div><span class="dots"></span><b>7.50</b></div>
+<div class="item"><div class="nm">Kir royal « Champagne »</div><span class="dots"></span><b>16.–</b></div>
+<div class="item"><div class="nm">Coupe de Prosecco</div><span class="dots"></span><b>9.–</b></div>
+<div class="item"><div class="nm">Coupe de Champagne</div><span class="dots"></span><b>15.–</b></div>
+<div class="item"><div class="nm">Spritz · Mojito · Caïpirinha</div><span class="dots"></span><b>14.–</b></div>
+<div class="item"><div class="nm">Hugo</div><span class="dots"></span><b>12.–</b></div>
+</div>
+        <div class="block"><h3>Bières et sans alcool</h3><div class="item"><div class="nm">Bière Boxer Old pression 20 / 30 / 50 cl</div><span class="dots"></span><b>3.50 / 4.20 / 7.40</b></div>
+<div class="item"><div class="nm">Bière Boxer limonade 20 / 30 / 50 cl</div><span class="dots"></span><b>3.60 / 4.30 / 7.50</b></div>
+<div class="item"><div class="nm">Bière blanche Boxer, bouteille</div><span class="dots"></span><b>6.50</b></div>
+<div class="item"><div class="nm">Corona, bouteille</div><span class="dots"></span><b>7.–</b></div>
+<div class="item"><div class="nm">Feldschlösschen sans alcool</div><span class="dots"></span><b>5.50</b></div>
+<div class="item"><div class="nm">Henniez bleue ou verte 50 / 100 cl</div><span class="dots"></span><b>5.20 / 9.50</b></div>
+<div class="item"><div class="nm">Coca-Cola, Sinalco, Rivella, jus de pomme Ramseier</div><span class="dots"></span><b>5.20</b></div>
+<div class="item"><div class="nm">Thé froid citron, limonade 20 / 30 / 50 cl</div><span class="dots"></span><b>3.– / 4.– / 5.90</b></div>
+</div>
+        <div class="block"><h3>Boissons chaudes</h3><div class="item"><div class="nm">Ristretto, expresso, café</div><span class="dots"></span><b>4.–</b></div>
+<div class="item"><div class="nm">Double</div><span class="dots"></span><b>5.50</b></div>
+<div class="item"><div class="nm">Renversé</div><span class="dots"></span><b>4.70</b></div>
+<div class="item"><div class="nm">Cappuccino</div><span class="dots"></span><b>5.10</b></div>
+<div class="item"><div class="nm">Latte macchiato</div><span class="dots"></span><b>5.20</b></div>
+<div class="item"><div class="nm">Café viennois</div><span class="dots"></span><b>5.90</b></div>
+<div class="item"><div class="nm">Thé &amp; infusions</div><span class="dots"></span><b>3.80</b></div>
+<div class="item"><div class="nm">Chocolat chaud</div><span class="dots"></span><b>4.80</b></div>
+<div class="item"><div class="nm">Irish coffee</div><span class="dots"></span><b>14.–</b></div>
+<div class="item"><div class="nm">Grog au rhum</div><span class="dots"></span><b>8.–</b></div>
+</div>
+        <div class="block"><h3>Spiritueux</h3><p class="note">Whiskys, vodkas, gins, grappas, rhums et digestifs : la carte complète au restaurant. Soft de votre choix +4.–.</p><div class="item"><div class="nm">Aberlour 12 ans, Chivas Regal 12 ans</div><span class="dots"></span><b>14.–</b></div>
+<div class="item"><div class="nm">Lagavulin 16 ans</div><span class="dots"></span><b>19.–</b></div>
+<div class="item"><div class="nm">Hendrick’s · Gin Mare · Botanist</div><span class="dots"></span><b>12.– / 13.–</b></div>
+<div class="item"><div class="nm">Rhum Zacapa 23 ans</div><span class="dots"></span><b>16.–</b></div>
+<div class="item"><div class="nm">Grappa Sassicaia « Barrique »</div><span class="dots"></span><b>24.–</b></div>
+<div class="item"><div class="nm">Limoncello</div><span class="dots"></span><b>7.–</b></div>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paillote" id="paillote">
+    <div class="wrap pa">
+      <div>
+        <p class="label">Le bar des amis sur les rives du lac</p>
+        <h2>Venez boire un verre à la Paillote !</h2>
+        <p>Un cadre idéal pour conclure en beauté vos fins d’après-midi ou pour profiter agréablement de vos soirées.</p>
+        <p>Venez savourer les spécialités préparées pour vous : notre paillote burger, des planchettes gourmandes, des crousty de poulet, ainsi que des glaces artisanales. Laissez-vous surprendre aussi par les autres choix de petite restauration.</p>
+        <p class="when">D’avril à septembre, tous les jours de 11h à 22h, selon la météo</p>
+        <div><a class="btn line" href="https://www.facebook.com/lapaillote.morges" target="_blank" rel="noopener">L’actualité de la Paillote sur Facebook</a></div>
+      </div>
+      <img src="img/equipe.jpg" alt="Au bord du lac Léman" loading="lazy">
+    </div>
+  </section>
+
+  <section id="maison">
+    <div class="wrap house">
+      <img src="img/barre.jpg" alt="La barre et le bateau en bois du restaurant" loading="lazy">
+      <div>
+        <p class="label">La maison</p>
+        <h2>Votre visite nous honore !</h2>
+        <p>Une cuisine qui suit les saisons, des produits régionaux d’une extrême fraîcheur, et une belle carte des vins de nos terroirs et d’ailleurs, au bord du lac à Morges.</p>
+        <blockquote>« Le pessimiste se plaint du vent, l’optimiste espère qu’il va changer, le réaliste ajuste ses voiles. »<small>William Arthur Ward, cité sur notre carte</small></blockquote>
+        <div class="press">
+          <div><b>D’un club privé au succès public</b><span>GastroJournal, 21.08.2018</span></div>
+          <div><b>Gastronomie au bord du lac Léman</b><span>Marie Claire, 08.04.2019</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="label">Réservations</p>
+      <h2>Nous prenons volontiers vos réservations au 021 801 51 51</h2>
+      <div class="grid">
+        <div class="card"><b>Nous trouver</b><p>Restaurant du Club Nautique<br>Place de la Navigation 1<br>1110 Morges</p><p><a href="https://maps.google.com/?q=Place+de+la+Navigation+1,+1110+Morges" target="_blank" rel="noopener">Itinéraire</a></p></div>
+        <div class="card"><b>Horaires</b><p>Mardi à jeudi : 09:00 – 23:00<br>Vendredi et samedi : 09:00 – 24:00<br>Fermé dimanche et lundi</p><p>Cuisine chaude : 11:45 – 13:45 et 18:45 – 21:45</p></div>
+        <div class="card"><b>Contact</b><p><a href="tel:+41218015151">+41 21 801 51 51</a><br><a href="mailto:info@restaurant-cnm.ch">info@restaurant-cnm.ch</a></p><p><a class="btn" href="tel:+41218015151">Appeler</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>Restaurant du Club Nautique · Place de la Navigation 1, 1110 Morges · 021 801 51 51</p>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Restaurant du Club Nautique · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
