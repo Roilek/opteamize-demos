@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Volver · Bar à tapas &amp; restaurant · Morges</title>
+<meta name="description" content="Volver, bar à tapas et restaurant au cœur de la vieille ville de Morges, Grand-Rue 30. Tapas inspirées d'une cuisine du monde, assiettes composées, plats du jour à midi, cocktails, vins de La Côte. 021 801 80 60.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f1; --bg-2:#f3eddd; --ink:#1d1a17; --muted:#6a625a; --line:#e6ddcb;
+  --red:#c8201d; --red-2:#a3160f; --blue:#5aa2c9; --blue-soft:#e3f0f7; --yellow:#e2b23a; --yellow-soft:#faf0d2;
+  --head:"Alfa Slab One",Georgia,serif; --body:"Work Sans",system-ui,sans-serif; --wrap:1100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;line-height:1.02;letter-spacing:.01em}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:3px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--red);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--red-2);border-color:var(--red-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(251,248,241,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:40px;width:auto}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--red)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(74vh,620px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(29,26,23,.15) 0%,rgba(29,26,23,.4) 45%,rgba(29,26,23,.88) 100%)}
+.hero .wrap{padding:110px 0 54px}
+.hero .label{color:var(--yellow)}
+.hero h1{font-size:clamp(2.8rem,7vw,5.6rem);max-width:14ch;margin-top:10px;text-wrap:balance;text-transform:uppercase}
+.hero h1 span{color:var(--yellow)}
+.hero .lead{font-size:1.1rem;max-width:56ch;margin:16px 0 0;color:#efe6d6}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.hero .quick b{display:block;color:var(--yellow);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--red);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:600;font-size:.92rem}
+.strip span::before{content:"✶ ";color:var(--yellow)}
+
+.esprit{padding:80px 0 20px}
+.esprit .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.esprit h2{font-size:clamp(2rem,4.2vw,3.2rem);margin:10px 0 18px}
+.esprit p{margin:0 0 14px}
+.flyers{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.flyers img{border-radius:8px;box-shadow:0 10px 30px rgba(29,26,23,.12)}
+.flyers img:nth-child(2){margin-top:34px}
+
+.carte{padding:70px 0 80px}
+.carte .head{text-align:center;max-width:62ch;margin:0 auto 20px}
+.carte h2{font-size:clamp(2.2rem,4.6vw,3.6rem);margin-top:10px;text-transform:uppercase}
+.carte .head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:74px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--red);color:var(--red)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}
+.block{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px 28px 28px;scroll-margin-top:140px}
+.block.wide{grid-column:span 2}
+.block h3{font-size:1.6rem;margin-bottom:4px;text-transform:uppercase}
+.block .note{margin:0 0 10px;color:var(--muted);font-size:.9rem}
+.tag{display:inline-block;background:var(--yellow-soft);color:#7a5a0a;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.group{margin-top:16px}
+.group h4{margin:0 0 4px;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);font-weight:700}
+.block.wide .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.item{display:flex;align-items:baseline;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.item .n{font-weight:600}
+.item .n i{display:block;font-style:normal;color:var(--muted);font-size:.8rem;font-weight:400;text-transform:none}
+.item .dots{flex:1;border-bottom:1px dotted #cfc3ae;transform:translateY(-5px);min-width:16px}
+.item .p{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.item .p small{font-weight:500;color:var(--muted);font-size:.78rem;margin-right:3px}
+.carte .legal{text-align:center;color:var(--muted);font-size:.88rem;margin:26px auto 0;max-width:66ch}
+
+.jour{background:var(--blue-soft);border:1px solid #cfe2ee}
+.jour .day{padding:10px 0;border-top:1px solid #cfe2ee}
+.jour .day b{display:block;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:#2f6f94;margin-bottom:2px}
+.jour .day p{margin:0}
+.jour .day small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+.jour .price{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0 6px;font-weight:700}
+.jour .price span small{display:block;font-weight:400;color:var(--muted);font-size:.8rem}
+
+.events{padding:0 0 80px}
+.events .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.events h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin:10px 0 16px}
+.events p{margin:0 0 12px}
+.events img{border-radius:10px;aspect-ratio:1;object-fit:cover}
+.events .cap{font-size:.85rem;color:var(--muted);margin-top:8px}
+
+.infos{padding:80px 0;background:var(--ink);color:#fff}
+.infos .label{color:var(--yellow)}
+.infos h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:10px 0 36px;text-transform:uppercase}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--yellow);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.15);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--yellow)}
+.info .big{font-family:var(--head);font-size:1.6rem}
+.info .tip{font-size:.92rem;color:#cfc6ba;margin-top:10px}
+.social{display:flex;gap:12px;margin-top:10px}
+.social a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:.92rem;padding:8px 14px;border:1px solid rgba(255,255,255,.3);border-radius:999px}
+.social svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+
+footer{background:#120f0d;color:#b4aa9e;padding:34px 0 28px;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .esprit .wrap,.events .wrap{grid-template-columns:1fr;gap:30px}
+  .c-grid{grid-template-columns:1fr}
+  .block.wide{grid-column:span 1}
+  .block.wide .cols{grid-template-columns:1fr}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:32px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .esprit{padding:46px 0 0}
+  .flyers img:nth-child(2){margin-top:20px}
+  .carte{padding:40px 0 46px}
+  .events{padding:0 0 46px}
+  .infos{padding:50px 0}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .block{padding:20px 18px 22px;scroll-margin-top:120px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Volver, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Volver, bar à tapas &amp; restaurant"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#esprit">Le bistro</a></li>
+      <li><a href="#carte">Tapas &amp; assiettes</a></li>
+      <li><a href="#jour">Plats du jour</a></li>
+      <li><a href="#boissons">Boissons</a></li>
+      <li><a href="#infos">Horaires &amp; contact</a></li>
+    </ul>
+    <a class="btn" href="tel:+41218018060"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/header.jpg" alt="" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Grand-Rue 30 · Vieille ville de Morges</p>
+      <h1>Pour l'apéro, c'est <span>tapas.</span></h1>
+      <p class="lead">Bienvenue chez Volver, un bar à tapas et restaurant au cœur de la vieille ville de Morges. De petits amuse-gueules composés d'ingrédients de la région, qui accompagnent à merveille un verre de vin ou de bière. À midi, découvrez nos plats du jour ainsi que la carte des salades.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41218018060">Réserver · 021 801 80 60</a>
+        <a class="btn light" href="#carte">Voir les tapas</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi</b>10h – 14h30</div>
+        <div><b>Mardi – vendredi</b>midi et soir</div>
+        <div><b>Samedi</b>9h – 23h non-stop</div>
+        <div><b>Dimanche</b>fermé</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Tout est fait maison</span><span>Tapas le samedi non-stop</span><span>Plats du jour à midi</span><span>Cocktails &amp; vins de La Côte</span>
+  </div></div>
+
+  <section class="esprit" id="esprit">
+    <div class="wrap">
+      <div>
+        <p class="label">Le bistro</p>
+        <h2>Des tapas inspirées d'une cuisine du monde.</h2>
+        <p>Amuse-gueules à se partager pour l'apéro ou pour composer un repas, et qui accompagnent délicieusement un verre de vin ou de bière. Nos tapas sont inspirées d'une cuisine du monde afin de vous emmener en voyage au travers des saveurs.</p>
+        <p>Toute notre cuisine est faite maison. La salade provient du Domaine des Cuendets à Bremblens, les glaces de LABO gelateria à Écublens et les thés de la Boîte à Thé.</p>
+        <p>Durant la saison froide, le Volver vous invite au voyage avec des semaines complètes dédiées à un pays : menus du midi typiques, une tapas et une boisson de la région toute la semaine, et une soirée spéciale le samedi.</p>
+      </div>
+      <div class="flyers"><img src="img/flyer-1.jpg" alt="Avec les copines ce soir c'est tapas"><img src="img/flyer-2.jpg" alt="Pour l'apéro c'est tapas"></div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="head"><p class="label">La carte</p><h2>Tapas, assiettes &amp; desserts</h2><p>Prix en francs, TVA et service compris. Pour les intolérances alimentaires, nous répondons volontiers à vos questions.</p></div>
+      <nav class="sec-nav" aria-label="Sections de la carte"><a href="#tapas">Tapas</a><a href="#assiettes">Assiettes composées</a><a href="#jour">Plats du jour</a><a href="#desserts">Desserts</a><a href="#boissons">Boissons</a><a href="#vins">Vins</a><a href="#cocktails">Cocktails</a></nav>
+      <div class="c-grid">
+        <div class="block" id="tapas">
+          <span class="tag">Samedi non-stop</span>
+          <h3>Tapas</h3>
+          <div class="group">
+            <div class="item"><span class="n">Pinchos au tartare de saumon, avocat et mangue</span><span class="dots"></span><span class="p">14.–</span></div>
+            <div class="item"><span class="n">Parmigiana revisitée</span><span class="dots"></span><span class="p">14.–</span></div>
+            <div class="item"><span class="n">Chicharron et sa sauce barbecue</span><span class="dots"></span><span class="p">13.–</span></div>
+            <div class="item"><span class="n">Houmous traditionnel libanais et pain pita</span><span class="dots"></span><span class="p">14.–</span></div>
+            <div class="item"><span class="n">Brochettes de poulet satay</span><span class="dots"></span><span class="p">18.–</span></div>
+            <div class="item"><span class="n">Brochettes de tofu satay</span><span class="dots"></span><span class="p">17.–</span></div>
+            <div class="item"><span class="n">Croquettes au jambon cru</span><span class="dots"></span><span class="p">17.–</span></div>
+            <div class="item"><span class="n">Toasts au chèvre chaud, miel et sésame</span><span class="dots"></span><span class="p">15.–</span></div>
+            <div class="item"><span class="n">Crevettes sautées à l'ail et piment</span><span class="dots"></span><span class="p">14.–</span></div>
+            <div class="item"><span class="n">Philly cheesesteak</span><span class="dots"></span><span class="p">17.–</span></div>
+            <div class="item"><span class="n">Soupe du moment</span><span class="dots"></span><span class="p">13.–</span></div>
+            <div class="item"><span class="n">Frites maison et ketchup</span><span class="dots"></span><span class="p">10.–</span></div>
+          </div>
+          <p class="note" style="margin-top:14px">Bœuf : Suisse ou France · porc : Suisse · saumon : Norvège · crevette : Atlantique Nord · poulet : UE.</p>
+        </div>
+        <div>
+          <div class="block" id="assiettes">
+            <h3>Assiettes composées</h3>
+            <p class="note">À choix : salade ou soupe, accompagnée de…</p>
+            <div class="group">
+              <div class="item"><span class="n">La Nordique <i>pinchos au tartare de saumon, avocat et mangue</i></span><span class="dots"></span><span class="p">26.–</span></div>
+              <div class="item"><span class="n">La Libanaise <i>houmous et pain pita</i></span><span class="dots"></span><span class="p">25.–</span></div>
+              <div class="item"><span class="n">L'Américaine <i>Philly cheesesteak</i></span><span class="dots"></span><span class="p">29.–</span></div>
+              <div class="item"><span class="n">L'Indonésienne <i>brochettes de poulet satay</i></span><span class="dots"></span><span class="p">30.–</span></div>
+              <div class="item"><span class="n">L'Indonésienne végane <i>brochettes de tofu satay</i></span><span class="dots"></span><span class="p">29.–</span></div>
+              <div class="item"><span class="n">La Biquette <i>toasts au chèvre chaud, miel et sésame</i></span><span class="dots"></span><span class="p">27.–</span></div>
+              <div class="item"><span class="n">La Latine <i>chicharron et sauce barbecue</i></span><span class="dots"></span><span class="p">25.–</span></div>
+              <div class="item"><span class="n">L'Espagnole <i>croquettes au jambon cru</i></span><span class="dots"></span><span class="p">29.–</span></div>
+              <div class="item"><span class="n">Salade de mesclun <i>du Domaine des Cuendets à Bremblens</i></span><span class="dots"></span><span class="p"><small>petite</small>9.– <small>grande</small>15.–</span></div>
+            </div>
+          </div>
+          <div class="block" id="desserts" style="margin-top:22px">
+            <h3>Desserts</h3>
+            <div class="group">
+              <div class="item"><span class="n">Tarte tatin aux poires et boule de glace vanille</span><span class="dots"></span><span class="p">13.–</span></div>
+              <div class="item"><span class="n">Mousse au chocolat noir végane</span><span class="dots"></span><span class="p">12.–</span></div>
+              <div class="item"><span class="n">Café ou thé gourmand</span><span class="dots"></span><span class="p">14.–</span></div>
+              <div class="item"><span class="n">Coupe Danemark <i>deux boules vanille, sauce au chocolat noir, chantilly</i></span><span class="dots"></span><span class="p">12.–</span></div>
+              <div class="item"><span class="n">Café glacé <i>une boule moka arrosée d'un espresso, chantilly</i></span><span class="dots"></span><span class="p">10.–</span></div>
+              <div class="item"><span class="n">Glace artisanale LABO gelateria, la boule <i>chocolat noir, vanille, moka, fraise, caramel beurre salé</i></span><span class="dots"></span><span class="p">4.80</span></div>
+            </div>
+            <p class="note" style="margin-top:12px">N'hésitez pas à nous demander notre dessert du jour.</p>
+          </div>
+        </div>
+        <div class="block wide jour" id="jour">
+          <h3>Plats du jour</h3>
+          <p class="note">Semaine du 26 au 30 octobre 2026 · servis à midi, du lundi au vendredi.</p>
+          <div class="price"><span>23.–<small>le plat avec une salade ou un dessert</small></span><span>19.–<small>le plat à l'emporter</small></span></div>
+          <div class="cols">
+            <div>
+              <div class="day"><b>Lundi</b><p>Filet de bœuf et son beurre maison, frites et carottes glacées</p><small>Servi avec une salade de mesclun en entrée</small></div>
+              <div class="day"><b>Mardi</b><p>Crevettes sauce tropicale à la noix de coco, lime, curry et gingembre, purée de patate douce et petits légumes</p><small>Servi avec une tartelette au citron et pistache en dessert</small></div>
+              <div class="day"><b>Mercredi</b><p>Orecchiette sauce crémée à la viande de veau et brocolis, tuile de grana padano</p><small>Servi avec un tiramisu traditionnel en dessert</small></div>
+            </div>
+            <div>
+              <div class="day"><b>Jeudi</b><p>Risotto aux chanterelles d'automne et jardinière de légumes</p><small>Servi avec une salade de mesclun en entrée</small></div>
+              <div class="day"><b>Vendredi</b><p>Aiguillettes de poulet à la moutarde ancienne, crème de maïs et fenouil braisé</p><small>Servi avec une salade de mesclun en entrée</small></div>
+              <div class="day"><small>Provenance des viandes : bœuf, veau, poulet – Suisse. Crevette – Atlantique Nord.</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="block" id="boissons">
+          <h3>Boissons</h3>
+          <div class="group"><h4>Boissons maison</h4>
+            <div class="item"><span class="n">Thé froid au citron</span><span class="dots"></span><span class="p"><small>30 cl</small>4.80</span></div>
+            <div class="item"><span class="n">Limonade citron – gingembre</span><span class="dots"></span><span class="p"><small>30 cl</small>5.20</span></div>
+            <div class="item"><span class="n">Bissap <i>infusion africaine à la fleur d'hibiscus</i></span><span class="dots"></span><span class="p"><small>30 cl</small>4.80</span></div>
+            <div class="item"><span class="n">Sangría maison</span><span class="dots"></span><span class="p"><small>30 cl</small>6.30 <small>1 l</small>21.–</span></div>
+            <div class="item"><span class="n">Masala chaï <i>thé indien aux épices</i></span><span class="dots"></span><span class="p"><small>20 cl</small>5.80</span></div>
+          </div>
+          <div class="group"><h4>Cafés &amp; thés</h4>
+            <div class="item"><span class="n">Café, espresso, ristretto</span><span class="dots"></span><span class="p">3.90</span></div>
+            <div class="item"><span class="n">Renversé</span><span class="dots"></span><span class="p">4.30</span></div>
+            <div class="item"><span class="n">Cappuccino</span><span class="dots"></span><span class="p">4.90</span></div>
+            <div class="item"><span class="n">Latte macchiato</span><span class="dots"></span><span class="p">5.20</span></div>
+            <div class="item"><span class="n">Thé, infusion de la Boîte à Thé</span><span class="dots"></span><span class="p">3.90</span></div>
+          </div>
+          <div class="group"><h4>Bières</h4>
+            <div class="item"><span class="n">Boxer blonde pression</span><span class="dots"></span><span class="p"><small>25 cl</small>4.80 <small>50 cl</small>8.50</span></div>
+            <div class="item"><span class="n">Bière de saison pression</span><span class="dots"></span><span class="p"><small>25 cl</small>5.80 <small>50 cl</small>9.90</span></div>
+            <div class="item"><span class="n">Alhambra Roja, ambrée espagnole</span><span class="dots"></span><span class="p"><small>33 cl</small>8.–</span></div>
+            <div class="item"><span class="n">Punk IPA, Brewdog</span><span class="dots"></span><span class="p"><small>33 cl</small>8.–</span></div>
+            <div class="item"><span class="n">Eichhof sans alcool</span><span class="dots"></span><span class="p"><small>33 cl</small>5.50</span></div>
+          </div>
+        </div>
+        <div class="block" id="vins">
+          <h3>Vins</h3>
+          <div class="group"><h4>Blancs</h4>
+            <div class="item"><span class="n">Cœur de la Côte, chasselas, Bolle <i>Mont-sur-Rolle, AOC La Côte, bio, 2024</i></span><span class="dots"></span><span class="p"><small>1 dl</small>5.20 <small>50 cl</small>24.–</span></div>
+            <div class="item"><span class="n">Chardonnay, Domaine du Paradis <i>Satigny, AOC Genève, 2024</i></span><span class="dots"></span><span class="p"><small>1 dl</small>5.70 <small>75 cl</small>39.–</span></div>
+            <div class="item"><span class="n">Pinot gris, La Colombe <i>Féchy, AOC La Côte, 2023</i></span><span class="dots"></span><span class="p"><small>1 dl</small>6.90 <small>75 cl</small>48.–</span></div>
+            <div class="item"><span class="n">Albariño, Rias Baixas <i>Galice, 2022</i></span><span class="dots"></span><span class="p"><small>1 dl</small>6.90 <small>75 cl</small>48.–</span></div>
+          </div>
+          <div class="group"><h4>Rosés</h4>
+            <div class="item"><span class="n">Œil-de-Perdrix, Feuille de Vigne <i>AOC La Côte, 2024</i></span><span class="dots"></span><span class="p"><small>1 dl</small>4.70 <small>50 cl</small>21.–</span></div>
+            <div class="item"><span class="n">Le Rosé de mes Rêves, Domaine de la Croix <i>Bursins, bio, 2024</i></span><span class="dots"></span><span class="p"><small>1 dl</small>5.80 <small>75 cl</small>41.–</span></div>
+          </div>
+          <div class="group"><h4>Rouges</h4>
+            <div class="item"><span class="n">Gamaret-Garanoir, Domaine de Bon-Boccard <i>Saint-Prex, AOC La Côte, 2023</i></span><span class="dots"></span><span class="p"><small>1 dl</small>6.30 <small>75 cl</small>44.–</span></div>
+            <div class="item"><span class="n">Pinot noir, Domaine des Ours <i>Dully, AOC La Côte, 2023</i></span><span class="dots"></span><span class="p"><small>1 dl</small>7.20 <small>75 cl</small>51.–</span></div>
+            <div class="item"><span class="n">Tio Tio, Domaine des Trilles <i>Côtes catalanes, 2022</i></span><span class="dots"></span><span class="p"><small>1 dl</small>6.60 <small>75 cl</small>46.–</span></div>
+            <div class="item"><span class="n">El Coto, Rioja crianza 2023</span><span class="dots"></span><span class="p"><small>1 dl</small>5.80 <small>75 cl</small>41.–</span></div>
+            <div class="item"><span class="n">Kung-Fu, Malbec, Matías Riccitelli <i>Mendoza, 2023</i></span><span class="dots"></span><span class="p"><small>1 dl</small>8.90 <small>75 cl</small>63.–</span></div>
+          </div>
+        </div>
+        <div class="block wide" id="cocktails">
+          <h3>Apéros &amp; cocktails</h3>
+          <div class="cols">
+            <div class="group"><h4>Apéros</h4>
+              <div class="item"><span class="n">Aperol Spritz</span><span class="dots"></span><span class="p">12.–</span></div>
+              <div class="item"><span class="n">Spritz sans alcool</span><span class="dots"></span><span class="p">10.–</span></div>
+              <div class="item"><span class="n">Negroni</span><span class="dots"></span><span class="p">12.–</span></div>
+              <div class="item"><span class="n">Hugo</span><span class="dots"></span><span class="p">13.–</span></div>
+              <div class="item"><span class="n">Gin tonic Mamie Geneviève</span><span class="dots"></span><span class="p">14.–</span></div>
+              <div class="item"><span class="n">Prosecco</span><span class="dots"></span><span class="p">6.80</span></div>
+            </div>
+            <div class="group"><h4>Cocktails</h4>
+              <div class="item"><span class="n">Mojito <i>rhum blanc, sucre de canne, menthe et citron vert</i></span><span class="dots"></span><span class="p">15.–</span></div>
+              <div class="item"><span class="n">Gin Mamie fresh <i>gin, litchi, concombre, baie rose et tonic</i></span><span class="dots"></span><span class="p">16.–</span></div>
+              <div class="item"><span class="n">Pisco sour</span><span class="dots"></span><span class="p">16.–</span></div>
+              <div class="item"><span class="n">Moscow mule</span><span class="dots"></span><span class="p">15.–</span></div>
+              <div class="item"><span class="n">Espresso Martini</span><span class="dots"></span><span class="p">16.–</span></div>
+              <div class="item"><span class="n">Virgin mojito</span><span class="dots"></span><span class="p">10.–</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="legal">Carte complète des boissons, long drinks et spiritueux au bistro. Prix CHF, TVA et service compris.</p>
+    </div>
+  </section>
+
+  <section class="events">
+    <div class="wrap">
+      <div>
+        <p class="label">Soirées &amp; semaines à thème</p>
+        <h2>Invitation au voyage.</h2>
+        <p>Durant la saison froide, le Volver vous invite au voyage durant deux semaines complètes dédiées à un pays. Du lundi au vendredi, les menus du midi vous font découvrir un plat typique de la région. Une tapas ainsi qu'une boisson vous sont aussi proposées tout au long de la semaine. Pour clore cette immersion, nous vous concoctons une soirée spéciale le samedi !</p>
+        <p>Réservez votre menu de la semaine ou une place pour la soirée du samedi au <a href="tel:+41218018060">021 801 80 60</a>. Les prochaines dates sont annoncées ici et sur Instagram.</p>
+      </div>
+      <div><img src="img/napata.jpg" alt="Le trio Napata"><p class="cap">Le trio afropop Napata, venu fêter les 8 ans du bistro.</p></div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; contact</p>
+      <h2>Grand-Rue 30, Morges</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Heures d'ouverture</h3>
+          <table class="hours">
+            <tr><td>Lundi</td><td>10h – 14h30</td></tr>
+            <tr><td>Mardi</td><td>10h – 14h30 · 17h30 – 22h</td></tr>
+            <tr><td>Mercredi</td><td>9h – 14h30 · 17h30 – 22h</td></tr>
+            <tr><td>Jeudi</td><td>10h – 14h30 · 17h – 22h30</td></tr>
+            <tr><td>Vendredi</td><td>10h – 14h30 · 17h – 23h</td></tr>
+            <tr><td>Samedi</td><td>9h – 23h</td></tr>
+            <tr><td>Dimanche</td><td>fermé</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Volver, bar à tapas &amp; restaurant<br>Grand-Rue 30<br>1110 Morges</p>
+          <a class="btn light" href="https://maps.google.com/?q=Volver,+Grand-Rue+30,+1110+Morges" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41218018060">021 801 80 60</a></p>
+          <p><a class="plain" href="mailto:info@volver-tapas.ch">info@volver-tapas.ch</a></p>
+          <p class="tip">Merci d'avance de faire vos réservations si possible par téléphone.</p>
+          <div class="social">
+            <a href="https://www.instagram.com/volvermorges" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+            <a href="https://www.facebook.com/TapasMorges" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Volver · Grand-Rue 30, 1110 Morges · 021 801 80 60</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Volver · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maison Viet · Restaurant vietnamien · Vevey</title>
+<meta name="description" content="Maison Viet, restaurant de spécialités vietnamiennes à la rue du Torrent 4, Vevey. Phở, bún bò, rouleaux de printemps, canard laqué, plats grillés avec galette de riz. Réservation au 021 646 88 88.">
+<link rel="icon" href="img/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7f2; --bg-2:#f4ece2; --ink:#2a1b17; --muted:#705f58; --line:#e8ddd1;
+  --red:#b4232c; --red-2:#8e1a22; --gold:#d9a441; --gold-soft:#f7ecd4; --green:#2f6b4f;
+  --head:"Playfair Display",Georgia,serif; --body:"Nunito Sans",system-ui,sans-serif; --wrap:1100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:600;line-height:1.1}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:4px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--red);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--red-2);border-color:var(--red-2)}
+.btn.ghost{background:transparent;color:var(--red);border-color:var(--red)}
+.btn.ghost:hover{background:var(--red);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chili{color:var(--red);font-size:.8em;margin-left:4px}
+.v{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--green);color:#fff;font-size:.6rem;font-weight:800;text-align:center;line-height:16px;vertical-align:middle;margin-left:6px}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(251,247,242,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:48px;width:48px;border-radius:6px}
+.brand span{font-family:var(--head);font-size:1.5rem;font-weight:700;color:var(--red);line-height:1}
+.brand small{display:block;font-family:var(--body);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--red)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{padding:70px 0 60px;background:linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);text-wrap:balance;margin-top:12px}
+.hero h1 em{font-style:italic;color:var(--red)}
+.hero .lead{font-size:1.1rem;max-width:52ch;margin:18px 0 0;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:var(--red);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+.hero-pic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-pic img{aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.hero-pic img:nth-child(2){margin-top:40px}
+
+.strip{background:var(--red);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:600;font-size:.92rem}
+.strip span::before{content:"✦ ";color:var(--gold)}
+
+.about{padding:80px 0 10px}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 18px}
+.about p{margin:0 0 14px}
+.signature{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sig{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 18px 20px}
+.sig b{font-family:var(--head);font-size:1.15rem;display:block}
+.sig .p{color:var(--red);font-weight:700;font-size:.95rem;margin:4px 0 6px}
+.sig p{margin:0;font-size:.86rem;color:var(--muted);line-height:1.45}
+
+.carte{padding:70px 0 80px}
+.carte .head{text-align:center;max-width:62ch;margin:0 auto 20px}
+.carte h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin-top:10px}
+.carte .head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:74px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--red);color:var(--red)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}
+.block{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 28px 28px;scroll-margin-top:140px}
+.block.wide{grid-column:span 2}
+.block h3{font-size:1.7rem;margin-bottom:4px}
+.block .note{margin:0 0 10px;color:var(--muted);font-size:.9rem;font-style:italic}
+.group{margin-top:16px}
+.group h4{margin:0 0 4px;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);font-weight:700}
+.block.wide .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.item{display:flex;align-items:baseline;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.item .n{font-weight:600}
+.item .n i{display:block;font-style:normal;color:var(--muted);font-size:.8rem;font-weight:400}
+.item .dots{flex:1;border-bottom:1px dotted #d4c4b5;transform:translateY(-5px);min-width:16px}
+.item .p{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.carte .legal{text-align:center;color:var(--muted);font-size:.88rem;margin:26px auto 0;max-width:62ch}
+table.vins{width:100%;border-collapse:collapse;font-size:.92rem}
+table.vins th{text-align:right;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:6px 0;font-weight:700}
+table.vins th:first-child{text-align:left}
+table.vins td{padding:6px 0;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+table.vins td:first-child{text-align:left;font-weight:600}
+table.vins td.r{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red);font-weight:700;padding-top:14px;text-align:left}
+
+.avis{padding:0 0 80px}
+.avis h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:10px 0 26px}
+.a-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.avi{background:var(--gold-soft);border-radius:12px;padding:22px 24px}
+.avi b{font-family:var(--head);font-size:1.15rem;display:block;margin-bottom:8px}
+.avi p{margin:0;font-size:.95rem;color:var(--ink)}
+.avi small{display:block;margin-top:10px;color:var(--muted);font-size:.8rem}
+
+.infos{padding:80px 0;background:var(--ink);color:#fff}
+.infos .label{color:var(--gold)}
+.infos h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:10px 0 36px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.15);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--gold)}
+.info .big{font-family:var(--head);font-size:1.8rem;font-weight:700}
+.info .tip{font-size:.92rem;color:#d8ccc4;margin-top:10px}
+
+footer{background:#1b100d;color:#b9aba4;padding:34px 0 28px;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:34px}
+  .c-grid{grid-template-columns:1fr}
+  .block.wide{grid-column:span 1}
+  .block.wide .cols{grid-template-columns:1fr}
+  .a-grid{grid-template-columns:1fr}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:38px;width:38px}
+  .brand span{font-size:1.2rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{padding:36px 0 40px}
+  .hero .quick{gap:12px 22px}
+  .hero-pic img:nth-child(2){margin-top:24px}
+  .about{padding:46px 0 0}
+  .signature{grid-template-columns:1fr}
+  .carte{padding:40px 0 46px}
+  .avis{padding:0 0 46px}
+  .infos{padding:50px 0}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .block{padding:20px 18px 22px;scroll-margin-top:120px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Maison Viet, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span>Maison Viet<small>Restaurant vietnamien · Vevey</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#about">Le restaurant</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#vins">Les vins</a></li>
+      <li><a href="#infos">Horaires &amp; réservation</a></li>
+    </ul>
+    <a class="btn" href="tel:+41216468888"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Rue du Torrent 4 · Vevey</p>
+        <h1>Toutes les saveurs du Vietnam <em>sont à votre portée.</em></h1>
+        <p class="lead">Une carte « aux trésors » riche de plats traditionnels vietnamiens et de spécialités asiatiques, préparées dans l'instant avec une saveur et une finesse remarquables. Rouleaux de printemps au bœuf et à la citronnelle, porc croustillant, raviolis vapeur, soupe phở.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+41216468888">Réserver · 021 646 88 88</a>
+          <a class="btn ghost" href="#carte">Voir la carte</a>
+        </div>
+        <div class="quick">
+          <div><b>Lundi</b>11:30 – 14:30</div>
+          <div><b>Mardi</b>18:00 – 23:00</div>
+          <div><b>Mercredi – dimanche</b>11:30 – 14:30 · 18:00 – 23:00</div>
+        </div>
+      </div>
+      <div class="hero-pic"><img src="img/salle-1.jpg" alt="La salle de Maison Viet"><img src="img/facade-2.jpg" alt="La façade, rue du Torrent"></div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Cuisine vietnamienne authentique</span><span>Ouvert 7 jours sur 7</span><span>Plats végétariens</span><span>Fondue Maison Viet</span>
+  </div></div>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <p class="label">Bienvenue chez Maison Viet</p>
+        <h2>Un décor sobre, une cuisine authentique et goûteuse.</h2>
+        <p>Notre restaurant vietnamien vous propose une carte typique, riche de plats traditionnels vietnamiens et de spécialités asiatiques, proposés par un personnel souriant et attentionné. Vous pourrez déguster ces mets au sein d'un décor sobre laissant la place à une cuisine authentique.</p>
+        <p>Au plaisir de vous voir parmi nous !</p>
+      </div>
+      <div class="signature">
+        <div class="sig"><b>Soupe phở</b><div class="p">22.–</div><p>La soupe tonkinoise aux vermicelles de riz et au bœuf, plat national vietnamien.</p></div>
+        <div class="sig"><b>Bún bò xào</b><div class="p">22.–</div><p>Bœuf sauté sur vermicelles de riz, salade, herbes et sauce nước mắm.</p></div>
+        <div class="sig"><b>Canard laqué</b><div class="p">26.–</div><p>Vịt quay, à la peau luisante et croustillante.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="head"><p class="label">La carte</p><h2>Entrées, soupes, grillades et woks.</h2><p>Prix en francs. (épicé) indique un plat relevé, <span class="v">V</span> un plat végétarien.</p></div>
+      <nav class="sec-nav" aria-label="Sections de la carte"><a href="#entrees">Entrées</a><a href="#specialites">Spécialités</a><a href="#viandes">Viandes &amp; poissons</a><a href="#vege">Végétarien</a><a href="#desserts">Desserts</a><a href="#vins">Vins</a></nav>
+      <div class="c-grid">
+        <div class="block" id="entrees">
+          <h3>Entrées</h3>
+          <div class="group"><h4>Chaudes</h4>
+            <div class="item"><span class="n">Rouleaux de printemps, 3 pces <i>Chả giò</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Brochettes de poulet <i>Gà xiên que</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Beignets de crevette <i>Tôm lăn bột</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Raviolis frits <i>Hoành thánh chiên</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Samoussas au bœuf, 5 pces</span><span class="dots"></span><span class="p">15</span></div>
+            <div class="item"><span class="n">Rouleaux de printemps « Rế », 3 pces <i>Chả giò rế</i></span><span class="dots"></span><span class="p">12</span></div>
+            <div class="item"><span class="n">Croustillants de crevettes et patates douces, 3 pces</span><span class="dots"></span><span class="p">15</span></div>
+            <div class="item"><span class="n">Assortiment <i>3 rouleaux, 3 raviolis frits, 3 beignets de crevette</i></span><span class="dots"></span><span class="p">28</span></div>
+          </div>
+          <div class="group"><h4>Froides &amp; vapeur</h4>
+            <div class="item"><span class="n">Rouleaux d'été, 2 pces <i>Gỏi cuốn</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Salade de papaye nature <i>Gỏi đu đủ</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Salade de papaye aux crevettes</span><span class="dots"></span><span class="p">12</span></div>
+            <div class="item"><span class="n">Carpaccio de bœuf au citron vert <i>Bò tái chanh</i></span><span class="dots"></span><span class="p">24</span></div>
+            <div class="item"><span class="n">Boulettes de crevette vapeur, 6 pces <i>Há cảo</i></span><span class="dots"></span><span class="p">12</span></div>
+            <div class="item"><span class="n">Boulettes de porc vapeur, 6 pces <i>Xíu mại</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Brioche de porc et légumes <i>Bánh bao</i></span><span class="dots"></span><span class="p">10</span></div>
+            <div class="item"><span class="n">Raviolis aux légumes vapeur, 6 pces <span class="v">V</span></span><span class="dots"></span><span class="p">10</span></div>
+          </div>
+          <div class="group"><h4>Soupes</h4>
+            <div class="item"><span class="n">Soupe aux raviolis</span><span class="dots"></span><span class="p">12</span></div>
+            <div class="item"><span class="n">Soupe de crevettes aigre-douce (épicé)</span><span class="dots"></span><span class="p">12</span></div>
+            <div class="item"><span class="n">Soupe de poulet au lait de coco</span><span class="dots"></span><span class="p">12</span></div>
+          </div>
+        </div>
+        <div class="block" id="specialites">
+          <h3>Spécialités</h3>
+          <p class="note">Les plats « cuốn » se dégustent avec salade, vermicelles et galette de riz.</p>
+          <div class="group">
+            <div class="item"><span class="n">Crêpes à la vapeur, porc et oignons <i>Bánh cuốn</i></span><span class="dots"></span><span class="p">20</span></div>
+            <div class="item"><span class="n">Vermicelles sautés au poulet ou au tofu et légumes</span><span class="dots"></span><span class="p">22</span></div>
+            <div class="item"><span class="n">Bœuf aux vermicelles <i>Bún bò xào</i></span><span class="dots"></span><span class="p">22</span></div>
+            <div class="item"><span class="n">Soupe phở</span><span class="dots"></span><span class="p">22</span></div>
+            <div class="item"><span class="n">Soupe de bœuf façon Huế (épicé) <i>Bún bò Huế</i></span><span class="dots"></span><span class="p">24</span></div>
+            <div class="item"><span class="n">Porc xá xíu aux vermicelles</span><span class="dots"></span><span class="p">24</span></div>
+            <div class="item"><span class="n">Porc au caramel et aux œufs <i>Thịt kho trứng</i></span><span class="dots"></span><span class="p">25</span></div>
+            <div class="item"><span class="n">Tofu vapeur ou grillé cuốn <span class="v">V</span></span><span class="dots"></span><span class="p">28</span></div>
+            <div class="item"><span class="n">Poulet grillé cuốn <i>Gà nướng cuốn</i></span><span class="dots"></span><span class="p">29</span></div>
+            <div class="item"><span class="n">Vermicelles sautés bœuf ou crevettes et légumes</span><span class="dots"></span><span class="p">29</span></div>
+            <div class="item"><span class="n">Spare ribs grillés, sauce tamarin <i>Sườn heo rim me</i></span><span class="dots"></span><span class="p">30</span></div>
+            <div class="item"><span class="n">Porc grillé à la citronnelle cuốn</span><span class="dots"></span><span class="p">30</span></div>
+            <div class="item"><span class="n">Bœuf grillé cuốn <i>Bò nướng cuốn</i></span><span class="dots"></span><span class="p">33</span></div>
+            <div class="item"><span class="n">Bún chả</span><span class="dots"></span><span class="p">35</span></div>
+            <div class="item"><span class="n">Rouleaux de bœuf à la citronnelle <i>Bò lá lốt</i></span><span class="dots"></span><span class="p">35</span></div>
+            <div class="item"><span class="n">Crevettes grillées cuốn</span><span class="dots"></span><span class="p">36</span></div>
+            <div class="item"><span class="n">Poisson grillé cuốn</span><span class="dots"></span><span class="p">36</span></div>
+            <div class="item"><span class="n">Riz sauté à l'ananas, poulet ou porc</span><span class="dots"></span><span class="p">36</span></div>
+            <div class="item"><span class="n">Fondue Maison Viet <i>min. 2 pers., prix par personne</i></span><span class="dots"></span><span class="p">45</span></div>
+          </div>
+        </div>
+        <div class="block wide" id="viandes">
+          <h3>Viandes, volailles &amp; poissons</h3>
+          <div class="cols">
+            <div>
+              <div class="group"><h4>Bœuf</h4>
+                <div class="item"><span class="n">À la citronnelle · sauté aux légumes · croustillant · au basilic · au curry</span><span class="dots"></span><span class="p">26</span></div>
+                <div class="item"><span class="n">Nouilles ou pâtes phở sautées au bœuf</span><span class="dots"></span><span class="p">29</span></div>
+              </div>
+              <div class="group"><h4>Porc</h4>
+                <div class="item"><span class="n">Au basilic (épicé) · croustillant · émincé au caramel</span><span class="dots"></span><span class="p">22</span></div>
+              </div>
+              <div class="group"><h4>Canard</h4>
+                <div class="item"><span class="n">Canard laqué <i>Vịt quay</i></span><span class="dots"></span><span class="p">26</span></div>
+                <div class="item"><span class="n">Canard au curry <i>Vịt cà ri</i></span><span class="dots"></span><span class="p">26</span></div>
+                <div class="item"><span class="n">Canard croustillant</span><span class="dots"></span><span class="p">29</span></div>
+              </div>
+              <div class="group"><h4>Calamars</h4>
+                <div class="item"><span class="n">Aigre-doux · au satay</span><span class="dots"></span><span class="p">25</span></div>
+                <div class="item"><span class="n">Calamar grillé au charbon <i>Mực nướng</i></span><span class="dots"></span><span class="p">33</span></div>
+              </div>
+            </div>
+            <div>
+              <div class="group"><h4>Poulet</h4>
+                <div class="item"><span class="n">Citronnelle (épicé) · basilic (épicé) · curry (épicé) · aigre-doux · noix de cajou · croustillant</span><span class="dots"></span><span class="p">23</span></div>
+                <div class="item"><span class="n">Nouilles sautées au poulet</span><span class="dots"></span><span class="p">23</span></div>
+                <div class="item"><span class="n">Poulet frit à la farine de coco, sauce aigre-douce</span><span class="dots"></span><span class="p">25</span></div>
+                <div class="item"><span class="n">Poulet pané avec riz <i>sauce aigre-douce, curry ou tamarin piquante</i></span><span class="dots"></span><span class="p">26</span></div>
+              </div>
+              <div class="group"><h4>Gambas</h4>
+                <div class="item"><span class="n">Aigre-doux · basilic · ail · curry · grillées au satay</span><span class="dots"></span><span class="p">28</span></div>
+                <div class="item"><span class="n">Nouilles ou pâtes phở sautées aux crevettes</span><span class="dots"></span><span class="p">29</span></div>
+                <div class="item"><span class="n">Langouste à la sauce tamarin <i>Tôm hùm chua cay</i></span><span class="dots"></span><span class="p">39</span></div>
+              </div>
+              <div class="group"><h4>Dorade</h4>
+                <div class="item"><span class="n">Aigre-douce · basilic · grillée à la citronnelle (épicé) · vapeur au gingembre</span><span class="dots"></span><span class="p">29</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="block" id="vege">
+          <h3>Végétarien &amp; garnitures</h3>
+          <div class="group"><h4>Végétarien</h4>
+            <div class="item"><span class="n">Nouilles sautées aux légumes <span class="v">V</span></span><span class="dots"></span><span class="p">20</span></div>
+            <div class="item"><span class="n">Nouilles sautées au tofu <span class="v">V</span></span><span class="dots"></span><span class="p">23</span></div>
+            <div class="item"><span class="n">Tofu au curry · à la citronnelle · au basilic (épicé) <span class="v">V</span></span><span class="dots"></span><span class="p">23</span></div>
+          </div>
+          <div class="group"><h4>Garnitures</h4>
+            <div class="item"><span class="n">Riz nature</span><span class="dots"></span><span class="p">3</span></div>
+            <div class="item"><span class="n">Riz cantonais</span><span class="dots"></span><span class="p">6</span></div>
+            <div class="item"><span class="n">Nouilles nature · vermicelles de riz</span><span class="dots"></span><span class="p">5</span></div>
+            <div class="item"><span class="n">Légumes sautés</span><span class="dots"></span><span class="p">15</span></div>
+          </div>
+        </div>
+        <div class="block" id="desserts">
+          <h3>Desserts</h3>
+          <div class="group">
+            <div class="item"><span class="n">Boule de glace <i>Kem</i></span><span class="dots"></span><span class="p">3.50</span></div>
+            <div class="item"><span class="n">Beignet à la banane <i>Chuối chiên</i></span><span class="dots"></span><span class="p">8</span></div>
+            <div class="item"><span class="n">Beignet à l'ananas</span><span class="dots"></span><span class="p">8</span></div>
+            <div class="item"><span class="n">Banane au lait de coco et perles de tapioca</span><span class="dots"></span><span class="p">8</span></div>
+            <div class="item"><span class="n">Riz gluant aux bananes</span><span class="dots"></span><span class="p">8</span></div>
+            <div class="item"><span class="n">Beignet banane ou pomme avec une boule de glace</span><span class="dots"></span><span class="p">10</span></div>
+          </div>
+        </div>
+        <div class="block wide" id="vins">
+          <h3>Les vins</h3>
+          <p class="note">Une sélection de vins suisses, surtout de Lavaux et du Valais, et quelques bouteilles d'Italie, d'Espagne et de France.</p>
+          <div class="cols">
+            <table class="vins"><tr><th></th><th>50 cl</th><th>70/75 cl</th></tr>
+              <tr><td class="r" colspan="3">Blancs</td></tr>
+              <tr><td>St-Saphorin, Lavaux</td><td>–</td><td>36</td></tr>
+              <tr><td>Yvorne, Chablais</td><td>26</td><td>36</td></tr>
+              <tr><td>Le Parrain, Lavaux</td><td>27</td><td>–</td></tr>
+              <tr><td>La Confrary, Chardonne</td><td>29</td><td>36</td></tr>
+              <tr><td>Petite Arvine, Valais</td><td>–</td><td>39</td></tr>
+              <tr><td>Dézaley Corniche</td><td>–</td><td>44.50</td></tr>
+              <tr><td class="r" colspan="3">Rosés</td></tr>
+              <tr><td>Dôle blanche, Valais</td><td>22</td><td>–</td></tr>
+              <tr><td>Œil-de-Perdrix, Valais</td><td>22</td><td>29</td></tr>
+              <tr><td>La Confrary, Chardonne</td><td>29</td><td>36</td></tr>
+              <tr><td>Œil-de-Perdrix, Neuchâtel</td><td>–</td><td>45</td></tr>
+            </table>
+            <table class="vins"><tr><th></th><th>50 cl</th><th>70/75 cl</th></tr>
+              <tr><td class="r" colspan="3">Rouges</td></tr>
+              <tr><td>Pinot noir, Sion</td><td>22</td><td>39</td></tr>
+              <tr><td>Grand cru Pinot-Gamay-Garanoir, Chardonne</td><td>29</td><td>36</td></tr>
+              <tr><td>Humagne rouge · Syrah · Cornalin, Valais</td><td>29</td><td>39</td></tr>
+              <tr><td>Triade, Lavaux</td><td>36</td><td>46</td></tr>
+              <tr><td>Grand cru Pinot noir-Diolinoir, St-Saphorin</td><td>–</td><td>59</td></tr>
+              <tr><td>Rioja Faustino VII · Pata Negra</td><td>–</td><td>33</td></tr>
+              <tr><td>Primitivo Salentino</td><td>22</td><td>35</td></tr>
+              <tr><td>Château Rollin, Bordeaux</td><td>–</td><td>35</td></tr>
+              <tr><td>Châteauneuf-du-Pape, Château La Nerthe</td><td>–</td><td>89</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+      <p class="legal">Carte complète et vins au verre au restaurant. Prix en francs suisses, TVA et service compris.</p>
+    </div>
+  </section>
+
+  <section class="avis">
+    <div class="wrap">
+      <p class="label">Ils en parlent</p>
+      <h2>Ce que disent nos clients sur Tripadvisor.</h2>
+      <div class="a-grid">
+        <div class="avi"><b>« Toujours excellent »</b><p>Plusieurs visites dans ce restaurant et toujours régulier. Pas mal de choix pour les entrées, les soupes et les mets. Accueil chaleureux et souriant.</p><small>James1307</small></div>
+        <div class="avi"><b>« Une cuisine tout en saveur »</b><p>Accueil chaleureux et personnel attentionné. Service professionnel et rapide. Nourriture excellente aux goûts subtils, prix corrects. Un top asiatique à Vevey, on reviendra.</p><small>Berny121</small></div>
+        <div class="avi"><b>« Le vrai goût de la cuisine vietnamienne »</b><p>Accueil souriant et chaleureux. La cuisine est authentique et permet de découvrir des plats différents.</p><small>patricetoskj</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; réservation</p>
+      <h2>Rue du Torrent 4, Vevey.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Heures d'ouverture</h3>
+          <table class="hours">
+            <tr><td>Lundi</td><td>11:30 – 14:30</td></tr>
+            <tr><td>Mardi</td><td>18:00 – 23:00</td></tr>
+            <tr><td>Mercredi – dimanche</td><td>11:30 – 14:30 · 18:00 – 23:00</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Restaurant Maison Viet<br>Rue du Torrent 4<br>1800 Vevey</p>
+          <a class="btn light" href="https://maps.google.com/?q=Maison+Viet,+Rue+du+Torrent+4,+1800+Vevey" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41216468888">021 646 88 88</a></p>
+          <p><a class="plain" href="mailto:maisonvietvevey@gmail.com">maisonvietvevey@gmail.com</a></p>
+          <p class="tip">Par téléphone ou par e-mail. Nous nous réjouissons de votre visite !</p>
+          <a class="btn" href="tel:+41216468888">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Maison Viet · Rue du Torrent 4, 1800 Vevey · 021 646 88 88</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Maison Viet · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>

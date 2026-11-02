@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Namasté · Institut de beauté &amp; onglerie · Lausanne</title>
+<meta name="description" content="Namasté, institut de beauté et onglerie au boulevard de Grancy 51, à 5 minutes de la gare de Lausanne. Soins du visage, épilations, onglerie, pédicure, dermopigmentation. Sur rendez-vous du lundi au samedi.">
+<link rel="icon" href="img/salon-1.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f8f5ef; --bg-2:#efe9df; --ink:#2b2a26; --muted:#6f6b62; --line:#e2dccf;
+  --sage:#7b8f7a; --sage-2:#5f735e; --sage-soft:#e6ece4; --sand:#d9c7a7; --rose:#c9a39a; --cream:#fff;
+  --head:"Cormorant Garamond",Georgia,serif; --body:Jost,system-ui,sans-serif; --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;font-weight:300}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:500;line-height:1.08}
+strong,b{font-weight:500}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--sage-2);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:2px;background:var(--sage-2);color:#fff;font-weight:500;text-decoration:none;border:1px solid var(--sage-2);font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;transition:.2s}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center;font-weight:400}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(248,245,239,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand span{font-family:var(--head);font-size:1.9rem;letter-spacing:.14em;text-transform:uppercase}
+.brand small{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--sage-2);margin-top:4px;font-weight:500}
+.menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:400;font-size:.88rem;letter-spacing:.04em;padding-bottom:3px;border-bottom:1px solid transparent}
+.menu a:hover{border-bottom-color:var(--ink)}
+.burger{display:none;background:none;border:1px solid var(--line);width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(78vh,660px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(43,42,38,.1) 0%,rgba(43,42,38,.35) 50%,rgba(43,42,38,.85) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:var(--sand)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);max-width:16ch;margin-top:10px;text-wrap:balance}
+.hero h1 em{font-style:italic;font-weight:400}
+.hero .lead{font-size:1.1rem;max-width:56ch;margin:16px 0 0;color:#efe9df}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.hero .quick b{display:block;color:var(--sand);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;margin-bottom:3px;font-weight:500}
+
+.strip{background:var(--sage-2);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase}
+.strip span::before{content:"· ";color:var(--sand)}
+
+.soins{padding:90px 0 60px}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.soin{background:#fff;border:1px solid var(--line)}
+.soin img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.soin div{padding:22px 24px 26px}
+.soin h2{font-size:1.9rem;margin-bottom:8px}
+.soin p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+.soin a{font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--sage-2);padding-bottom:2px;font-weight:500;color:var(--sage-2)}
+
+.tarifs{padding:60px 0 90px;background:var(--bg-2)}
+.tarifs .head{text-align:center;max-width:60ch;margin:0 auto 20px}
+.tarifs h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin-top:8px}
+.tarifs .head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:74px;z-index:10;background:var(--bg-2);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:8px 15px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--ink)}
+.t-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}
+.block{background:#fff;border:1px solid var(--line);padding:28px 30px 30px;scroll-margin-top:140px}
+.block h3{font-size:1.8rem;margin-bottom:4px}
+.block .sub{color:var(--muted);font-size:.9rem;margin:0 0 10px}
+.group{margin-top:18px}
+.group h4{margin:0 0 6px;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sage-2);font-weight:500}
+.item{display:flex;align-items:baseline;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.item .n{font-weight:300}
+.item .n small{display:block;color:var(--muted);font-size:.82rem}
+.item .dots{flex:1;border-bottom:1px dotted #c9c2b2;transform:translateY(-5px);min-width:16px}
+.item .p{white-space:nowrap;font-family:var(--head);font-weight:600;font-size:1.05rem}
+.tarifs .legal{text-align:center;color:var(--muted);font-size:.88rem;margin:26px auto 0;max-width:60ch}
+
+.salon{padding:90px 0}
+.salon .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:30px}
+.salon h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin-top:8px}
+.salon .head p{margin:0;max-width:48ch;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic img:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosaic img:nth-child(4){grid-row:span 2}
+
+.equipe{padding:0 0 90px}
+.equipe .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.equipe h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:8px 0 20px}
+.pers{padding:18px 0;border-top:1px solid var(--line)}
+.pers:last-child{border-bottom:1px solid var(--line)}
+.pers h3{font-size:1.6rem}
+.pers .role{color:var(--sage-2);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin:2px 0 8px;font-weight:500}
+.pers p{margin:0;color:var(--muted);font-size:.95rem}
+.pers a{text-decoration:none;border-bottom:1px solid var(--sage-2)}
+.equipe .pic img{aspect-ratio:4/5;object-fit:cover}
+.partners{margin-top:26px;padding:18px 20px;background:var(--sage-soft);font-size:.92rem}
+.partners b{display:block;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sage-2);margin-bottom:6px}
+.partners a{text-decoration:none;border-bottom:1px solid var(--sage-2)}
+
+.infos{padding:90px 0;background:var(--sage-2);color:#fff}
+.infos .label{color:var(--sand)}
+.infos h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:8px 0 36px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sand);font-weight:500;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.info a.plain{text-decoration:none;border-bottom:1px solid var(--sand)}
+.info .big{font-family:var(--head);font-size:1.6rem;font-weight:500}
+.info .tip{font-size:.9rem;color:#dfe6dd;margin-top:10px}
+.info .btn{margin-top:14px}
+.infos .btn.light:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+footer{background:#2b2a26;color:#bdb8ad;padding:34px 0 28px;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .s-grid{grid-template-columns:1fr}
+  .t-grid{grid-template-columns:1fr}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .mosaic img:nth-child(4){grid-row:span 1}
+  .equipe .wrap{grid-template-columns:1fr;gap:30px}
+  .equipe .pic img{aspect-ratio:4/3}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand span{font-size:1.4rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .soins{padding:46px 0 30px}
+  .tarifs{padding:40px 0 50px}
+  .salon,.infos{padding:50px 0}
+  .equipe{padding:0 0 50px}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .block{padding:20px 18px 22px;scroll-margin-top:120px}
+  .mosaic{grid-auto-rows:130px;gap:8px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour l'institut Namasté, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span>Namasté</span><small>Institut de beauté &amp; onglerie</small></a>
+    <ul class="menu" id="menu">
+      <li><a href="#soins">Nos soins</a></li>
+      <li><a href="#tarifs">Tarifs</a></li>
+      <li><a href="#salon">Le salon</a></li>
+      <li><a href="#equipe">L'équipe</a></li>
+      <li><a href="#infos">Contact</a></li>
+    </ul>
+    <a class="btn" href="#infos">Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/hero.jpg" alt="L'institut Namasté" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Boulevard de Grancy 51 · Lausanne</p>
+      <h1>Un espace bien-être, <em>à cinq minutes de la gare.</em></h1>
+      <p class="lead">Situé à 5 minutes à pied de la gare de Lausanne, Namasté est un espace bien-être où femmes et hommes trouveront les soins appropriés à leurs besoins et envies, le tout dans un lieu unique et calme.</p>
+      <div class="actions">
+        <a class="btn" href="https://salonkee.ch/salon/namaste-esthetique" target="_blank" rel="noopener">Réserver un soin esthétique</a>
+        <a class="btn light" href="https://salonkee.ch/salon/institut-namaste" target="_blank" rel="noopener">Réserver onglerie · pédicure</a>
+      </div>
+      <div class="quick">
+        <div><b>Horaires</b>Lundi au samedi, sur rendez-vous</div>
+        <div><b>Esthétique · Mélanie</b>078 633 40 63</div>
+        <div><b>Onglerie · pédicure · Vanessa</b>078 680 34 38</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Soins du visage</span><span>Épilations</span><span>Onglerie</span><span>Pédicure</span><span>Dermopigmentation</span><span>Maquillage</span>
+  </div></div>
+
+  <section class="soins" id="soins">
+    <div class="wrap">
+      <div class="s-grid">
+        <article class="soin"><img src="img/esthetique.jpg" alt="Soin esthétique"><div><p class="label">Esthétique</p><h2>Soins du visage, épilations</h2><p>Soins du visage, épilations, teinture des cils et sourcils, maquillage de jour, du soir et de mariage.</p><a href="https://salonkee.ch/salon/namaste-esthetique" target="_blank" rel="noopener">Réserver en ligne</a></div></article>
+        <article class="soin"><img src="img/onglerie.jpg" alt="Onglerie"><div><p class="label">Onglerie · pédicure</p><h2>Mains et pieds</h2><p>Pose de vernis permanent ou gel sur mains et pieds, manucure, pédicure cosmétique avec machine.</p><a href="https://salonkee.ch/salon/institut-namaste" target="_blank" rel="noopener">Réserver en ligne</a></div></article>
+        <article class="soin"><img src="img/dermo.jpg" alt="Dermopigmentation"><div><p class="label">Dermopigmentation</p><h2>Maquillage semi-permanent</h2><p>Techniques de maquillage semi-permanent pour sourcils, lèvres et cils.</p><a href="tel:+41786334063">Renseignements · 078 633 40 63</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tarifs" id="tarifs">
+    <div class="wrap">
+      <div class="head"><p class="label">Les prix</p><h2>Des tarifs clairs, affichés.</h2><p>Prix en francs. Réservation en ligne ou par téléphone.</p></div>
+      <nav class="sec-nav" aria-label="Sections des tarifs"><a href="#t-epil">Épilations</a><a href="#t-visage">Visage</a><a href="#t-maq">Maquillage</a><a href="#t-mains">Mains</a><a href="#t-pieds">Pieds</a><a href="#t-ongles">Onglerie</a></nav>
+      <div class="t-grid">
+        <div class="block" id="t-epil">
+          <h3>Épilations</h3>
+          <div class="group"><h4>À la cire</h4>
+            <div class="item"><span class="n">Sourcils</span><span class="dots"></span><span class="p">15.–</span></div>
+            <div class="item"><span class="n">Lèvres</span><span class="dots"></span><span class="p">15.–</span></div>
+            <div class="item"><span class="n">Visage complet</span><span class="dots"></span><span class="p">50.–</span></div>
+            <div class="item"><span class="n">Aisselles</span><span class="dots"></span><span class="p">20.–</span></div>
+            <div class="item"><span class="n">Bikini simple</span><span class="dots"></span><span class="p">20.–</span></div>
+            <div class="item"><span class="n">Bikini échancré</span><span class="dots"></span><span class="p">30.–</span></div>
+            <div class="item"><span class="n">Bikini très échancré</span><span class="dots"></span><span class="p">40.–</span></div>
+            <div class="item"><span class="n">Bikini intégral</span><span class="dots"></span><span class="p">50.–</span></div>
+            <div class="item"><span class="n">Demi-jambes</span><span class="dots"></span><span class="p">40.–</span></div>
+            <div class="item"><span class="n">Jambes entières</span><span class="dots"></span><span class="p">70.–</span></div>
+            <div class="item"><span class="n">Bras</span><span class="dots"></span><span class="p">35.–</span></div>
+            <div class="item"><span class="n">Dos · Torse</span><span class="dots"></span><span class="p">45.–</span></div>
+          </div>
+          <div class="group"><h4>Forfaits</h4>
+            <div class="item"><span class="n">Demi-jambes, aisselles, bikini échancré</span><span class="dots"></span><span class="p">80.–</span></div>
+            <div class="item"><span class="n">Jambes entières, aisselles, bikini échancré</span><span class="dots"></span><span class="p">100.–</span></div>
+          </div>
+          <div class="group"><h4>Décolorations &amp; teintures</h4>
+            <div class="item"><span class="n">Décoloration lèvres</span><span class="dots"></span><span class="p">20.–</span></div>
+            <div class="item"><span class="n">Décoloration bras</span><span class="dots"></span><span class="p">30.–</span></div>
+            <div class="item"><span class="n">Teinture sourcils et épilation</span><span class="dots"></span><span class="p">25.–</span></div>
+            <div class="item"><span class="n">Teinture cils</span><span class="dots"></span><span class="p">30.–</span></div>
+            <div class="item"><span class="n">Cils et sourcils avec épilation</span><span class="dots"></span><span class="p">50.–</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="block" id="t-visage">
+            <h3>Soins du visage</h3>
+            <div class="group">
+              <div class="item"><span class="n">Soin nettoyant pour étudiant</span><span class="dots"></span><span class="p">75.–</span></div>
+              <div class="item"><span class="n">Soin nettoyant</span><span class="dots"></span><span class="p">100.–</span></div>
+              <div class="item"><span class="n">Soin complet « Relax »</span><span class="dots"></span><span class="p">100.–</span></div>
+              <div class="item"><span class="n">Soin complet avec épilation des sourcils, massage</span><span class="dots"></span><span class="p">120.–</span></div>
+              <div class="item"><span class="n">Soin complet « Rajeunissant »</span><span class="dots"></span><span class="p">130.–</span></div>
+              <div class="item"><span class="n">Massage visage Kobido<small>1 h 15</small></span><span class="dots"></span><span class="p">120.–</span></div>
+            </div>
+          </div>
+          <div class="block" id="t-maq" style="margin-top:22px">
+            <h3>Maquillage</h3>
+            <div class="group">
+              <div class="item"><span class="n">De jour</span><span class="dots"></span><span class="p">50.–</span></div>
+              <div class="item"><span class="n">Du soir</span><span class="dots"></span><span class="p">60.–</span></div>
+              <div class="item"><span class="n">De mariage, essai offert</span><span class="dots"></span><span class="p">120.–</span></div>
+              <div class="item"><span class="n">Cours de maquillage<small>1 h 30 pour améliorer votre style</small></span><span class="dots"></span><span class="p">120.–</span></div>
+              <div class="item"><span class="n">Forfait mariage<small>Manucure avec vernis, soin du visage, essai maquillage et maquillage le jour J</small></span><span class="dots"></span><span class="p">230.–</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="block" id="t-mains">
+          <h3>Manucure</h3>
+          <div class="group"><h4>Manucure simple</h4>
+            <div class="item"><span class="n">Sans vernis</span><span class="dots"></span><span class="p">45.–</span></div>
+            <div class="item"><span class="n">Avec vernis</span><span class="dots"></span><span class="p">50.–</span></div>
+          </div>
+          <div class="group" id="t-ongles"><h4>Onglerie</h4>
+            <div class="item"><span class="n">Renforcement au gel sur ongles naturels, couleur<small>Pas de faux ongles ni nail art</small></span><span class="dots"></span><span class="p">100.–</span></div>
+            <div class="item"><span class="n">Renforcement au gel sur ongles naturels, naturel</span><span class="dots"></span><span class="p">90.–</span></div>
+            <div class="item"><span class="n">Remplissage à 2 semaines<small>Uniquement ongles rongés</small></span><span class="dots"></span><span class="p">55.–</span></div>
+            <div class="item"><span class="n">Vernis semi-permanent</span><span class="dots"></span><span class="p">75.–</span></div>
+          </div>
+        </div>
+        <div class="block" id="t-pieds">
+          <h3>Pieds</h3>
+          <div class="group"><h4>Soins des pieds<small style="display:block;letter-spacing:0;text-transform:none;color:var(--muted);font-weight:300;margin-top:2px">Limage des ongles, soin des cuticules, râpe</small></h4>
+            <div class="item"><span class="n">Sans vernis</span><span class="dots"></span><span class="p">70.–</span></div>
+            <div class="item"><span class="n">Avec vernis ou french</span><span class="dots"></span><span class="p">80.–</span></div>
+            <div class="item"><span class="n">« Total bien-être » sans vernis</span><span class="dots"></span><span class="p">90.–</span></div>
+            <div class="item"><span class="n">« Total bien-être » avec vernis</span><span class="dots"></span><span class="p">100.–</span></div>
+          </div>
+          <div class="group"><h4>Pédicure cosmétique avec machine<small style="display:block;letter-spacing:0;text-transform:none;color:var(--muted);font-weight:300;margin-top:2px">Soin complet de l'ongle, cuticules, durillons, cors, ongles incarnés, callosités, crevasses</small></h4>
+            <div class="item"><span class="n">Pédicure</span><span class="dots"></span><span class="p">100.–</span></div>
+            <div class="item"><span class="n">Pédicure complète et pose gel ou semi-permanent</span><span class="dots"></span><span class="p">130.–</span></div>
+            <div class="item"><span class="n">Pédicure complète et pose de vernis simple</span><span class="dots"></span><span class="p">110.–</span></div>
+            <div class="item"><span class="n">Pose de gel ou semi-permanent sans soin</span><span class="dots"></span><span class="p">100.–</span></div>
+            <div class="item"><span class="n">Pose de vernis simple</span><span class="dots"></span><span class="p">60.–</span></div>
+            <div class="item"><span class="n">Coupe d'ongles seule</span><span class="dots"></span><span class="p">30.–</span></div>
+            <div class="item"><span class="n">Coupe d'ongles si ongles abîmés</span><span class="dots"></span><span class="p">50.–</span></div>
+            <div class="item"><span class="n">Réparation d'ongle en résine<small>30 min</small></span><span class="dots"></span><span class="p">30.–</span></div>
+            <div class="item"><span class="n">Traitement cors ou ongle incarné</span><span class="dots"></span><span class="p">25.–</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="legal">Médecine chinoise à l'institut avec Chunhui Yu Bangerter, sur rendez-vous.</p>
+    </div>
+  </section>
+
+  <section class="salon" id="salon">
+    <div class="wrap">
+      <div class="head"><div><p class="label">Le salon</p><h2>Un lieu unique et calme.</h2></div><p>Verrière, parquet clair, cabines de soin lumineuses et espace onglerie : le salon du boulevard de Grancy.</p></div>
+      <div class="mosaic">
+        <img src="img/salon-5.jpg" alt="Le salon sous la verrière">
+        <img src="img/salon-2.jpg" alt="Espace onglerie">
+        <img src="img/cabine-1.jpg" alt="Cabine de soin">
+        <img src="img/cabine-3.jpg" alt="Cabine de soin, lumière chaude">
+        <img src="img/vernis.jpg" alt="Choix de couleurs de vernis">
+        <img src="img/salon-3.jpg" alt="Fauteuil de soin">
+      </div>
+    </div>
+  </section>
+
+  <section class="equipe" id="equipe">
+    <div class="wrap">
+      <div>
+        <p class="label">Notre équipe</p>
+        <h2>Deux indépendantes, un même salon.</h2>
+        <div class="pers"><h3>Mélanie</h3><p class="role">Soins esthétiques</p><p>Esthéticienne avec CFC, diplôme obtenu avec mention en 2000, indépendante depuis 2005. <a href="tel:+41786334063">078 633 40 63</a></p></div>
+        <div class="pers"><h3>Vanessa</h3><p class="role">Pédicure · styliste ongulaire</p><p>Commerciale précédemment, j'ai élargi mon horizon en devenant indépendante en 2004, après une nouvelle formation en tant que styliste ongulaire. Pédicure diplômée depuis 2015. <a href="tel:+41786803438">078 680 34 38</a></p></div>
+        <div class="partners"><b>Nos partenaires</b><a href="https://chunhuimtc.wixsite.com/chmtc" target="_blank" rel="noopener">Chunhui Yu Bangerter, médecine chinoise</a> · <a href="https://www.omabiche.ch/" target="_blank" rel="noopener">Oma Biche</a></div>
+      </div>
+      <div class="pic"><img src="img/cabine-2.jpg" alt="Cabine de soin de l'institut"></div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Contact &amp; réservation</p>
+      <h2>Lundi au samedi, sur rendez-vous.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Esthétique · Mélanie</h3>
+          <p><a class="plain big" href="tel:+41786334063">078 633 40 63</a></p>
+          <a class="btn light" href="https://salonkee.ch/salon/namaste-esthetique" target="_blank" rel="noopener">Réserver en ligne</a>
+        </div>
+        <div class="info">
+          <h3>Onglerie · pédicure · Vanessa</h3>
+          <p><a class="plain big" href="tel:+41786803438">078 680 34 38</a></p>
+          <a class="btn light" href="https://salonkee.ch/salon/institut-namaste" target="_blank" rel="noopener">Réserver en ligne</a>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Institut de beauté &amp; onglerie Namasté<br>Boulevard de Grancy 51<br>1006 Lausanne</p>
+          <p class="tip">À 5 minutes à pied de la gare CFF. Fermé le dimanche.</p>
+          <p><a class="plain" href="mailto:info@namaste-institut.ch">info@namaste-institut.ch</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Namasté · Boulevard de Grancy 51, 1006 Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Namasté · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
