@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Atelier Typo de la Cité · Imprimerie typographique · Lausanne</title>
+<meta name="description" content="Composition au plomb, impression typographique, marquage à chaud, gaufrage, découpe. Rue Louis-Curtat 9, 1005 Lausanne, au pied de la Cathédrale.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ece0; --paper-2:#e7dcc9; --kraft:#c8b596; --ink:#16130f; --muted:#5f574c; --line:#d3c6b1;
+  --red:#c8261f; --red-2:#9d1b15;
+  --head:"Bodoni Moda",Didot,Georgia,serif; --body:"Source Serif 4",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,monospace; --wrap:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17.5px;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;line-height:1.05;text-wrap:balance}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(243,236,224,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:52px;height:52px}
+.brand span{font-family:var(--head);font-size:1.15rem;line-height:1.05}
+.brand small{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
+.menu a{text-decoration:none;font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.menu a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;background:var(--red);color:#fff !important;font-family:var(--mono);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--red)}
+.btn:hover{background:var(--red-2);border-color:var(--red-2)}
+.btn.line{background:transparent;color:var(--ink) !important;border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--paper) !important}
+.burger{display:none;background:none;border:1px solid var(--line);width:44px;height:44px;font-size:20px}
+.hero{padding:50px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6vw,5.2rem);margin:16px 0 22px}
+.hero h1 em{color:var(--red)}
+.hero p.lead{font-size:1.12rem;color:var(--muted);margin:0;max-width:46ch}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.quick{display:grid;grid-template-columns:repeat(3,auto);gap:26px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-size:.95rem}
+.quick b{display:block;font-family:var(--mono);font-weight:400;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.hero figure .stamp{position:absolute;right:-18px;bottom:-26px;width:130px;height:130px;background:var(--kraft);border-radius:50%;padding:10px;box-shadow:0 10px 30px rgba(22,19,15,.18)}
+.news{background:var(--ink);color:#efe6d6}
+.news .wrap{display:grid;grid-template-columns:auto 1fr 1fr;gap:28px 46px;padding:34px 0;align-items:start}
+.news img{width:240px}
+.news h3{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#ff6b5f;margin-bottom:10px;font-weight:400}
+.news p{margin:0;font-size:1rem}
+.news ul{margin:0;padding-left:18px;font-size:.98rem}
+.news li{margin-bottom:4px}
+section{padding:90px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.2rem,4.6vw,3.6rem);margin-top:12px}
+.sec-head p{max-width:46ch;margin:0;color:var(--muted)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
+.svc article{padding:30px 28px 34px;border-right:1px solid var(--line)}
+.svc article:last-child{border-right:0}
+.svc .n{font-family:var(--mono);color:var(--red);font-size:.8rem}
+.svc h3{font-size:1.9rem;margin:14px 0 14px}
+.svc p{margin:0;color:#3d372f}
+.make{margin-top:46px;display:flex;flex-wrap:wrap;gap:10px}
+.make span{font-family:var(--mono);font-size:.82rem;border:1px solid var(--ink);padding:7px 12px;background:#fbf7f0}
+.typo{background:#fbf7f0}
+.typo .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.typo .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.typo .portrait figcaption{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:8px}
+.typo h2{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:12px 0 22px}
+.typo p{margin:0 0 16px}
+.typo blockquote{margin:26px 0;padding:0 0 0 22px;border-left:3px solid var(--red);font-family:var(--head);font-style:italic;font-size:1.45rem;line-height:1.35}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:60px}
+.strip img{aspect-ratio:3/2;object-fit:cover;width:100%;filter:grayscale(1) contrast(1.05)}
+.tech-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.tech{background:#fbf7f0;border:1px solid var(--line);padding:26px 28px}
+.tech .k{font-family:var(--mono);font-size:.72rem;color:var(--red);letter-spacing:.1em;text-transform:uppercase}
+.tech h3{font-size:1.65rem;margin:8px 0 6px}
+.tech .def{font-style:italic;margin:0 0 10px}
+.tech details{color:#3d372f;font-size:.97rem}
+.tech summary{cursor:pointer;font-family:var(--mono);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.tech details p{margin:10px 0 0}
+.tech-pics{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+.tech-pics img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.port{background:var(--paper-2)}
+.p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.p-card{background:#fbf7f0;display:flex;flex-direction:column}
+.p-card img{aspect-ratio:1/1;object-fit:cover;width:100%;background:#111}
+.p-card div{padding:16px 18px 20px}
+.p-card .cat{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.p-card h3{font-size:1.35rem;margin:6px 0 8px}
+.p-card dl{margin:0;font-size:.86rem;color:#3d372f;display:grid;gap:3px}
+.p-card dt{display:inline;font-family:var(--mono);font-size:.7rem;color:var(--muted)}
+.p-card dd{display:inline;margin:0}
+.aepm{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;border:2px solid var(--ink);padding:30px 34px;margin-top:50px;background:#fbf7f0}
+.aepm h3{font-size:1.7rem;margin:6px 0 10px}
+.aepm p{margin:0;color:#3d372f}
+.contact{background:var(--ink);color:#efe6d6}
+.contact .label{color:#ff6b5f}
+.contact .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:start}
+.contact h2{font-size:clamp(2.2rem,4.6vw,3.6rem);color:#fff;margin:12px 0 18px}
+.contact p{color:#d6cbb8;margin:0 0 14px}
+.card{border:1px solid rgba(255,255,255,.16);padding:22px 24px;margin-bottom:14px}
+.card b{display:block;font-family:var(--mono);font-weight:400;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#ff6b5f;margin-bottom:8px}
+.card a{color:#fff}
+.contact .btn.line{color:#fff !important;border-color:#efe6d6}
+footer{background:#0b0a08;color:#8c8273;padding:28px 0;font-size:.86rem;font-family:var(--mono)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.foot p{margin:0}
+.credit a{color:#F5C400;text-decoration:none}
+@media (max-width:960px){
+  .hero .wrap,.typo .grid,.contact .grid{grid-template-columns:1fr;gap:40px}
+  .news .wrap{grid-template-columns:1fr 1fr}
+  .news img{grid-column:1/-1}
+  .svc{grid-template-columns:1fr}
+  .svc article{border-right:0;border-bottom:1px solid var(--line)}
+  .p-grid{grid-template-columns:1fr 1fr}
+  .strip{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:flex-start;padding:18px 16px 24px;gap:16px;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .burger{display:block}
+  section{padding:60px 0}
+  .hero{padding:32px 0 56px}
+  .hero figure .stamp{right:10px;width:100px;height:100px}
+  .quick{grid-template-columns:1fr 1fr}
+  .news .wrap{grid-template-columns:1fr}
+  .tech-list,.tech-pics{grid-template-columns:1fr}
+  .p-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .aepm{grid-template-columns:1fr;padding:24px}
+}
+</style>
+</head>
+<body>
+<div class="demo-banner">Proposition de nouveau site pour l'Atelier Typo de la Cité, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Atelier Typo<br>de la Cité<small>Lausanne · depuis 2005</small></span></a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="#atelier">L'atelier</a></li>
+      <li><a href="#typographe">Le typographe</a></li>
+      <li><a href="#techniques">Techniques</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a class="btn" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Imprimerie typographique · Lausanne</p>
+        <h1>Le gardien des mots qui deviennent <em>matière.</em></h1>
+        <p class="lead">À quelques encablures de la Cathédrale de Lausanne, Nicolas Regamey donne le temps aux mots d’émerger, d’appeler une couleur plutôt qu’une autre, de choisir les lettres, d’aligner les caractères d’imprimerie en plomb, de mettre en page, de presser, d’imprimer.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:nregamey@ateliertypo.ch">Demander une offre</a>
+          <a class="btn line" href="tel:+41213121276">021 312 12 76</a>
+        </div>
+        <div class="quick">
+          <div><b>Adresse</b>Rue Louis-Curtat 9<br>1005 Lausanne</div>
+          <div><b>Ouvert en</b>2005, au pied<br>de la Cathédrale</div>
+          <div><b>Membre</b>AEPM, patrimoine<br>graphique</div>
+        </div>
+      </div>
+      <figure>
+        <img src="img/presse-rouge.jpg" alt="Composition en caractères bois rouges sur la presse" fetchpriority="high">
+        <img class="stamp" src="img/logo.png" alt="Logo de l'Atelier Typo de la Cité">
+      </figure>
+    </div>
+  </section>
+
+  <div class="news">
+    <div class="wrap">
+      <img src="img/20ans.png" alt="20 ans, 2005–2025, Atelier Typo de la Cité">
+      <div>
+        <h3>Agenda</h3>
+        <p><strong>Samedi 28 novembre 2026</strong> : portes ouvertes et apéritif de Noël à l’atelier (info à suivre).</p>
+      </div>
+      <div>
+        <h3>Horaires spéciaux</h3>
+        <ul>
+          <li>Imprimerie fermée mercredi 18 novembre ;</li>
+          <li>atelier partiellement fermé du 23 au 27 novembre, pour préparer les portes ouvertes ;</li>
+          <li>fermé du 10 au 14 décembre (inclus), cycle de conférences de l’AEPM à Anvers ;</li>
+          <li>fermeture de fin d’année du 24 décembre (à midi) au 10 janvier.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="atelier">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">L'atelier</p><h2>Composition, impression, sur mesure</h2></div>
+        <p>Faire-part, cartons d’invitation, papiers à lettres, livres ou cartes de visite qui ont du relief, du caractère et incarnent le soin de la lenteur bienheureuse !</p>
+      </div>
+      <div class="svc">
+        <article><span class="n">01</span><h3>Composition &amp; mise en page</h3><p>Nous composons selon vos souhaits tous types de documents (cartes de visite, livres, faire-part, affiches, prospectus…) de manière artisanale (composition au plomb) ou informatiquement. N’hésitez pas à nous demander conseil pour la création de vos imprimés !</p></article>
+        <article><span class="n">02</span><h3>Impression</h3><p>Nous imprimons principalement en typographie avec nos machines du siècle passé. Nous pouvons également réaliser du gaufrage, du foulage, de la découpe, du rainage, de la numérotation, du marquage à chaud et bien d’autres choses.</p></article>
+        <article><span class="n">03</span><h3>Sur mesure</h3><p>Nous sommes passionnés par l’impression et le façonnage du papier sous toutes ses formes, aptes à traiter de très petites comme de très grandes quantités. L’essentiel est fait sur mesure : prenez rendez-vous et venez nous parler de vos futurs imprimés !</p></article>
+      </div>
+      <div class="make">
+        <span>Cartes de visite</span><span>Enveloppes, papiers à lettres</span><span>Étiquettes (vins, miel…)</span><span>Billets type Edmondson</span><span>Billets en carnets</span><span>Affiches, posters</span><span>Livres, brochures</span><span>Blocs-notes</span><span>Autocollants</span><span>Prospectus, journaux</span><span>Cartes postales</span><span>Faire-part</span><span>Sous-verres</span><span>Publipostage</span><span>Conception et codage de site web</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="typo" id="typographe">
+    <div class="wrap">
+      <div class="grid">
+        <figure class="portrait" style="margin:0"><img src="img/nicolas-regamey.jpg" alt="Nicolas Regamey à sa presse" loading="lazy"><figcaption>Photo : Gerber Loesch</figcaption></figure>
+        <div>
+          <p class="label">Le typographe</p>
+          <h2>Nicolas Regamey</h2>
+          <p>Personnage atypique en cette ère d’accélération et de nouvelles technologies, puisqu’il voue un culte aux belles choses du passé, en particulier aux techniques anciennes. Ni nostalgique, ni décalé, Nicolas vit avec son temps et maîtrise parfaitement les nouvelles technologies dans son emploi de graphiste exercé en parallèle, qu’il marie à merveille avec les chapeaux melons, gilets, cannes ou même kilts qu’il aime porter.</p>
+          <blockquote>D’un autre temps, poétique, étrange, magique, chaleureux, bon enfant.</blockquote>
+          <p>C’est au sein de l’Atelier Typo de la Cité, ouvert en 2005, qu’il peut donner vie et place à son univers.</p>
+          <p>Il a su convaincre différentes personnes, dont M. Jean-Renaud Dagon du Cadratin à Vevey, de lui transmettre ce savoir-faire ancestral, difficilement accessible aujourd’hui. Ce sont les anciens du métier qui lui ont transmis la technique de composition et d’impression au plomb, essentielle au métier de compositeur-conducteur typographe.</p>
+        </div>
+      </div>
+      <div class="strip">
+        <img src="img/plomb.jpg" alt="Caractères en plomb" loading="lazy">
+        <img src="img/heidelberg.jpg" alt="Presse Original Heidelberg Cylinder" loading="lazy">
+        <img src="img/mains.jpg" alt="Mains du typographe" loading="lazy">
+        <img src="img/rouleaux.jpg" alt="Rouleaux encreurs" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="techniques">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Les techniques</p><h2>Techniques d’impression en typographie</h2></div>
+        <p>Les machines de l’atelier permettent d’imprimer, mais pas seulement : nous pouvons aussi embellir le papier de diverses manières. Bonne découverte !</p>
+      </div>
+      <div class="tech-pics">
+        <img src="img/marquage-chaud.jpg" alt="Marquage à chaud holographique" loading="lazy">
+        <img src="img/gaufrage.jpg" alt="Gaufrage sur papier blanc" loading="lazy">
+      </div>
+      <div class="tech-list">
+        <article class="tech"><span class="k">Folio · chaleur · pression</span><h3>Marquage à chaud</h3><p class="def">Imprimer, sous l’effet de la chaleur et de la pression, un film (folio) métallisé ou pigmenté.</p>
+          <details><summary>En savoir plus</summary><p>Les folios peuvent être dorés, argentés, nacrés, mats ou brillants, en couleur, selon le catalogue (blanc inclus). L’impression à chaud peut être combinée avec du gaufrage. À l’atelier, le format maximum des clichés pour le marquage à chaud est de 25 × 40 cm environ.</p></details></article>
+        <article class="tech"><span class="k">Papier &gt; 300 g/m²</span><h3>Couleur sur tranche</h3><p class="def">La couleur est déposée sur la tranche du papier afin de créer un effet visuel inhabituel.</p>
+          <details><summary>En savoir plus</summary><p>Possible dans une très large gamme de teintes, y compris certaines couleurs fluorescentes ou métalliques. Il faut un papier/carton d’une épaisseur supérieure à 300 g/m² et une coupe parfaite des cartes. Pas de colorisation des tranches avec une découpe spéciale ; dans une certaine mesure, possible avec du papier contrecollé.</p></details></article>
+        <article class="tech"><span class="k">Estampage · débossage</span><h3>Foulage</h3><p class="def">Créer une empreinte dans le papier par écrasement.</p>
+          <details><summary>En savoir plus</summary><p>Avec ou sans encre, le foulage est le creux qui accompagne l’impression lorsque la feuille est mise sous forte pression. Les supports plus clairs font mieux ressortir le relief. Les impressions recto/verso avec un foulage profond sont fortement déconseillées. L’atelier se tient à votre disposition pour vous conseiller.</p></details></article>
+        <article class="tech"><span class="k">Embossage</span><h3>Gaufrage</h3><p class="def">C’est l’art de mettre en relief le papier.</p>
+          <details><summary>En savoir plus</summary><p>Le papier est déformé par une très forte pression entre une matrice et une contre-matrice, à la manière d’un four à bricelet. L’image peut être enfoncée (en négatif) ou repoussée (en positif). Le gaufrage peut être imprimé avec une couleur en deux temps ; en marquage à chaud, un cliché galbé permet d’obtenir marquage et gaufrage en une seule opération.</p></details></article>
+        <article class="tech"><span class="k">Emporte-pièce</span><h3>Découpe à la forme</h3><p class="def">Donnez une forme particulière à votre imprimé.</p>
+          <details><summary>En savoir plus</summary><p>Un outil de découpe avec des filets en acier coupants ou perforants et des filets de rainage, monté dans une plaque de bois d’après votre fichier. Le coût d’un emporte-pièce varie selon la complexité du motif ; pour un motif très complexe, mieux vaut la découpe au laser. Consultez-nous lors de la création de votre découpe.</p></details></article>
+        <article class="tech"><span class="k">Poudre · four</span><h3>Thermo-relief</h3><p class="def">Mettre en relief l’image ou le texte par l’action de la chaleur.</p>
+          <details><summary>En savoir plus</summary><p>L’encre encore humide est recouverte d’une poudre/résine spéciale, puis les feuilles sont chauffées dans un four où la poudre fond et gonfle. La résine se fixe, devient brillante et prend la couleur de l’encre posée préalablement.</p></details></article>
+        <article class="tech" style="grid-column:1/-1"><span class="k">Aplats · réserves</span><h3>Aplats de couleurs et éléments en réserve</h3><p class="def">Un aplat de couleur est une zone, petite ou grande, de couleur uniforme.</p>
+          <details><summary>En savoir plus</summary><p>La typographie n’est pas bien adaptée pour imprimer les aplats en même temps que les détails fins : ils font apparaître la fibre du papier non couché, et l’encrage, commandé manuellement, peut créer un effet d’irrégularité. Si ce n’est pas l’effet recherché, mieux vaut choisir un papier teinté dans la masse. Nous déconseillons l’impression des aplats en même temps que le texte fin.</p></details></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="port" id="portfolio">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Portfolio</p><h2>Quelques travaux de l’atelier</h2></div></div>
+      <div class="p-grid">
+        <article class="p-card"><img src="img/arthur-blanc.jpg" alt="Cartes de visite Arthur Blanc" loading="lazy"><div><span class="cat">Cartes de visite</span><h3>Arthur Blanc</h3><dl><div><dt>Graphisme </dt><dd>Balmer Hählen</dd></div><div><dt>Impression </dt><dd>recto et verso en marquage à chaud noir</dd></div><div><dt>Papier </dt><dd>Takeo 168 g contrecollé</dd></div></dl></div></article>
+        <article class="p-card"><img src="img/fdv.jpg" alt="Carte de vœux Fête des Vignerons 2019" loading="lazy"><div><span class="cat">Carte de vœux</span><h3>Fête des Vignerons 2019</h3><dl><div><dt>Graphisme </dt><dd>Balmer Hählen</dd></div><div><dt>Impression </dt><dd>recto et verso en rouge à chaud (avec Typo Studio), gaufrage, découpe et montage de l’enveloppe</dd></div><div><dt>Papier </dt><dd>Curious Touch et Muskat</dd></div></dl></div></article>
+        <article class="p-card"><img src="img/levatura.jpg" alt="Cartes de visite Levatura" loading="lazy"><div><span class="cat">Cartes de visite</span><h3>Levatura</h3><dl><div><dt>Graphisme </dt><dd>Balmer Hählen</dd></div><div><dt>Impression </dt><dd>recto noir à chaud avec gaufrage, verso noir à chaud et contrecollage</dd></div><div><dt>Papier </dt><dd>Gmund Bier Pils</dd></div></dl></div></article>
+        <article class="p-card"><img src="img/amis-cite.jpg" alt="Prospectus de l'Association des Amis de la Cité" loading="lazy"><div><span class="cat">Travaux de ville</span><h3>Association des Amis de la Cité</h3><dl><div><dt>Graphisme </dt><dd>Nash</dd></div><div><dt>Impression </dt><dd>typographique recto noir et jaune, verso noir</dd></div><div><dt>Papier </dt><dd>Tintoretto Mélange Sesamo 350 g</dd></div></dl></div></article>
+        <article class="p-card"><img src="img/dellorefice.jpg" alt="Carte Luciano Dell'Orefice Design Studio" loading="lazy"><div><span class="cat">Cartes de visite</span><h3>Luciano Dell’Orefice Design Studio</h3></div></article>
+        <article class="p-card"><img src="img/morganti.jpg" alt="Carte Roger Morganti" loading="lazy"><div><span class="cat">Cartes de visite</span><h3>Roger Morganti</h3></div></article>
+        <article class="p-card"><img src="img/a3studio.jpg" alt="Cartes A3 Studio" loading="lazy"><div><span class="cat">Cartes de visite</span><h3>A3 Studio</h3></div></article>
+        <article class="p-card"><img src="img/fdv-detail.jpg" alt="Détail de la carte de vœux" loading="lazy"><div><span class="cat">Carte de vœux · détail</span><h3>Fête des Vignerons 2019</h3></div></article>
+      </div>
+      <div class="aepm">
+        <div><p class="label">Connaissez-vous l’AEPM ?</p><h3>Un réseau international consacré au patrimoine graphique</h3><p>Organisations et particuliers y partagent leurs connaissances en matière de conservation, valorisation du matériel et des techniques anciennes, de préservation et transmission des savoir-faire de l’imprimerie. L’Atelier Typo de la Cité est fier d’en faire partie.</p></div>
+        <a class="btn line" href="https://www.aepm.eu/" target="_blank" rel="noopener">aepm.eu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap grid">
+      <div>
+        <p class="label">Contact</p>
+        <h2>Venez nous parler de vos futurs imprimés</h2>
+        <p>N’hésitez pas à nous contacter pour de plus amples renseignements ou pour demander une offre !</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+          <a class="btn" href="mailto:nregamey@ateliertypo.ch">nregamey@ateliertypo.ch</a>
+          <a class="btn line" href="tel:+41213121276">021 312 12 76</a>
+        </div>
+      </div>
+      <div>
+        <div class="card"><b>Adresse</b>Rue Louis-Curtat 9<br>CH-1005 Lausanne<br><a href="https://maps.google.com/?q=Rue+Louis-Curtat+9,+1005+Lausanne" target="_blank" rel="noopener">Itinéraire</a></div>
+        <div class="card"><b>Suivre l’atelier</b><a href="https://www.instagram.com/ateliertypodelacite/" target="_blank" rel="noopener">Instagram @ateliertypodelacite</a><br><a href="https://www.facebook.com/ateliertypo/" target="_blank" rel="noopener">Facebook</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>Atelier Typo de la Cité · Rue Louis-Curtat 9, 1005 Lausanne · 021 312 12 76</p>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Atelier Typo de la Cité · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
