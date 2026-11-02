@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>White Horse · Restaurant pub · Avenue d'Ouchy, Lausanne</title>
+<meta name="description" content="White Horse, restaurant pub d'inspiration irlandaise à l'avenue d'Ouchy 66, Lausanne. Burgers maison, 13 bières pression, happy hour tous les soirs de 18h à 19h, retransmissions sportives, cuisine non-stop. Réservation 021 616 75 75.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f3ea; --bg-2:#efe8d9; --ink:#1d1a16; --muted:#6a645a; --line:#e1d9c8;
+  --green:#163b2c; --green-2:#0f2a1f; --brass:#c59a3a; --brass-2:#a67d25; --wood:#5a3a22; --cream:#fbf8f1;
+  --head:"Libre Baskerville",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:700;line-height:1.1}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-2);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:4px;background:var(--brass);color:#1d1a16;font-weight:700;text-decoration:none;border:2px solid var(--brass);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--brass-2);border-color:var(--brass-2);color:#fff}
+.btn.ghost{background:transparent;color:var(--green);border-color:var(--green)}
+.btn.ghost:hover{background:var(--green);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.v{display:inline-block;width:16px;height:16px;border-radius:50%;background:#5f8f4e;color:#fff;font-size:.6rem;font-weight:800;text-align:center;line-height:16px;vertical-align:middle;margin-left:6px}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:var(--green);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:52px;width:52px}
+.brand span{font-family:var(--head);font-size:1.3rem;line-height:1.05}
+.brand small{display:block;font-family:var(--body);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-top:3px}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent;color:#e9efe9}
+.menu a:hover{border-bottom-color:var(--brass)}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.3);border-radius:4px;width:42px;height:42px;cursor:pointer;color:#fff}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(84vh,720px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,30,22,.25) 0%,rgba(15,30,22,.45) 50%,rgba(15,30,22,.92) 100%)}
+.hero .wrap{padding:120px 0 56px}
+.hero .label{color:var(--brass)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);max-width:15ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{color:var(--brass);font-style:italic}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:16px 0 0;color:#e8e3d8}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:var(--brass);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--brass);color:#1d1a16;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:700;font-size:.92rem;letter-spacing:.02em}
+.strip span::before{content:"☘ ";}
+
+.piliers{padding:70px 0 10px}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pil{position:relative;border-radius:6px;overflow:hidden;min-height:360px;display:grid;align-items:end;isolation:isolate;color:#fff;text-decoration:none}
+.pil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.pil:hover img{transform:scale(1.04)}
+.pil::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(15,30,22,.92) 100%)}
+.pil div{padding:24px}
+.pil h2{font-size:1.8rem;margin:4px 0 6px}
+.pil p{margin:0;color:#e8e3d8;font-size:.95rem}
+.pil .label{color:var(--brass)}
+
+.happy{padding:60px 0 0}
+.hh{background:var(--green);color:#fff;border-radius:6px;padding:34px 36px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;border:1px solid var(--brass)}
+.hh h2{font-size:clamp(1.8rem,3.4vw,2.6rem);color:var(--brass);margin-bottom:10px}
+.hh p{margin:0;color:#e8e3d8}
+.hh .big{font-family:var(--head);font-size:clamp(2.6rem,6vw,4.4rem);color:#fff;line-height:1;text-align:right}
+.hh .big small{display:block;font-family:var(--body);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-top:8px}
+
+.carte{padding:60px 0 70px}
+.carte-head{text-align:center;max-width:62ch;margin:0 auto 20px}
+.carte-head h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin-top:8px}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:74px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--green);color:var(--green)}
+.section{padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:136px}
+.section:last-of-type{border-bottom:0}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:50px;align-items:start}
+.sec-grid.flip{grid-template-columns:340px minmax(0,1fr)}
+.sec-grid.flip .sec-photo{order:-1}
+.section h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin-bottom:6px}
+.section .note{margin:0 0 18px;color:var(--muted);font-style:italic;font-size:1rem}
+.group{margin-top:22px}
+.group h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-2);font-weight:700;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--brass);display:inline-block}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-weight:700;font-size:1rem}
+.item-head .dots{flex:1;border-bottom:1px dotted #bfb39c;transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-weight:700;font-size:.98rem;font-family:var(--head)}
+.item .d{margin:2px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+.sec-photo{position:sticky;top:136px}
+.sec-photo img{aspect-ratio:1;object-fit:cover;border-radius:6px;width:100%}
+.sec-photo figcaption{margin-top:8px;font-style:italic;font-size:.92rem;color:var(--muted)}
+.sec-photo.two{display:grid;gap:12px}
+.sec-photo.two img{aspect-ratio:4/3}
+table.tarifs{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:8px}
+table.tarifs th{text-align:right;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:6px 0}
+table.tarifs th:first-child{text-align:left}
+table.tarifs td{padding:7px 0;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+table.tarifs td:first-child{text-align:left;font-weight:600}
+.legal{font-size:.84rem;color:var(--muted);border-left:3px solid var(--brass);padding-left:14px;margin-top:22px}
+
+.sport{background:var(--green);color:#fff;padding:80px 0}
+.s-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.sport .label{color:var(--brass)}
+.sport h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:8px 0 16px}
+.sport p{margin:0 0 14px;color:#dfe6df}
+.sport .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sport .tags span{border:1px solid var(--brass);color:var(--brass);padding:5px 12px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;border-radius:999px}
+.sport .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sport .pics img{border-radius:6px;aspect-ratio:3/4;object-fit:cover}
+.sport .pics img:nth-child(2){margin-top:34px}
+
+.infos{padding:80px 0}
+.infos h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-2);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--brass)}
+.info .big{font-family:var(--head);font-size:1.7rem}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+
+footer{background:var(--green-2);padding:34px 0 28px;font-size:.88rem;color:#b9c6ba}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .p-grid{grid-template-columns:1fr}
+  .pil{min-height:250px}
+  .hh{grid-template-columns:1fr}
+  .hh .big{text-align:left}
+  .sec-grid,.sec-grid.flip{grid-template-columns:1fr}
+  .sec-grid.flip .sec-photo{order:0}
+  .sec-photo{position:static}
+  .s-grid{grid-template-columns:1fr;gap:34px}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:42px;width:42px}
+  .brand span{font-size:1.1rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--green);border-bottom:1px solid rgba(255,255,255,.1);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid rgba(255,255,255,.1)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .piliers{padding:40px 0 0}
+  .happy{padding:40px 0 0}
+  .hh{padding:24px}
+  .carte{padding:40px 0}
+  .sport,.infos{padding:46px 0}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:36px 0;scroll-margin-top:120px}
+  .items{grid-template-columns:1fr}
+  .sec-grid .sec-photo,.sec-grid.flip .sec-photo{order:1;margin-top:24px}
+  .sec-photo img{aspect-ratio:4/3}
+  .sec-photo.two{grid-template-columns:1fr 1fr}
+  .sport .pics img:nth-child(2){margin-top:20px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pil img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour le White Horse, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>White Horse<small>Restaurant pub · Lausanne</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#boissons">Bières &amp; cocktails</a></li>
+      <li><a href="#sport">Sport &amp; happy hour</a></li>
+      <li><a href="#infos">Horaires &amp; réservation</a></li>
+    </ul>
+    <a class="btn" href="tel:+41216167575"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/salle.jpg" alt="La salle du White Horse" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Restaurant pub · Avenue d'Ouchy 66, Lausanne</p>
+      <h1>Le pub d'inspiration irlandaise <em>où la bière coule à flots.</em></h1>
+      <p class="lead">Burgers maison au bun artisanal, viande fraîche de notre boucher, frites fraîches. Treize bières pression du monde entier, vins de la région, cocktails. Matchs sur grand écran et happy hour tous les soirs. Cuisine non-stop, midi et soir.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+41216167575">Réserver · 021 616 75 75</a>
+        <a class="btn light" href="#carte">Voir la carte</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi – jeudi</b>8h – 1h</div>
+        <div><b>Vendredi</b>8h – 2h</div>
+        <div><b>Samedi</b>9h – 2h</div>
+        <div><b>Dimanche &amp; fériés</b>9h – 1h</div>
+        <div><b>Happy hour</b>Tous les soirs 18h – 19h</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Burgers 100 % maison</span><span>13 bières pression</span><span>Cuisine non-stop</span><span>Foot · rugby · hockey · tennis · F1</span><span>Terrasse</span>
+  </div></div>
+
+  <section class="piliers">
+    <div class="wrap p-grid">
+      <a class="pil" href="#burgers"><img src="img/burger.jpg" alt="Burger White Horse"><div><p class="label">Nos plats signature</p><h2>Les burgers</h2><p>Bun artisanal et local, viande fraîche de notre boucher, frites fraîches. Quinze recettes, dont un veggie.</p></div></a>
+      <a class="pil" href="#partager"><img src="img/planches.jpg" alt="Planches à partager"><div><p class="label">Fin de journée</p><h2>Planches à partager</h2><p>Ardoise apéro, assortiment du chef, mix de tapas, finger food.</p></div></a>
+      <a class="pil" href="#boissons"><img src="img/cocktails.jpg" alt="Cocktails au bar"><div><p class="label">Au bar</p><h2>Bières &amp; cocktails</h2><p>Guinness, Kilkenny, IPA, spritz, mojitos et vins de Lavaux.</p></div></a>
+    </div>
+  </section>
+
+  <section class="happy">
+    <div class="wrap hh">
+      <div>
+        <h2>Happy hour, tous les soirs.</h2>
+        <p>De 18h à 19h, 50 % de rabais sur toutes les bières, les vins ouverts et les minérales. Pour accompagner votre soif, un choix de tapas.</p>
+      </div>
+      <div class="big">18h – 19h<small>-50 % bières · vins ouverts · minérales</small></div>
+    </div>
+  </section>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte</p>
+        <h2>Burgers, grillades et finger food.</h2>
+        <p>Produits frais et locaux, frites fraîches, viande de notre boucher. Prix en francs suisses, TVA et service compris. Cuisine non-stop.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#burgers">Burgers</a><a href="#partager">À partager</a><a href="#plats">Plats &amp; tartares</a><a href="#salades">Salades &amp; pâtes</a><a href="#enfants">Enfants</a><a href="#boissons">Boissons</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="burgers">
+      <div class="sec-grid">
+        <div>
+          <h2>Burgers</h2>
+          <p class="note">Tous nos burgers sont accompagnés de pommes frites fraîches. Bun artisanal et local, viande fraîche de notre boucher local.</p>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">White Horse</span><span class="dots"></span><span class="p">24.90</span></div><p class="d">Bun, steak haché de bœuf, lard, cheddar, tomate, oignons caramélisés, salade, sauce WH.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Steakhouse</span><span class="dots"></span><span class="p">27.50</span></div><p class="d">Bun viennois, bœuf, lard, cheddar, onion rings, oignons caramélisés, sauce cowboy au whisky.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Emmentaler</span><span class="dots"></span><span class="p">27.90</span></div><p class="d">Bœuf, Emmental, lard, œuf au plat, cornichons, oignons caramélisés, sauce moutarde.</p></div>
+            <div class="item"><div class="item-head"><span class="n">American Dream</span><span class="dots"></span><span class="p">28.90</span></div><p class="d">Bœuf, coleslaw, lard, cheddar, pickles d'oignons rouges, tomate, sauce BBQ et moutarde américaine.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Goat Cheese</span><span class="dots"></span><span class="p">27.90</span></div><p class="d">Bœuf, chèvre frais, chorizo, oignons caramélisés, rucola, miel, sauce moutarde.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ciao Bella</span><span class="dots"></span><span class="p">28.90</span></div><p class="d">Bœuf, burrata, pickles d'oignons rouges, balsamique, rucola, sauce tomates séchées et basilic.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Spicy</span><span class="dots"></span><span class="p">27.50</span></div><p class="d">Bœuf, merguez, mozzarella, tomate, oignons caramélisés, sauce spicy cocktail.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Smoky Gibson</span><span class="dots"></span><span class="p">26.90</span></div><p class="d">Poulet pané aux corn flakes, lard, cheddar, jalapeños, tomate, sauce Gibson au paprika fumé.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Crispy Chicken</span><span class="dots"></span><span class="p">25.50</span></div><p class="d">Poulet pané aux corn flakes, cheddar, tomate, oignons frais, sauce tartare.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Fish</span><span class="dots"></span><span class="p">25.50</span></div><p class="d">Filets de perche en pâte à bière, tomate, salade, sauce tartare.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Veggie<span class="v">V</span></span><span class="dots"></span><span class="p">24.90</span></div><p class="d">Steak végétarien, Manchego, courgettes marinées, rucola, oignons caramélisés, sauce tomates séchées.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Club sandwich</span><span class="dots"></span><span class="p">25.90</span></div><p class="d">Pain toast, poulet, cheddar, œuf au plat, tomate, salade, crudités, mayonnaise.</p></div>
+          </div>
+          <p class="legal">Bun sans gluten + 3.50 · double steak + 7.90 · frites de patates douces + 3.50 · supplément lard, œuf, cheddar ou guacamole + 2.– · sauce en plus + 2.–</p>
+        </div>
+        <figure class="sec-photo two"><img src="img/burger-biere.jpg" alt="Burger et bière pression"><img src="img/club.jpg" alt="Club sandwich"><figcaption>Burger maison et club sandwich, frites fraîches.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="partager">
+      <div class="sec-grid flip">
+        <figure class="sec-photo two"><img src="img/planches.jpg" alt="Planches à partager"><img src="img/finger-food.jpg" alt="Finger food"><figcaption>Planches et finger food, pour la fin de journée.</figcaption></figure>
+        <div>
+          <h2>À partager</h2>
+          <p class="note">Planches, quesadillas et finger food, à l'apéro comme devant le match.</p>
+          <div class="group"><h3>Planches</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Ardoise apéro</span><span class="dots"></span><span class="p">26.90</span></div><p class="d">Jambon cru du Valais, salami poivré, Tomme vaudoise, cornichons.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Assortiment White Horse</span><span class="dots"></span><span class="p">44.90</span></div><p class="d">Quesadilla au poulet, nuggets, chicken wings, croquettes de jalapeños et de rösti, sauces BBQ et WH.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Assortiment du chef</span><span class="dots"></span><span class="p">39.90</span></div><p class="d">Gambas gingembre-citronnelle, crevettes panées, calamars frits, croquettes de bacalao.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mix de tapas</span><span class="dots"></span><span class="p">25.90</span></div><p class="d">Yakitori, crevettes aux pommes de terre, rouleaux de printemps, onion rings.</p></div>
+          </div></div>
+          <div class="group"><h3>Quesadillas</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Classique</span><span class="dots"></span><span class="p">12.50</span></div><p class="d">Poulet, cheddar, guacamole, crème acidulée, concassé de tomates.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Iberico</span><span class="dots"></span><span class="p">12.50</span></div><p class="d">Chorizo, Manchego, poivrons rouges, jalapeños, fromage frais tomate-basilic.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Curry crunch wrap</span><span class="dots"></span><span class="p">14.90</span></div><p class="d">Poulet pané, cheddar, concassé de tomates, rucola, sauce curry au miel.</p></div>
+          </div></div>
+          <div class="group"><h3>Finger food</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Jambon cru du Valais, cornichons</span><span class="dots"></span><span class="p">13.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Tomme vaudoise, cornichons</span><span class="dots"></span><span class="p">9.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Croquettes de rösti au gruyère</span><span class="dots"></span><span class="p">9.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Chicken wings, sauce BBQ</span><span class="dots"></span><span class="p">11.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Croquettes de bacalao</span><span class="dots"></span><span class="p">10.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Gambas gingembre et citronnelle</span><span class="dots"></span><span class="p">12.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Chicken nuggets, sauce WH</span><span class="dots"></span><span class="p">10.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Croquettes jalapeños et fromage frais</span><span class="dots"></span><span class="p">12.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Calamars frits, sauce tartare</span><span class="dots"></span><span class="p">11.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Onion rings, sauce BBQ</span><span class="dots"></span><span class="p">10.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Nachos, cheddar, guacamole</span><span class="dots"></span><span class="p">11.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Brochettes yakitori, sweet chili</span><span class="dots"></span><span class="p">12.90</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Crevettes panées, curry au miel</span><span class="dots"></span><span class="p">11.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Portion de frites fraîches</span><span class="dots"></span><span class="p">7.50</span></div></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="plats">
+      <div class="sec-grid">
+        <div>
+          <h2>Plats &amp; tartares</h2>
+          <div class="group"><h3>Plats</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Entrecôte parisienne de bœuf 250 g</span><span class="dots"></span><span class="p">38.90</span></div><p class="d">Beurre Café de Paris, frites fraîches, poêlée de légumes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Faux-filet de bœuf 200 g</span><span class="dots"></span><span class="p">37.90</span></div><p class="d">Sauce thym-balsamique, frites fraîches, poêlée de légumes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tagliata de faux-filet</span><span class="dots"></span><span class="p">38.90</span></div><p class="d">Sauce chimichurri, rucola, copeaux de Grana Padano, frites fraîches.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Cordon bleu de porc</span><span class="dots"></span><span class="p">29.90</span></div><p class="d">Frites fraîches, poêlée de légumes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Mignons de poulet</span><span class="dots"></span><span class="p">25.90</span></div><p class="d">Sauce au curry Jaipur, riz parfumé, poêlée de légumes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pavé de saumon</span><span class="dots"></span><span class="p">32.50</span></div><p class="d">Sauce béarnaise, riz parfumé, poêlée de légumes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Fish'n chips</span><span class="dots"></span><span class="p">31.50</span></div><p class="d">Filets de perche en pâte à bière, frites fraîches, sauce tartare.</p></div>
+          </div></div>
+          <div class="group"><h3>Tartares</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Tartare de bœuf traditionnel 190 g</span><span class="dots"></span><span class="p">35.90</span></div><p class="d">Oignons, cornichons, câpres, ketchup, brandy. Frites fraîches, toasts, beurre, salade.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tartare de bœuf estival</span><span class="dots"></span><span class="p">36.90</span></div><p class="d">Échalotes, oignons rouges, tomates San Marzano, cerfeuil, Worcestershire, zestes de lime.</p></div>
+          </div></div>
+          <p class="legal">Provenance : bœuf Suisse-Allemagne, porc Suisse, poulet Pologne-Hongrie, jambon cru du Valais ; perche Estonie, saumon Norvège, gambas Vietnam-Indonésie, calamar Pacifique Sud-Est.</p>
+        </div>
+        <figure class="sec-photo"><img src="img/salade-chevre.jpg" alt="Plat dressé"><figcaption>Cuisine non-stop, du midi jusqu'à la fermeture de la cuisine.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="salades">
+      <div class="sec-grid flip">
+        <figure class="sec-photo"><img src="img/poke.jpg" alt="Poke bowl"><figcaption>Poke bowl saumon gravlax et gambas.</figcaption></figure>
+        <div>
+          <h2>Salades &amp; pâtes</h2>
+          <div class="group"><h3>Salades</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Salade du jardin<span class="v">V</span></span><span class="dots"></span><span class="p">6.90</span></div><p class="d">Salade, tomates, crudités.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Caesar</span><span class="dots"></span><span class="p">24.90</span></div><p class="d">Mignons de poulet, croûtons, Grana Padano, œuf dur, tomates cherry, sauce caesar.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Chèvre au miel<span class="v">V</span></span><span class="dots"></span><span class="p">25.90</span></div><p class="d">Palets de chèvre panés, toasts, œuf dur, champignons bruns, noix, poivrons rôtis, pickles de betteraves jaunes.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Poke bowl</span><span class="dots"></span><span class="p">26.90</span></div><p class="d">Saumon gravlax, gambas gingembre-citronnelle, avocat, soja, wakamé, colraves, vinaigrette passion et basilic thaï.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sunset chicken</span><span class="dots"></span><span class="p">26.90</span></div><p class="d">Poulet mariné, quinoa, edamame, pousses de bambou, avocat, poivrons rôtis, vinaigrette aux sésames torréfiés.</p></div>
+          </div></div>
+          <div class="group"><h3>Pâtes fettuccine</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Carbonara</span><span class="dots"></span><span class="p">24.50</span></div><p class="d">Lardons, crème, jaune d'œuf, Grana Padano.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Madras</span><span class="dots"></span><span class="p">23.50</span></div><p class="d">Mignons de poulet, crème, curry.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Pesto rouge et burrata<span class="v">V</span></span><span class="dots"></span><span class="p">23.90</span></div><p class="d">Tomates séchées, basilic, pignons, ail, huile d'olive, Grana Padano, burrata.</p></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="enfants">
+      <h2>Plats pour enfants <small style="font-family:var(--body);font-size:.95rem;color:var(--muted);font-weight:400">jusqu'à 12 ans, plat + boule de glace</small></h2>
+      <div class="items" style="margin-top:14px">
+        <div class="item"><div class="item-head"><span class="n">Fettuccine sauce tomate</span><span class="dots"></span><span class="p">12.90</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Cheeseburger, frites fraîches</span><span class="dots"></span><span class="p">16.90</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Chicken nuggets, frites fraîches</span><span class="dots"></span><span class="p">15.90</span></div></div>
+        <div class="item"><div class="item-head"><span class="n">Beignets de filets de perche, frites</span><span class="dots"></span><span class="p">15.90</span></div></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="boissons">
+      <div class="sec-grid">
+        <div>
+          <h2>Bières, vins &amp; cocktails</h2>
+          <p class="note">Treize bières pression du monde entier. La carte complète des bières est au bar.</p>
+          <div class="group"><h3>Bières en pression</h3>
+            <table class="tarifs"><tr><th></th><th>2,5 dl</th><th>4 dl</th><th>1,5 l</th></tr>
+              <tr><td>Valaisanne Spéciale · Panaché · Monaco</td><td>4.90</td><td>7.70</td><td>27.–</td></tr>
+              <tr><td>Super Bock</td><td>5.10</td><td>7.90</td><td>28.–</td></tr>
+              <tr><td>1664 Blanc</td><td>6.–</td><td>9.30</td><td>33.–</td></tr>
+              <tr><td>Grimbergen blonde · blanche · rouge · ambrée</td><td>6.10</td><td>9.50</td><td>33.50</td></tr>
+              <tr><td>Guinness · Kilkenny</td><td>6.20</td><td>9.70</td><td>34.–</td></tr>
+              <tr><td>Valaisanne Pale Ale</td><td>6.30</td><td>9.80</td><td>34.50</td></tr>
+              <tr><td>Magners</td><td>6.40</td><td>9.90</td><td>35.–</td></tr>
+              <tr><td>Brooklyn Stonewall Inn IPA · Coruja IPA</td><td>6.50</td><td>10.–</td><td>35.–</td></tr>
+            </table>
+            <p class="d" style="color:var(--muted);font-size:.88rem;margin-top:8px">En bouteille : Super Bock 5.20, Estrella Galicia 1906 5.40, San Miguel Fresca 8.50, Super Bock sans gluten 6.50. Sans alcool : Feldschlösschen lager 6.90, blanche et citron 7.50, Brooklyn Special Effects IPA 9.90.</p>
+          </div>
+          <div class="group"><h3>Spritz &amp; cocktails</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Aperol spritz · Bellini</span><span class="dots"></span><span class="p">13.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Pink spritz</span><span class="dots"></span><span class="p">13.–</span></div><p class="d">Prosecco, eau gazeuse, sirops de pastèque et de framboise.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Campari · Limoncello · Porn star spritz · Hugo</span><span class="dots"></span><span class="p">14.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Sarti spritz</span><span class="dots"></span><span class="p">15.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Mojito classic, fraise ou passion</span><span class="dots"></span><span class="p">16.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Caipirinha · Caipiroska · Amaretto sour</span><span class="dots"></span><span class="p">16.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Porn star martini</span><span class="dots"></span><span class="p">17.–</span></div></div>
+          </div></div>
+          <div class="group"><h3>Vins, au verre (1 dl) et à la bouteille</h3><div class="items">
+            <div class="item"><div class="item-head"><span class="n">Clos des Abbesses grand cru, La Côte</span><span class="dots"></span><span class="p">5.30 · 35.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Sauvignon blanc, J&amp;M Dizerens, Lutry</span><span class="dots"></span><span class="p">6.90 · 46.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Rosé vaudois, Les Frères Dubois (50 cl)</span><span class="dots"></span><span class="p">5.20 · 25.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Gamaret-Garanoir, Gamadeus</span><span class="dots"></span><span class="p">5.–  · 33.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Pinot noir, Le Petit Versailles, Vaud</span><span class="dots"></span><span class="p">7.30 · 49.50</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Château de Glérolles réserve noire, Lavaux</span><span class="dots"></span><span class="p">69.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Prosecco La Delizia</span><span class="dots"></span><span class="p">8.50 · 55.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Pommery · Taittinger brut</span><span class="dots"></span><span class="p">119.–</span></div></div>
+          </div></div>
+        </div>
+        <figure class="sec-photo two"><img src="img/cocktails.jpg" alt="Cocktails"><img src="img/coupes.jpg" alt="Coupes glacées"><figcaption>Cocktails au bar, coupes glacées pour finir.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sport" id="sport">
+    <div class="wrap s-grid">
+      <div>
+        <p class="label">L'esprit sportif</p>
+        <h2>Les matchs se regardent ici.</h2>
+        <p>Venez pousser les portes du White Horse et plonger dans notre univers d'inspiration irlandaise : l'ambiance détendue et chaleureuse des authentiques pubs de nos amis anglophones. Entre amis, collègues ou en famille, le lieu de partage multigénérationnel par excellence.</p>
+        <p>Retrouvez l'esprit sportif qui nous rassemble : les grands matchs internationaux sont diffusés sur nos écrans, et vous venez soutenir vos équipes préférées. Au fil des années, ce lieu est devenu un incontournable pour les Lausannois comme pour une clientèle internationale.</p>
+        <div class="tags"><span>Football</span><span>Rugby</span><span>Hockey</span><span>Tennis</span><span>F1</span></div>
+        <p style="margin-top:22px">Notre autre pub : le <a href="https://www.blackhorse.ch" target="_blank" rel="noopener" style="color:var(--brass)">Black Horse</a>, Promenade de Castellane 10, Morges.</p>
+      </div>
+      <div class="pics">
+        <img src="img/bar.jpg" alt="Le bar">
+        <img src="img/terrasse.jpg" alt="La terrasse, avenue d'Ouchy">
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; réservation</p>
+      <h2>Avenue d'Ouchy 66.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Ouverture</h3>
+          <table class="hours">
+            <tr><td>Lundi – jeudi</td><td>08:00 – 01:00</td></tr>
+            <tr><td>Vendredi</td><td>08:00 – 02:00</td></tr>
+            <tr><td>Samedi</td><td>09:00 – 02:00</td></tr>
+            <tr><td>Dimanche &amp; fériés</td><td>09:00 – 01:00</td></tr>
+          </table>
+          <h3 style="margin-top:22px">Cuisine non-stop</h3>
+          <table class="hours">
+            <tr><td>Lundi – jeudi</td><td>11:30 – 23:30</td></tr>
+            <tr><td>Vendredi &amp; samedi</td><td>11:30 – 00:30</td></tr>
+            <tr><td>Dimanche &amp; fériés</td><td>11:30 – 23:30</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>White Horse<br>Avenue d'Ouchy 66<br>1006 Lausanne</p>
+          <p class="tip">Métro M2, arrêt Délices ou Jordils. Terrasse sur l'avenue.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=White+Horse,+Avenue+d'Ouchy+66,+1006+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41216167575">021 616 75 75</a></p>
+          <p><a class="plain" href="mailto:info@whitehorse.ch">info@whitehorse.ch</a></p>
+          <p class="tip"><a class="plain" href="https://www.instagram.com/whitehorselausanne/" target="_blank" rel="noopener">Instagram</a> · <a class="plain" href="https://www.facebook.com/whitehorselausanne" target="_blank" rel="noopener">Facebook</a></p>
+          <a class="btn" href="tel:+41216167575">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>White Horse · Restaurant pub · Avenue d'Ouchy 66, 1006 Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © White Horse · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
