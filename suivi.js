@@ -32,7 +32,7 @@
     var h = document.documentElement.scrollHeight - innerHeight;
     var p = h <= 0 ? 100 : Math.round(scrollY / h * 100);
     paliers.forEach(function (s) {
-      if (p >= s - 2 && !vus[s]) { vus[s] = 1; ev('defilement', { pct: s }); }
+      if (p >= s - 2 && !vus[s]) { vus[s] = 1; ev('defilement:' + s, { pct: s }); }
     });
   }
   addEventListener('scroll', onScroll, { passive: true });
@@ -45,7 +45,7 @@
       entries.forEach(function (e) {
         if (e.isIntersecting) {
           timers.set(e.target, setTimeout(function () {
-            ev('section', { section: nomSection(e.target) });
+            ev('section:' + nomSection(e.target), { section: nomSection(e.target) });
             io.unobserve(e.target);
           }, 1000));
         } else clearTimeout(timers.get(e.target));
@@ -71,7 +71,7 @@
     else if (/^#/.test(href)) type = 'ancre';
     else if (/\.(pdf|jpe?g|png|webp)$/i.test(href)) type = 'fichier';
     else if (/^https?:/i.test(href)) type = 'lien-externe';
-    ev('clic', { type: type, texte: texte, cible: href.slice(0, 120) });
+    ev('clic:' + type, { type: type, texte: texte, cible: href.slice(0, 120) });
   }, true);
 
   /* temps actif (onglet visible) */
@@ -79,6 +79,6 @@
   setInterval(function () {
     if (document.visibilityState !== 'visible') return;
     actif++;
-    if (idx < seuils.length && actif >= seuils[idx]) { ev('temps', { secondes: seuils[idx] }); idx++; }
+    if (idx < seuils.length && actif >= seuils[idx]) { ev('temps:' + seuils[idx], { secondes: seuils[idx] }); idx++; }
   }, 1000);
 })();
