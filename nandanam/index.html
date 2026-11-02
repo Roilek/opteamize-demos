@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nandanam · Cuisine indienne du Kerala · Lausanne</title>
+<meta name="description" content="Nandanam, les Jardins de Krishna : restaurant de cuisine indienne authentique à l'avenue Louis-Ruchonnet 11, Lausanne. Ouvert du mardi au samedi, midi et soir. Réservation par téléphone au 021 312 23 00.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fcf8f1; --bg-2:#f4ecdd; --ink:#241f1a; --muted:#6e6358; --line:#e8dfcf;
+  --saffron:#d98a1e; --saffron-2:#b86f0c; --green:#1e5a3f; --green-2:#133f2c; --rose:#c2456c; --cream:#fff;
+  --head:"Cormorant Garamond",Georgia,serif; --body:Manrope,system-ui,sans-serif; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:600;line-height:1.05}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;color:var(--saffron-2);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--saffron);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--saffron);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--saffron-2);border-color:var(--saffron-2)}
+.btn.ghost{background:transparent;color:var(--green);border-color:var(--green)}
+.btn.ghost:hover{background:var(--green);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(252,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:50px;width:50px;border-radius:50%}
+.brand span{font-family:var(--head);font-size:1.6rem;font-weight:700;line-height:1}
+.brand small{display:block;font-family:var(--body);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--saffron-2);font-weight:700;margin-top:4px}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--saffron)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{padding:70px 0 60px;background:var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6vw,5rem);text-wrap:balance;margin-top:12px}
+.hero h1 em{font-style:italic;color:var(--saffron-2);font-weight:500}
+.hero .lead{font-size:1.15rem;max-width:52ch;margin:18px 0 0;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:var(--saffron-2);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+.hero-pic{position:relative}
+.hero-pic img{aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 16px 16px;width:100%}
+.hero-pic::before{content:"";position:absolute;inset:-14px -14px auto auto;width:60%;height:60%;border:2px solid var(--saffron);border-radius:200px 200px 0 0;z-index:-1;opacity:.5}
+
+.strip{background:var(--green);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:600;font-size:.92rem;letter-spacing:.02em}
+.strip span::before{content:"✦ ";color:var(--saffron)}
+
+.story{padding:90px 0}
+.story .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.story h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin:10px 0 20px;text-wrap:balance}
+.story p{margin:0 0 14px;max-width:60ch}
+.story .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.story .pics img{border-radius:12px;object-fit:cover;aspect-ratio:3/4}
+.story .pics img:nth-child(2){margin-top:40px}
+.story blockquote{margin:22px 0 0;padding-left:18px;border-left:3px solid var(--saffron);font-family:var(--head);font-size:1.5rem;font-style:italic;line-height:1.3;color:var(--green)}
+
+.plats{padding:80px 0;background:var(--bg-2)}
+.plats .head{text-align:center;max-width:64ch;margin:0 auto 40px}
+.plats h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin-top:10px}
+.plats .head p{color:var(--muted)}
+.p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.plat{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.plat img{aspect-ratio:1;object-fit:cover;width:100%}
+.plat div{padding:16px 18px 20px}
+.plat h3{font-size:1.45rem;margin-bottom:6px}
+.plat p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.5}
+.plats .note{text-align:center;margin:30px auto 0;max-width:62ch;color:var(--muted);font-size:.95rem}
+.plats .note b{color:var(--ink)}
+
+.kerala{padding:90px 0}
+.kerala .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px;flex-wrap:wrap}
+.kerala h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin-top:10px}
+.kerala .head p{margin:0;max-width:46ch;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:12px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.mosaic img:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosaic img:nth-child(4){grid-row:span 2}
+.mosaic img:nth-child(6){grid-column:span 2}
+
+.lieu{padding:0 0 90px}
+.lieu .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.lieu h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin:10px 0 18px}
+.lieu p{margin:0 0 14px;color:var(--muted)}
+.lieu .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lieu .pics img{border-radius:12px;object-fit:cover;aspect-ratio:3/4}
+.lieu .pics img.wide{grid-column:span 2;aspect-ratio:16/10}
+
+.equipe{padding:80px 0;background:var(--green);color:#fff}
+.equipe .label{color:var(--saffron)}
+.equipe h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin:10px 0 36px}
+.e-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pers img{aspect-ratio:4/5;object-fit:cover;border-radius:14px;width:100%}
+.pers h3{font-size:1.5rem;margin:14px 0 2px}
+.pers p{margin:0;color:#cfe0d4;font-size:.92rem}
+
+.infos{padding:90px 0}
+.infos h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin:10px 0 36px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--saffron-2);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--saffron)}
+.info .big{font-family:var(--head);font-size:1.9rem;font-weight:700}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+.alert{background:#fff6e6;border:1px solid #f1d9a8;border-radius:10px;padding:10px 14px;font-size:.9rem;margin-top:14px}
+
+footer{background:var(--green-2);color:#b9cfc0;padding:34px 0 28px;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero .wrap,.story .wrap,.lieu .wrap{grid-template-columns:1fr;gap:34px}
+  .hero-pic img{aspect-ratio:4/3;border-radius:16px}
+  .hero-pic::before{display:none}
+  .p-grid{grid-template-columns:1fr 1fr}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .mosaic img:nth-child(1){grid-column:span 2;grid-row:span 2}
+  .mosaic img:nth-child(4){grid-row:span 1}
+  .mosaic img:nth-child(6){grid-column:span 1}
+  .e-grid{grid-template-columns:1fr 1fr 1fr;gap:16px}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:40px;width:40px}
+  .brand span{font-size:1.3rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{padding:36px 0 40px}
+  .hero .quick{gap:12px 22px}
+  .story,.kerala,.infos{padding:50px 0}
+  .plats,.equipe{padding:46px 0}
+  .lieu{padding:0 0 50px}
+  .story .pics img:nth-child(2){margin-top:24px}
+  .p-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .plat div{padding:12px 14px 16px}
+  .plat h3{font-size:1.25rem}
+  .mosaic{grid-auto-rows:130px;gap:8px}
+  .e-grid{grid-template-columns:1fr 1fr}
+  .pers:last-child{grid-column:span 2;max-width:50%}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour le Nandanam, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Nandanam<small>Cuisine indienne · Lausanne</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#histoire">L'histoire</a></li>
+      <li><a href="#plats">La cuisine</a></li>
+      <li><a href="#kerala">Le Kerala</a></li>
+      <li><a href="#lieu">Le restaurant</a></li>
+      <li><a href="#infos">Horaires &amp; réservation</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213122300"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Les Jardins de Krishna · Avenue Louis-Ruchonnet 11</p>
+        <h1>Qui n'a pas rêvé d'entrer dans les <em>Jardins de Krishna</em> ?</h1>
+        <p class="lead">C'est désormais possible. Le Nandanam a pris racine à Lausanne grâce à un homme généreux, solaire et chaleureux, né dans le sud du Kerala. Une cuisine indienne authentique, des épices qui parfument délicatement la salle, et une terrasse aux parasols colorés.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+41213122300">Réserver · 021 312 23 00</a>
+          <a class="btn ghost" href="#plats">Découvrir la cuisine</a>
+        </div>
+        <div class="quick">
+          <div><b>Mardi – samedi</b>11:30 – 14:00 · 18:30 – 21:30</div>
+          <div><b>Dimanche – lundi</b>Fermé</div>
+          <div><b>Réservation</b>Uniquement par téléphone</div>
+        </div>
+      </div>
+      <div class="hero-pic"><img src="img/dosa.jpg" alt="Dosa servi sur un thali en inox" fetchpriority="high"></div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Cuisine du Kerala, Inde du Sud</span><span>Midi &amp; soir, mardi à samedi</span><span>Salle &amp; terrasse</span><span>Commandes par téléphone</span>
+  </div></div>
+
+  <section class="story" id="histoire">
+    <div class="wrap">
+      <div class="pics"><img src="img/pradeep.jpg" alt="Pradeep Chandran, fondateur du Nandanam"><img src="img/epices.jpg" alt="Épices et marché du Kerala"></div>
+      <div>
+        <p class="label">L'histoire</p>
+        <h2>Un rêve né sur la plage de Kovalam.</h2>
+        <p>Né au Kerala, Inde du Sud, Pradeep Chandran est un passionné. Dès l'âge de 22 ans, il tient son propre restaurant sur la plage de la station balnéaire de Kovalam. À son arrivée en Suisse, voici vingt ans, la restauration reste son domaine de prédilection : École hôtelière de Genève, formation postgrade en gestion et comptabilité, expériences diverses dans l'hôtellerie suisse. Une carrière qui se construit pas à pas, dans le but de devenir un jour indépendant.</p>
+        <p>Restaurant de cuisine indienne, le Nandanam est né de cette passion. Les mets qui sortent des mains habiles et inventives de son cuisinier sont aussi délicieux que soigneusement composés. Le Nandanam se réjouit d'accueillir les amateurs de saveurs indiennes authentiques et les simples curieux en quête de découvertes délicates et plaisantes.</p>
+        <blockquote>« Venez donc rêver… yeux grands ouverts, papilles bien éveillées, narines en alerte ! »</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="plats" id="plats">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">La cuisine</p>
+        <h2>Les saveurs du Kerala, dressées avec soin.</h2>
+        <p>Une cuisine du sud de l'Inde, soigneusement composée, aux épices dosées avec finesse. Quelques-unes de nos assiettes :</p>
+      </div>
+      <div class="p-grid">
+        <article class="plat"><img src="img/dosa.jpg" alt="Dosa"><div><h3>Dosa</h3><p>La grande crêpe croustillante de riz et de lentilles du sud de l'Inde.</p></div></article>
+        <article class="plat"><img src="img/tikka.jpg" alt="Chicken tikka"><div><h3>Chicken tikka</h3><p>Poulet mariné aux épices, servi sur feuille de bananier.</p></div></article>
+        <article class="plat"><img src="img/calamari.jpg" alt="Calamars épicés"><div><h3>Calamars</h3><p>Calamars aux épices, dressés à la façon du Nandanam.</p></div></article>
+        <article class="plat"><img src="img/thon.jpg" alt="Thon mi-cuit"><div><h3>Thon</h3><p>Thon aux épices et légumes croquants.</p></div></article>
+      </div>
+      <p class="note"><b>La carte complète est disponible au restaurant et par téléphone.</b> Nous proposons un service en terrasse ainsi qu'en salle.</p>
+    </div>
+  </section>
+
+  <section class="kerala" id="kerala">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="label">Scènes du Kerala</p><h2>Là d'où viennent les parfums.</h2></div>
+        <p>Marchés aux fleurs, temples, pêcheurs et marchands ambulants : les images rapportées du sud de l'Inde qui habillent les murs du restaurant.</p>
+      </div>
+      <div class="mosaic">
+        <img src="img/kerala-3.jpg" alt="Marché aux fleurs au Kerala">
+        <img src="img/kerala-2.jpg" alt="Vache décorée pour une fête">
+        <img src="img/kerala-5.jpg" alt="Potière devant son atelier">
+        <img src="img/kerala-7.jpg" alt="Marchande de fleurs">
+        <img src="img/kerala-4.jpg" alt="Lampe à huile de temple">
+        <img src="img/kerala-8.jpg" alt="Marché aux légumes">
+        <img src="img/kerala-6.jpg" alt="Charrette de glaces sur la plage">
+        <img src="img/kerala-1.jpg" alt="Pigeons sur une place">
+      </div>
+    </div>
+  </section>
+
+  <section class="lieu" id="lieu">
+    <div class="wrap">
+      <div>
+        <p class="label">Le restaurant</p>
+        <h2>Une salle claire, une terrasse colorée.</h2>
+        <p>Carreaux de ciment, boiseries blanches, guirlandes de fleurs et lampes venues d'Inde : une salle lumineuse où les épices parfument délicatement l'air. Aux beaux jours, la terrasse et ses parasols roses et violets accueillent le déjeuner comme le dîner.</p>
+        <p>À deux pas de la gare de Lausanne, avenue Louis-Ruchonnet 11.</p>
+        <a class="btn ghost" href="#infos">Horaires &amp; accès</a>
+      </div>
+      <div class="pics">
+        <img class="wide" src="img/terrasse.jpg" alt="La terrasse vue d'en haut">
+        <img src="img/salle-1.jpg" alt="Table dressée dans la salle">
+        <img src="img/salle-3.jpg" alt="Lampe indienne">
+      </div>
+    </div>
+  </section>
+
+  <section class="equipe">
+    <div class="wrap">
+      <p class="label">L'équipe</p>
+      <h2>Ceux qui vous reçoivent.</h2>
+      <div class="e-grid">
+        <div class="pers"><img src="img/pradeep.jpg" alt="Pradeep Chandran"><h3>Pradeep Chandran</h3><p>Fondateur, né au Kerala</p></div>
+        <div class="pers"><img src="img/cuisinier.jpg" alt="Nishanthan Ganarathnam"><h3>Nishanthan Ganarathnam</h3><p>Cuisinier</p></div>
+        <div class="pers"><img src="img/second.jpg" alt="Kannapiran Kanthaiah"><h3>Kannapiran Kanthaiah</h3><p>Second de cuisine</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; réservation</p>
+      <h2>Nous avons hâte de vous revoir.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Mardi – samedi, midi</td><td>11:30 – 14:00</td></tr>
+            <tr><td>Mardi – samedi, soir</td><td>18:30 – 21:30</td></tr>
+            <tr><td>Dimanche &amp; lundi</td><td>Fermé</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Nandanam<br>Avenue Louis-Ruchonnet 11<br>1003 Lausanne</p>
+          <p class="tip">À cinq minutes à pied de la gare CFF. Métro M2, arrêt Lausanne-Gare.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Nandanam,+Avenue+Louis-Ruchonnet+11,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41213122300">021 312 23 00</a></p>
+          <p><a class="plain" href="mailto:contact@nandanam.ch">contact@nandanam.ch</a></p>
+          <div class="alert">Les réservations se font uniquement par téléphone.</div>
+          <p class="tip"><a class="plain" href="https://www.instagram.com/nandanam_restaurant/" target="_blank" rel="noopener">Instagram</a> · <a class="plain" href="https://www.facebook.com/restaurantnandanam" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Nandanam · Cuisine indienne · Avenue Louis-Ruchonnet 11, 1003 Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Nandanam · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
