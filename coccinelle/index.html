@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Coccinelle Café · Petits déjeuners, brunch et tartines · Rue Pichard, Lausanne</title>
+<meta name="description" content="Coccinelle Café, café-restaurant en zone piétonne au cœur de Lausanne, Rue Pichard 18. Petits déjeuners dès 8.–, brunch, viennoiseries au beurre, jus frais, tartines du midi et pâtisseries maison. Lun–ven 7h–19h, sam 7h–18h. 021 312 08 90.">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fffaf4; --bg-2:#fff1e2; --ink:#22262b; --muted:#687079; --line:#eadfd2;
+  --orange:#ef6a1f; --orange-2:#d4570f; --teal:#1f6e86; --teal-2:#164f61; --cream:#fff4e6;
+  --head:"DM Serif Display",Georgia,serif; --body:"Nunito Sans",system-ui,sans-serif; --wrap:1100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;line-height:1.08}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--orange);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--orange);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--orange-2);border-color:var(--orange-2)}
+.btn.ghost{background:transparent;color:var(--teal);border-color:var(--teal)}
+.btn.ghost:hover{background:var(--teal);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(255,250,244,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{text-decoration:none;display:flex;align-items:center}
+.brand img{height:30px;width:auto}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:700;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--orange)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{position:relative;isolation:isolate;color:#fff;min-height:min(82vh,700px);display:grid;align-items:end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,30,40,.15) 0%,rgba(20,30,40,.35) 50%,rgba(20,30,40,.88) 100%)}
+.hero .wrap{padding:120px 0 54px}
+.hero .label{color:#ffc99a}
+.hero h1{font-size:clamp(2.7rem,6vw,4.9rem);max-width:15ch;text-wrap:balance;margin-top:8px}
+.hero h1 em{color:#ffb36b}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:16px 0 0;color:#f3ede6}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:#ffc99a;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+
+.strip{background:var(--teal);color:#fff;padding:14px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:700;font-size:.9rem}
+.strip span::before{content:"✿ ";color:#ffb36b}
+
+.piliers{padding:70px 0 10px}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pil{position:relative;border-radius:18px;overflow:hidden;min-height:360px;display:grid;align-items:end;isolation:isolate;color:#fff;text-decoration:none}
+.pil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.pil:hover img{transform:scale(1.04)}
+.pil::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(20,30,40,.9) 100%)}
+.pil div{padding:24px}
+.pil h2{font-size:2rem;margin:4px 0 6px}
+.pil p{margin:0;color:#eee6dc;font-size:.95rem}
+.pil .label{color:#ffc99a}
+
+section.block{padding:70px 0}
+.sec-head{max-width:62ch;margin-bottom:34px}
+.sec-head h2{font-size:clamp(2.2rem,4.4vw,3.4rem);margin-top:8px}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.sec-head.center{text-align:center;margin-left:auto;margin-right:auto}
+
+.formules{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.formule{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;position:relative}
+.formule.star{background:var(--teal);color:#fff;border-color:var(--teal)}
+.formule h3{font-size:1.6rem}
+.formule .price{font-family:var(--head);font-size:2.2rem;color:var(--orange);margin:6px 0 14px;line-height:1}
+.formule.star .price{color:#ffb36b}
+.formule ul{margin:0;padding:0;list-style:none;font-size:.95rem;color:var(--muted);flex:1}
+.formule.star ul{color:#dceaf0}
+.formule li{padding:6px 0;border-top:1px dashed var(--line)}
+.formule.star li{border-color:rgba(255,255,255,.2)}
+.formule .tag{position:absolute;top:-12px;right:18px;background:var(--orange);color:#fff;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:5px 10px;border-radius:999px}
+.photos3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:28px}
+.photos3 img{aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+
+.midi{background:var(--bg-2)}
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.m-grid h2{font-size:clamp(2.2rem,4.2vw,3.2rem);margin:8px 0 14px}
+.m-grid p{color:var(--muted);margin:0 0 12px}
+.m-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.m-pics img{border-radius:14px;aspect-ratio:1;object-fit:cover}
+.m-pics img:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.today{background:#fff;border-left:4px solid var(--orange);padding:16px 18px;border-radius:0 12px 12px 0;margin-top:18px}
+.today b{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+
+.gourm{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.g{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.g img{aspect-ratio:1;object-fit:cover}
+.g div{padding:18px 20px 20px}
+.g h3{font-size:1.35rem;margin-bottom:6px}
+.g p{margin:0;color:var(--muted);font-size:.92rem}
+
+.galerie{padding:0 0 70px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gal img:nth-child(1){grid-column:span 2;grid-row:span 2}
+
+.infos{background:var(--teal);color:#fff;padding:80px 0}
+.infos .label{color:#ffb36b}
+.infos h2{font-size:clamp(2.2rem,4.2vw,3.4rem);margin:8px 0 30px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:#ffb36b;font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.2);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.hours td.closed{color:#b8d2dc;font-weight:400}
+.info .btn{margin-top:14px}
+.info .btn.ghost{color:#fff;border-color:#fff}
+.info .btn.ghost:hover{background:#fff;color:var(--teal)}
+.info a.plain{text-decoration:none;border-bottom:2px solid #ffb36b}
+.info .big{font-family:var(--head);font-size:1.8rem}
+.info .tip{font-size:.92rem;color:#cfe1e8;margin-top:10px}
+
+footer{background:var(--teal-2);padding:30px 0 26px;font-size:.88rem;color:#b8d2dc}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .p-grid{grid-template-columns:1fr}
+  .pil{min-height:250px}
+  .formules{grid-template-columns:1fr 1fr}
+  .m-grid{grid-template-columns:1fr;gap:30px}
+  .gourm{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:26px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{min-height:0}
+  .hero .wrap{padding:90px 0 36px}
+  .hero .quick{gap:12px 22px}
+  .piliers{padding:40px 0 0}
+  section.block,.infos{padding:46px 0}
+  .formules{grid-template-columns:1fr}
+  .formule .tag{top:-10px}
+  .photos3{grid-template-columns:1fr 1fr}
+  .photos3 img:last-child{display:none}
+  .gourm{grid-template-columns:1fr}
+  .g{display:grid;grid-template-columns:120px 1fr;align-items:center}
+  .g img{height:100%}
+  .gal{grid-auto-rows:140px}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pil img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Coccinelle Café, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Coccinelle Café"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#dejeuners">Petits déjeuners</a></li>
+      <li><a href="#midi">Le midi</a></li>
+      <li><a href="#gourmandises">Gourmandises</a></li>
+      <li><a href="#infos">Horaires &amp; réservation</a></li>
+    </ul>
+    <a class="btn" href="tel:+41213120890"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Réserver</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="img/brunch.jpg" alt="Table de brunch au Coccinelle Café" fetchpriority="high">
+    <div class="wrap">
+      <p class="label">Café-restaurant · Rue Pichard 18, Lausanne · zone piétonne</p>
+      <h1>Le petit déjeuner <em>en plein cœur</em> de Lausanne.</h1>
+      <p class="lead">Viennoiseries au beurre, jus d'orange pressé à la minute, œufs brouillés au bacon et une large sélection de boissons chaudes. Du lundi au samedi dès 7h, dans une ambiance chaleureuse et décontractée, en salle ou en terrasse.</p>
+      <div class="actions">
+        <a class="btn" href="#dejeuners">Nos formules</a>
+        <a class="btn light" href="tel:+41213120890">Réserver · 021 312 08 90</a>
+      </div>
+      <div class="quick">
+        <div><b>Lundi – vendredi</b>7h – 19h</div>
+        <div><b>Samedi</b>7h – 18h</div>
+        <div><b>Dimanche</b>Fermé</div>
+        <div><b>Adresse</b>Rue Pichard 18, 1003 Lausanne</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Viennoiseries au beurre</span><span>Jus de fruits frais</span><span>Brunch</span><span>Tartines du midi</span><span>Pâtisseries maison</span><span>Terrasse piétonne</span>
+  </div></div>
+
+  <section class="piliers">
+    <div class="wrap p-grid">
+      <a class="pil" href="#dejeuners"><img src="img/croissant.jpg" alt="Croissant et jus d'orange"><div><p class="label">Dès 7h</p><h2>Petits déjeuners</h2><p>Quatre formules, du P'tit Déj à 8.– au brunch complet.</p></div></a>
+      <a class="pil" href="#midi"><img src="img/tartine-saumon.jpg" alt="Tartine au saumon"><div><p class="label">À midi</p><h2>Tartines &amp; suggestions</h2><p>Un service de type brasserie, des tartines qui suivent les saisons.</p></div></a>
+      <a class="pil" href="#gourmandises"><img src="img/tatin.jpg" alt="Tarte tatin et glace vanille"><div><p class="label">L'après-midi</p><h2>Les gourmandises</h2><p>Pâtisseries maison, gaufres liégeoises, pancakes.</p></div></a>
+    </div>
+  </section>
+
+  <section class="block" id="dejeuners">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="label">Nos petits déjeuners</p>
+        <h2>Composez votre matin.</h2>
+        <p>Café, thé ou chocolat dans chaque formule, jus d'orange frais pressé, viennoiseries au beurre. Servis toute la journée.</p>
+      </div>
+      <div class="formules">
+        <div class="formule">
+          <h3>Le P'tit Déj</h3>
+          <div class="price">8.–</div>
+          <ul><li>Café, thé ou chocolat</li><li>Croissant</li><li>Jus d'orange frais</li></ul>
+        </div>
+        <div class="formule">
+          <h3>Le Petit Déjeuner</h3>
+          <div class="price">18.50</div>
+          <ul><li>Café, thé ou chocolat</li><li>Croissant, pain, beurre, confiture</li><li>Yaourt granola maison</li><li>Jus d'orange frais</li></ul>
+        </div>
+        <div class="formule">
+          <h3>Le Petit Déjeuner Complet</h3>
+          <div class="price">29.50</div>
+          <ul><li>Café, thé ou chocolat</li><li>Croissant, pain, beurre, confiture</li><li>Yaourt granola maison</li><li>Œufs brouillés au bacon</li><li>Jus d'orange frais</li></ul>
+        </div>
+        <div class="formule star">
+          <span class="tag">Le favori</span>
+          <h3>Le Brunch Coccinelle</h3>
+          <div class="price">38.50</div>
+          <ul><li>Café, thé ou chocolat</li><li>Croissant, pain, beurre, confiture</li><li>Jus d'orange frais</li><li>Yaourt granola maison</li><li>Œufs brouillés au bacon</li><li>Jambon cru et braisé, gruyère</li><li>Saumon mariné, crème à la ciboulette</li></ul>
+        </div>
+      </div>
+      <div class="photos3">
+        <img src="img/viennoiseries.jpg" alt="Croissant et pain au chocolat">
+        <img src="img/latte.jpg" alt="Latte macchiato">
+        <img src="img/cappuccino.jpg" alt="Cappuccino">
+      </div>
+    </div>
+  </section>
+
+  <section class="block midi" id="midi">
+    <div class="wrap m-grid">
+      <div class="m-pics">
+        <img src="img/salade-crevettes.jpg" alt="Salade aux crevettes">
+        <img src="img/burger.jpg" alt="Burger et pommes grenaille">
+        <img src="img/tartine-saumon.jpg" alt="Tartine saumon et fenouil">
+      </div>
+      <div>
+        <p class="label">Le midi</p>
+        <h2>Des tartines qui suivent les saisons.</h2>
+        <p>Le midi, nous vous proposons un service de type brasserie avec des suggestions quotidiennes et nos fameuses tartines, qui évoluent au rythme des saisons. Salades, burger maison, plats du jour : la carte change, l'ambiance reste.</p>
+        <div class="today"><b>Suggestions du jour</b>Affichées à l'ardoise chaque matin. Pour connaître le plat du jour ou réserver une table en terrasse, appelez-nous au 021 312 08 90.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="gourmandises">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="label">Nos gourmandises</p>
+        <h2>L'après-midi, c'est pâtisserie.</h2>
+        <p>Nos pâtisseries maison accompagnées d'un large choix de boissons gourmandes.</p>
+      </div>
+      <div class="gourm">
+        <div class="g"><img src="img/pains-choc.jpg" alt="Viennoiseries"><div><h3>Les gourmandises du matin</h3><p>Croissant, pain au chocolat, pain aux raisins, croissant aux amandes, œufs brouillés au bacon.</p></div></div>
+        <div class="g"><img src="img/tarte-poires.jpg" alt="Tarte poire chocolat"><div><h3>Les desserts maison</h3><p>Tarte au citron meringuée, brownie au chocolat, tarte poire-pistache-chocolat ou encore le cheesecake.</p></div></div>
+        <div class="g"><img src="img/gaufre.jpg" alt="Gaufre liégeoise"><div><h3>Les gaufres liégeoises</h3><p>Au chocolat, à la confiture ou avec une glace vanille.</p></div></div>
+        <div class="g"><img src="img/pancakes.jpg" alt="Pancakes aux pommes"><div><h3>Les pancakes</h3><p>Au saumon fumé, banane-chocolat, ou avec des fruits et du sirop d'érable.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galerie">
+    <div class="wrap gal">
+      <img src="img/salle-bleue.jpg" alt="La salle, mur bleu et livres">
+      <img src="img/terrasse.jpg" alt="La terrasse en zone piétonne">
+      <img src="img/lustre.jpg" alt="Le lustre">
+      <img src="img/salle-bar.jpg" alt="Le comptoir">
+      <img src="img/facade.jpg" alt="La façade, Rue Pichard">
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; réservation</p>
+      <h2>Rue Pichard 18, en zone piétonne.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Nous sommes ouverts</h3>
+          <table class="hours">
+            <tr><td>Lundi – vendredi</td><td>07:00 – 19:00</td></tr>
+            <tr><td>Samedi</td><td>07:00 – 18:00</td></tr>
+            <tr><td>Dimanche</td><td class="closed">fermé</td></tr>
+          </table>
+          <p class="tip">Petits déjeuners servis toute la journée. Suggestions du midi dès 11h30.</p>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Coccinelle Café<br>Rue Pichard 18<br>1003 Lausanne</p>
+          <p class="tip">À deux pas de la place Saint-François et du métro Flon. Terrasse sur la rue piétonne.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Coccinelle+Caf%C3%A9,+Rue+Pichard+18,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Réserver</h3>
+          <p><a class="plain big" href="tel:+41213120890">021 312 08 90</a></p>
+          <p><a class="plain" href="mailto:info@coccinelle-cafe.ch">info@coccinelle-cafe.ch</a></p>
+          <p class="tip">Par téléphone ou par e-mail, en indiquant la date, l'heure et le nombre de personnes. <a class="plain" href="https://www.instagram.com/coccinellecafelausanne/" target="_blank" rel="noopener">Instagram</a> · <a class="plain" href="https://www.facebook.com/CoccinelleCafe" target="_blank" rel="noopener">Facebook</a></p>
+          <a class="btn" href="tel:+41213120890">Appeler</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Coccinelle Café · Rue Pichard 18, 1003 Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Coccinelle Café · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
