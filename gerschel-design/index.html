@@ -60,6 +60,15 @@ header{position:sticky;top:0;z-index:30;background:rgba(13,11,9,.92);backdrop-fi
 .proj .n{font-family:var(--head);color:var(--wood);font-size:1rem}
 .proj h3{font-size:1.6rem;margin-top:30px}
 .work .note{margin-top:22px;color:var(--muted);font-size:.95rem}
+.ig{padding:90px 0}
+.ig h2{font-size:clamp(2.2rem,4.5vw,3.4rem);margin:12px 0 34px}
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.ig-grid figure{margin:0;background:#fff;border:1px solid var(--line);grid-column:span 2}
+.ig-grid figure.wide{grid-column:span 4}
+.ig-grid img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.ig-grid figure.wide img{aspect-ratio:auto;height:calc(100% - 41px)}
+.ig-grid figcaption{padding:10px 14px;font-size:.85rem;color:var(--muted)}
+.ig .more{margin-top:26px}
 .contact{padding:90px 0;background:var(--night);color:#f3ebe0;text-align:center}
 .contact .label{color:#e0a467}
 .contact h2{font-size:clamp(2.2rem,5vw,3.8rem);margin:14px auto 18px;max-width:18ch;font-weight:300}
@@ -72,11 +81,17 @@ footer{background:#000;color:#8f8476;padding:28px 0;font-size:.86rem}
   .hero .wrap{min-height:0;padding:50px 0}
   .hero figure img{max-height:420px}
   .w-grid{grid-template-columns:1fr 1fr}
+  .ig-grid{grid-template-columns:1fr 1fr}
+  .ig-grid figure,.ig-grid figure.wide{grid-column:span 1}
+  .ig-grid figure.wide{grid-column:1/-1}
+  .ig-grid figure:nth-child(-n+2){order:1}
+  .ig-grid figure.wide{order:2}
+  .ig-grid figure:nth-child(3),.ig-grid figure:nth-child(5){order:3}
 }
 @media (max-width:640px){
   .wrap{width:min(var(--wrap),100% - 32px)}
   .menu{display:none}
-  .about,.work,.contact{padding:56px 0}
+  .about,.work,.ig,.contact{padding:56px 0}
   .w-grid{grid-template-columns:1fr}
   .proj{min-height:0}
   .proj h3{margin-top:14px}
@@ -91,6 +106,7 @@ footer{background:#000;color:#8f8476;padding:28px 0;font-size:.86rem}
     <ul class="menu">
       <li><a href="#about">Home</a></li>
       <li><a href="#work">My Work</a></li>
+      <li><a href="#instagram">Instagram</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -135,6 +151,22 @@ footer{background:#000;color:#8f8476;padding:28px 0;font-size:.86rem}
         <article class="proj"><span class="n">03</span><h3>Rabbit's Window</h3></article>
         <article class="proj"><span class="n">04</span><h3>Culinary Encyclopedia</h3></article>
       </div>
+    </div>
+  </section>
+
+
+  <section class="ig" id="instagram">
+    <div class="wrap">
+      <p class="label">Instagram</p>
+      <h2>@gerscheldesign</h2>
+      <div class="ig-grid">
+        <figure><img src="img/ig-2019-04-18.jpg" alt="Photo by Giulia Gerschel on April 18, 2019" loading="lazy"><figcaption>April 18, 2019</figcaption></figure>
+        <figure><img src="img/ig-2018-03-03.jpg" alt="Photo by Giulia Gerschel on March 3, 2018" loading="lazy"><figcaption>March 3, 2018</figcaption></figure>
+        <figure><img src="img/ig-2017-11-09b.jpg" alt="Photo by Giulia Gerschel on November 9, 2017" loading="lazy"><figcaption>November 9, 2017</figcaption></figure>
+        <figure class="wide"><img src="img/ig-2018-01-27.jpg" alt="Photo by Giulia Gerschel on January 27, 2018" loading="lazy"><figcaption>January 27, 2018</figcaption></figure>
+        <figure><img src="img/ig-2017-11-09a.jpg" alt="Photo by Giulia Gerschel on November 9, 2017" loading="lazy"><figcaption>November 9, 2017</figcaption></figure>
+      </div>
+      <a class="btn more" href="https://www.instagram.com/gerscheldesign/" target="_blank" rel="noopener">See on Instagram</a>
     </div>
   </section>
 

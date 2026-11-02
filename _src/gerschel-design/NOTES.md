@@ -9,3 +9,4 @@ Démo en anglais (site d'origine en anglais). Projets affichés en cartes titre 
 À noter : profil d'étudiante aux États-Unis, pas un commerce lausannois.
 
 Amie d'Elior : surprise, PAS dans le catalogue, pas de prospection. Textes uniquement repris de l'archive et de la bio Instagram, aucun ajout.
+- 2 nov. 2026 : Giulia est d'accord pour reprendre ses photos Instagram. 5 posts récupérés depuis la page publique du profil (vue navigateur), légendes = dates seulement (alt « Photo by Giulia Gerschel on … ») : table bois + verre (18 avr. 2019), étagère noyer (3 mars 2018), atelier (27 janv. 2018), lampe + étagère à pots (9 nov. 2017). Aucun nom de projet attribué aux photos.
