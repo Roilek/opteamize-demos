@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mya-Psy · Cabinet de psychiatrie et psychothérapie · Lausanne</title>
+<meta name="description" content="Mya-Psy, cabinet de consultations en psychiatrie et psychothérapie à Lausanne, avenue Louis-Ruchonnet 12. Thérapie narrative et systémique : individuelle, couple, famille, sexologie. Consultations prises en charge par l'assurance de base. Rendez-vous par e-mail.">
+<link rel="icon" href="img/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,300;1,7..72,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7f1; --bg-2:#f3eadf; --ink:#2b221c; --muted:#6f625a; --line:#e6dbcf;
+  --ochre:#b9552a; --ochre-2:#95411f; --ochre-soft:#f6e3d6; --sand:#e4c9a8; --cream:#fff;
+  --head:Literata,Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --wrap:1040px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17.5px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;line-height:1.12}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ochre);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--ochre);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--ochre);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--ochre-2);border-color:var(--ochre-2)}
+.btn.ghost{background:transparent;color:var(--ochre-2);border-color:var(--ochre)}
+.btn.ghost:hover{background:var(--ochre);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(251,247,241,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:46px;width:46px;border-radius:50%}
+.brand span{font-family:var(--head);font-size:1.4rem;font-weight:500;letter-spacing:.04em}
+.brand small{display:block;font-family:var(--body);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:2px}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--ochre)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{padding:80px 0 70px;background:radial-gradient(900px 500px at 85% 20%,var(--ochre-soft) 0%,transparent 60%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5vw,3.9rem);text-wrap:balance;margin-top:12px;font-weight:300}
+.hero h1 em{font-style:italic;color:var(--ochre-2)}
+.hero .lead{font-size:1.12rem;max-width:56ch;margin:18px 0 0;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:var(--ochre);font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+.emblem{display:grid;place-items:center}
+.emblem img{width:min(320px,80%);border-radius:50%;box-shadow:0 20px 50px rgba(185,85,42,.18)}
+
+.strip{background:var(--ochre-2);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:600;font-size:.9rem}
+.strip span::before{content:"◦ ";color:var(--sand)}
+
+.recit{padding:90px 0 30px}
+.recit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.recit h2{font-size:clamp(1.9rem,3.8vw,2.8rem);margin:10px 0 18px}
+.recit p{margin:0 0 14px}
+.recit .pull{font-family:var(--head);font-style:italic;font-size:1.5rem;line-height:1.35;color:var(--ochre-2);padding:26px 30px;border-left:3px solid var(--ochre);background:var(--bg-2);margin:0}
+.recit .pull small{display:block;font-family:var(--body);font-style:normal;font-size:.85rem;color:var(--muted);margin-top:12px;letter-spacing:.04em}
+
+.prest{padding:60px 0 90px}
+.prest .head{max-width:60ch;margin-bottom:30px}
+.prest h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 12px}
+.prest .head p{color:var(--muted);margin:0}
+.p-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.p{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px 24px}
+.p b{font-family:var(--head);font-weight:500;font-size:1.15rem;display:block;line-height:1.25}
+.p span{display:block;color:var(--muted);font-size:.9rem;margin-top:6px}
+.p i{display:block;width:34px;height:3px;background:var(--ochre);margin-bottom:14px;border-radius:2px}
+.pratique{margin-top:26px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.pr{background:var(--ochre-soft);border-radius:14px;padding:22px 24px;font-size:.95rem}
+.pr h3{font-family:var(--body);font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ochre-2);font-weight:700;margin-bottom:8px}
+.pr p{margin:0}
+.pr a{text-decoration:none;border-bottom:1px solid var(--ochre)}
+
+.valeurs{padding:90px 0;background:var(--ink);color:#f4ebe2}
+.valeurs .label{color:var(--sand)}
+.valeurs h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 30px;font-weight:300}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 50px}
+.v{display:flex;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14);font-size:.98rem}
+.v b{font-family:var(--head);color:var(--sand);font-weight:400;min-width:28px;font-size:1.1rem}
+.valeurs blockquote{margin:34px 0 0;font-family:var(--head);font-style:italic;font-size:1.25rem;color:var(--sand);max-width:60ch}
+.valeurs blockquote small{display:block;font-family:var(--body);font-style:normal;font-size:.85rem;color:#c9b9a8;margin-top:8px}
+
+.equipe{padding:90px 0}
+.equipe .wrap{display:grid;grid-template-columns:260px 1fr;gap:50px;align-items:start}
+.card-p{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 26px;text-align:center;position:sticky;top:100px}
+.card-p img{width:140px;height:140px;border-radius:50%;object-fit:cover;margin:0 auto 14px}
+.card-p h3{font-size:1.5rem}
+.card-p .role{color:var(--muted);font-size:.92rem;margin:6px 0 14px}
+.card-p dl{margin:0;text-align:left;font-size:.9rem;border-top:1px solid var(--line);padding-top:12px}
+.card-p dt{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ochre);font-weight:700;margin-top:10px}
+.card-p dd{margin:2px 0 0}
+.bio h2{font-size:clamp(1.9rem,3.8vw,2.8rem);margin:10px 0 18px}
+.bio p{margin:0 0 14px;max-width:66ch}
+.bio details{margin-top:6px}
+.bio summary{cursor:pointer;color:var(--ochre-2);font-weight:600;list-style:none;display:inline-flex;align-items:center;gap:8px}
+.bio summary::-webkit-details-marker{display:none}
+.bio summary::after{content:"+";font-size:1.3rem;line-height:1}
+.bio details[open] summary::after{content:"–"}
+.bio details p{margin-top:14px}
+
+.infos{padding:90px 0;background:var(--bg-2)}
+.infos h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 36px}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ochre);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--ochre)}
+.info .big{font-family:var(--head);font-size:1.5rem}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+.info .btn{margin-top:14px}
+
+footer{background:#1f1813;color:#b7a899;padding:34px 0 28px;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero .wrap,.recit .wrap{grid-template-columns:1fr;gap:34px}
+  .emblem{order:-1}
+  .emblem img{width:200px}
+  .p-grid{grid-template-columns:1fr 1fr}
+  .pratique{grid-template-columns:1fr}
+  .v-grid{grid-template-columns:1fr}
+  .equipe .wrap{grid-template-columns:1fr}
+  .card-p{position:static}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16.5px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:38px;width:38px}
+  .brand span{font-size:1.2rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero{padding:40px 0 44px}
+  .hero .quick{gap:12px 22px}
+  .recit{padding:50px 0 10px}
+  .prest{padding:40px 0 50px}
+  .p-grid{grid-template-columns:1fr}
+  .valeurs,.equipe,.infos{padding:50px 0}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour le cabinet Mya-Psy, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span>Mya-Psy<small>Psychiatrie · Psychothérapie · Lausanne</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#recit">Le cabinet</a></li>
+      <li><a href="#prestations">Prestations</a></li>
+      <li><a href="#valeurs">Nos valeurs</a></li>
+      <li><a href="#equipe">L'équipe</a></li>
+      <li><a href="#infos">Contact</a></li>
+    </ul>
+    <a class="btn" href="mailto:contact@mya-psy.ch">Demander un rendez-vous</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Cabinet de consultations · Avenue Louis-Ruchonnet 12, Lausanne</p>
+        <h1>Un nombre illimité d'histoires <em>pour se raconter autrement.</em></h1>
+        <p class="lead">Notre cabinet est formé par des médecins psychiatres et des psychologues. Mya-Psy pratique principalement la thérapie narrative, une approche interactive et créative où la personne et le problème sont deux entités différentes, et où thérapeute et client explorent ensemble un récit dans lequel la personne se sent plus libre.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:contact@mya-psy.ch">Prendre rendez-vous par e-mail</a>
+          <a class="btn ghost" href="#prestations">Nos prestations</a>
+        </div>
+        <div class="quick">
+          <div><b>Remboursement</b>Assurance de base</div>
+          <div><b>Téléphone</b>021 323 12 12</div>
+          <div><b>Formation</b>Cabinet reconnu par l'ISFM</div>
+        </div>
+      </div>
+      <div class="emblem"><img src="img/logo.jpg" alt="Logo Mya-Psy : des personnes autour d'un feu"></div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Thérapie narrative &amp; systémique</span><span>Adultes et adolescent·e·s dès 16 ans</span><span>Couples et familles</span><span>Français · español · English</span>
+  </div></div>
+
+  <section class="recit" id="recit">
+    <div class="wrap">
+      <div>
+        <p class="label">Le cabinet</p>
+        <h2>Si la vie était comme le sac de Mary Poppins…</h2>
+        <p>Un sac ordinaire, mais qui accueille un nombre infini d'histoires. Chaque jour, à chaque instant, on pourrait choisir l'histoire que nous souhaitons raconter pour dire qui nous sommes. Ainsi a été créé le cabinet Mya-Psy, avec la conviction qu'il existe un nombre illimité d'histoires pour se raconter autrement, et avec l'intention de créer un espace où tous les récits et les personnes sont les bienvenus.</p>
+        <p>La thérapie narrative, fondée par Michael White (Australie) et David Epston (Nouvelle-Zélande), pense que chaque personne est façonnée par une multiplicité de récits. La vie nous amène par moments à ne nous raconter qu'à travers le discours qui nourrit le problème, et nous sentons notre identité réduite au problème. Dans l'approche narrative, thérapeute et client sont des explorateurs qui travaillent ensemble pour apprendre à connaître le problème et trouver un récit de la personne dans lequel elle se sent plus confortable et libérée.</p>
+        <p>Au plaisir de vous accueillir au sein de notre cabinet pour parcourir un bout de votre chemin ensemble.</p>
+      </div>
+      <blockquote class="pull">« MYA veut dire “terre” et “ancrage” en langue aborigène australienne. Le logo, inspiré par l'ocre rouge de cette terre de l'autre bout du monde, représente des personnes autour d'un feu, partageant un moment commun pour raconter leurs histoires. »<small>Hommage aux origines de l'approche narrative</small></blockquote>
+    </div>
+  </section>
+
+  <section class="prest" id="prestations">
+    <div class="wrap">
+      <div class="head"><p class="label">Prestations</p><h2>Ce que propose le cabinet.</h2><p>Toutes nos consultations, avec un·e psychiatre ou un·e psychologue, sont prises en charge par l'assurance de base.</p></div>
+      <div class="p-grid">
+        <div class="p"><i></i><b>Thérapie individuelle</b><span>Adultes et adolescent·e·s dès 16 ans, avec accord des parents</span></div>
+        <div class="p"><i></i><b>Thérapie de couple</b></div>
+        <div class="p"><i></i><b>Thérapie de famille</b></div>
+        <div class="p"><i></i><b>Consultations sexologiques</b></div>
+        <div class="p"><i></i><b>Prescription de médication psychiatrique</b></div>
+      </div>
+      <div class="pratique">
+        <div class="pr"><h3>Prise de rendez-vous</h3><p>Les rendez-vous se prennent par e-mail à <a href="mailto:contact@mya-psy.ch">contact@mya-psy.ch</a>. Un·e thérapeute vous appellera dès que possible pour convenir d'un rendez-vous.</p></div>
+        <div class="pr"><h3>Prise en charge</h3><p>Toutes nos consultations (psychiatre ou psychologue) sont prises en charge par l'assurance de base.</p></div>
+        <div class="pr"><h3>Politique d'annulation</h3><p>Tout rendez-vous non décommandé 48 h ouvrables à l'avance sera facturé au tarif unique de 50.–. Les séances manquées sont à la charge des client·e·s et ne sont pas prises en charge par l'assurance.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="valeurs" id="valeurs">
+    <div class="wrap">
+      <p class="label">Nos valeurs</p>
+      <h2>Les thérapeutes du cabinet Mya-Psy s'engagent à :</h2>
+      <div class="v-grid">
+        <div class="v"><b>01</b><span>Accueillir et respecter chaque personne, avec son histoire, son identité, ses problèmes et ses demandes.</span></div>
+        <div class="v"><b>02</b><span>Aller avec curiosité et ouverture à la rencontre de la diversité et de la richesse de chaque personne.</span></div>
+        <div class="v"><b>03</b><span>Donner à chaque personne le pouvoir de se positionner quant à son bien-être et de s'autodéterminer.</span></div>
+        <div class="v"><b>04</b><span>Avoir confiance en le potentiel et les ressources de la personne.</span></div>
+        <div class="v"><b>05</b><span>Créer une relation de confiance et en prendre soin, pour que la personne se sente libre de s'exprimer à tout moment.</span></div>
+        <div class="v"><b>06</b><span>Poser un regard respectueux et bienveillant sur les discours et les histoires de vie propres à chaque personne.</span></div>
+        <div class="v"><b>07</b><span>Avoir une position en faveur de la déstigmatisation des soins psychiatriques et des personnes en souffrance.</span></div>
+        <div class="v"><b>08</b><span>Élaborer un accompagnement personnalisé qui respecte les objectifs conjointement définis.</span></div>
+        <div class="v"><b>09</b><span>Faire preuve de transparence et de confiance tout le long du parcours thérapeutique.</span></div>
+        <div class="v"><b>10</b><span>Respecter le code déontologique de notre organisme professionnel.</span></div>
+        <div class="v"><b>11</b><span>Garantir des soins de qualité par la supervision, la formation et le développement personnel continu.</span></div>
+        <div class="v"><b>12</b><span>Tenir compte de nos limites personnelles et professionnelles, et respecter nos champs de compétence.</span></div>
+        <div class="v"><b>13</b><span>Exercer notre métier avec compétence, plaisir et créativité sans cesse renouvelés.</span></div>
+      </div>
+      <blockquote>« On ne conserve pas des valeurs. On les transcende sans cesse. Sinon, elles meurent d'elles-mêmes. »<small>Christian Boiron</small></blockquote>
+    </div>
+  </section>
+
+  <section class="equipe" id="equipe">
+    <div class="wrap">
+      <div class="card-p">
+        <img src="img/carla.png" alt="Dre Carla Garcia">
+        <h3>Dre Carla Garcia</h3>
+        <p class="role">Docteure, médecin psychiatre psychothérapeute FMH</p>
+        <dl>
+          <dt>Approche</dt><dd>Systémique et narrative</dd>
+          <dt>Langues parlées</dt><dd>Espagnol, français, anglais</dd>
+        </dl>
+      </div>
+      <div class="bio">
+        <p class="label">L'équipe</p>
+        <h2>Réunir la créativité et la liberté d'expression.</h2>
+        <p>Je suis née en Espagne, plus précisément à Tenerife, cinq ans après la fin de la dictature espagnole. Aînée de ma fratrie, je suis issue de parents qui mettent en question les normes imposées par la précédente dictature et qui défendent leurs valeurs et leur liberté de choix. Ils me transmettent l'importance de vivre en accord avec ce qui est précieux pour moi et de ne pas avoir peur de défendre mes idées, même si elles sont rendues marginales par le discours dominant.</p>
+        <p>Je décide d'être médecin pour devenir psychiatre car la manière dont notre vie est modelée par nos pensées m'a toujours fascinée. J'étudie alors la médecine entre Tenerife, Bruxelles et Madrid. Avant de devenir psychiatre, je pars travailler comme médecin généraliste sur une petite île de pêcheurs où je suis le seul médecin. Là-bas, j'apprends l'importance de la relation humaine et je découvre à quel point nos récits sont fortement modelés par la culture et le contexte dans lesquels nous vivons.</p>
+        <details>
+          <summary>Lire la suite du parcours</summary>
+          <p>Grâce à ma première année comme médecin assistant en psychiatrie à Neuchâtel, je découvre l'approche systémique, qui me captive par son regard social et holistique sur l'être humain. Je me forme comme psychothérapeute systémicienne à travers une formation de quatre ans à Genève. Pendant cette formation postgrade, je découvre l'approche narrative, et je me forme une semaine à Londres en 2013 puis une année à Genève en 2016 pour devenir praticienne narrative.</p>
+          <p>Parallèlement, je poursuis ma formation de psychiatrie dans différents hôpitaux et centres ambulatoires des cantons de Fribourg, Genève et Vaud. Toujours intéressée par la psychiatrie sociale et la discrimination sous toutes ses formes, j'obtiens en 2018 ma thèse doctorale à l'Université de Lausanne autour d'un questionnaire qui mesure la discrimination de la population générale envers la psychiatrie. Je travaille ensuite comme médecin cheffe de clinique dans le service de psychiatrie communautaire du CHUV, de 2012 jusqu'à l'ouverture de ce cabinet, avec toujours comme objectif la déstigmatisation de la maladie psychique et la réinsertion sociale de la personne.</p>
+          <p>L'approche narrative m'a permis de réunir la créativité et la liberté d'expression : la créativité à travers les différents outils utilisés pour explorer le problème et chercher des histoires alternatives ; la liberté d'expression en allant chercher avec le client des narrations identitaires qui ont été marginalisées et oubliées par le discours dominant.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <h2>Avenue Louis-Ruchonnet 12, 1003 Lausanne.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Rendez-vous</h3>
+          <p><a class="plain big" href="mailto:contact@mya-psy.ch">contact@mya-psy.ch</a></p>
+          <p class="tip">Écrivez-nous par e-mail : un·e thérapeute vous rappelle dès que possible pour convenir d'un rendez-vous.</p>
+          <a class="btn" href="mailto:contact@mya-psy.ch">Écrire au cabinet</a>
+        </div>
+        <div class="info">
+          <h3>Téléphone</h3>
+          <p><a class="plain big" href="tel:+41213231212">021 323 12 12</a></p>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Cabinet Mya-Psy<br>Avenue Louis-Ruchonnet 12<br>1003 Lausanne</p>
+          <a class="btn light" href="https://maps.google.com/?q=Avenue+Louis-Ruchonnet+12,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Mya-Psy · Avenue Louis-Ruchonnet 12, 1003 Lausanne · 021 323 12 12</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Textes et logo © Mya-Psy · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maxi Coiffure · Salon de coiffure · Morges</title>
+<meta name="description" content="Maxi Coiffure, salon de coiffure familial à Morges, Rue de la Gare 24. Coiffure femme, homme et enfant, colorations, Head Spa Igloo, Deep Shoot, barber service. Mardi–vendredi 8h30–18h, samedi 8h30–15h.">
+<link rel="icon" href="img/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8fb; --bg-2:#f3ebf3; --ink:#1c161c; --muted:#6c5f6b; --line:#e8dde8;
+  --plum:#a3418d; --plum-2:#7d2f6b; --plum-soft:#f5e4f1; --black:#121012;
+  --head:Quicksand,system-ui,sans-serif; --body:Inter,system-ui,sans-serif; --wrap:1100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:600;line-height:1.1}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--plum);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--plum);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--plum);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--plum-2);border-color:var(--plum-2)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{background:#fff;color:var(--ink)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:var(--black);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand img{height:52px;width:auto}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:500;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--plum)}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.3);border-radius:8px;width:42px;height:42px;cursor:pointer;color:#fff}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+.hero{background:var(--black);color:#fff;padding:60px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero .label{color:#e3a6d6}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.4rem);margin-top:12px;text-wrap:balance}
+.hero h1 span{color:#d77fc3}
+.hero .lead{font-size:1.08rem;max-width:54ch;margin:18px 0 0;color:#d9cfd8}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:.95rem}
+.hero .quick b{display:block;color:#e3a6d6;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px;font-weight:600}
+.hero-pic img{aspect-ratio:4/5;object-fit:cover;border-radius:24px}
+.strip{background:var(--plum);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:600;font-size:.9rem}
+.strip span::before{content:"✂ "}
+.services{padding:80px 0 60px}
+.services h2,.prix h2,.salon h2,.infos h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 26px}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.svc img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.svc div{padding:18px 20px 22px}
+.svc h3{font-size:1.3rem;margin-bottom:6px}
+.svc p{margin:0;color:var(--muted);font-size:.92rem}
+.zoom{padding:0 0 80px}
+.z-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.z{background:var(--plum-soft);border-radius:20px;padding:28px 30px}
+.z h3{font-size:1.6rem;margin:8px 0 10px}
+.z p{margin:0 0 10px}
+.z ul{margin:6px 0 0;padding-left:18px}
+.z .tag{display:inline-block;background:#fff;border-radius:999px;padding:4px 12px;font-size:.78rem;font-weight:600;color:var(--plum-2)}
+.prix{padding:80px 0;background:var(--bg-2)}
+.prix .head{text-align:center;max-width:60ch;margin:0 auto}
+.prix .head p{color:var(--muted);margin-top:-12px}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:72px;z-index:10;background:var(--bg-2);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--plum);color:var(--plum)}
+.p-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:16px}
+.block{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px;scroll-margin-top:140px;overflow-x:auto}
+.block h3{font-size:1.5rem;color:var(--plum-2);margin-bottom:8px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right;padding:6px 4px;font-weight:600;white-space:nowrap}
+th:first-child{text-align:left}
+td{padding:7px 4px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+td:first-child{text-align:left;white-space:normal;font-weight:500}
+tr.sub td{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--plum);font-weight:600;padding-top:14px}
+.prix .legal{text-align:center;color:var(--muted);font-size:.88rem;margin-top:22px}
+.salon{padding:80px 0}
+.salon .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.salon p{margin:0 0 12px}
+.salon img{border-radius:20px;aspect-ratio:1;object-fit:cover}
+.infos{padding:80px 0;background:var(--black);color:#fff}
+.infos .label{color:#e3a6d6}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:#e3a6d6;font-weight:600;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+.hours td{border-top:0;border-bottom:1px solid rgba(255,255,255,.15);padding:8px 0;font-weight:400}
+.hours td:last-child{font-weight:600}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--plum)}
+.info .big{font-family:var(--head);font-size:1.7rem;font-weight:700}
+.info .btn{margin-top:14px}
+.info .tip{color:#bfb3be;font-size:.92rem}
+footer{background:#000;color:#a99ea8;padding:34px 0 28px;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+@media (max-width:960px){
+  .hero .wrap,.salon .wrap{grid-template-columns:1fr;gap:34px}
+  .s-grid{grid-template-columns:1fr 1fr}
+  .z-grid,.p-grid{grid-template-columns:1fr}
+  .infos-grid{grid-template-columns:1fr 1fr}
+  .hero-pic img{aspect-ratio:4/3}
+}
+@media (max-width:760px){
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:44px}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--black);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid rgba(255,255,255,.12)}
+  .hero{padding:36px 0 44px}
+  .s-grid{grid-template-columns:1fr}
+  .services,.prix,.salon,.infos{padding:50px 0}
+  .zoom{padding:0 0 50px}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav a{white-space:nowrap}
+  .block{padding:18px 14px}
+  table{font-size:.82rem}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+</style>
+</head>
+<body>
+<div class="demo-banner">Proposition de nouveau site pour Maxi Coiffure, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt="Maxi Coiffure"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#services">Prestations</a></li>
+      <li><a href="#prix">Liste des prix</a></li>
+      <li><a href="#salon">Le salon</a></li>
+      <li><a href="#infos">Horaires &amp; contact</a></li>
+    </ul>
+    <a class="btn" href="https://salonkee.ch/salon/maxi-coiffure-morges" target="_blank" rel="noopener">Prendre rendez-vous</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Rue de la Gare 24 · Morges</p>
+        <h1>Votre salon familial, <span>à deux pas de la gare.</span></h1>
+        <p class="lead">Depuis plus de 24 ans, Maxi Coiffure accueille dames, messieurs et enfants dans une ambiance chaleureuse et familiale. Coupe, brushing, mise en plis, mariage, coloration, ondulation, soins du cuir chevelu et barber service.</p>
+        <div class="actions">
+          <a class="btn" href="https://salonkee.ch/salon/maxi-coiffure-morges" target="_blank" rel="noopener">Réserver en ligne</a>
+          <a class="btn ghost" href="tel:+41218016941">021 801 69 41</a>
+        </div>
+        <div class="quick">
+          <div><b>Mardi – vendredi</b>8h30 – 18h non-stop</div>
+          <div><b>Samedi</b>8h30 – 15h non-stop</div>
+          <div><b>Lundi</b>fermé</div>
+        </div>
+      </div>
+      <div class="hero-pic"><img src="img/cheveux.jpg" alt="Brushing ondulé sur cheveux longs" fetchpriority="high"></div>
+    </div>
+  </section>
+  <div class="strip"><div class="wrap"><span>Salon formateur, brevet fédéral</span><span>Salon climatisé</span><span>Carte et Twint acceptés</span><span>Extensions Hairdreams</span></div></div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <p class="label">Prestations</p>
+      <h2>Pour un style parfait !</h2>
+      <div class="s-grid">
+        <article class="svc"><img src="img/cheveux.jpg" alt=""><div><h3>Coiffure femme &amp; homme</h3><p>Coupe, brushing, mise en plis, mariage, coloration, ondulation.</p></div></article>
+        <article class="svc"><img src="img/deepshoot.jpg" alt="Avant et après Deep Shoot"><div><h3>Deep Shoot</h3><p>Soin de renforcement, contre la calvitie, pour une chevelure plus dense et volumineuse.</p></div></article>
+        <article class="svc"><img src="img/igloo.jpg" alt="Soin Head Spa Igloo"><div><h3>Head Spa Igloo</h3><p>Revitalisation du cuir chevelu : une expérience fraîcheur qui détoxifie et régénère immédiatement.</p></div></article>
+        <article class="svc"><img src="img/barber.jpg" alt="Barber service"><div><h3>Barber service</h3><p>Une gamme complète dans l'art du grooming.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="zoom">
+    <div class="wrap z-grid">
+      <div class="z">
+        <span class="tag">10 séances · 15 min · entretien 3–4× par an</span>
+        <h3>Deep Shoot, renforcement capillaire</h3>
+        <p>Le Deep Shoot renforce et embellit les cheveux, les rendant plus brillants et faciles à coiffer. Il favorise une chevelure plus dense et volumineuse, encourage la repousse même en cas de calvitie, et apaise et hydrate le cuir chevelu.</p>
+        <p>Le traitement s'effectue par picotements multiples de l'ensemble du cuir chevelu avec le sérum Deep Shoot : une séance d'environ 15 minutes par semaine pendant 8 semaines, puis 2 séances espacées d'un mois. Très doux, sans douleur et non invasif.</p>
+        <p><strong>Pour qui ?</strong> Hommes et femmes de tout âge en cas de diminution de la densité capillaire, après une grossesse, une chimiothérapie, une greffe, ou pour densifier la barbe. Demandez-nous conseil au préalable.</p>
+      </div>
+      <div class="z">
+        <span class="tag">Purifiant · Dynamisant · Oxygénant · Réparateur</span>
+        <h3>Head Spa Igloo</h3>
+        <p>Traitement conçu spécialement pour revitaliser en profondeur votre cuir chevelu, une expérience de fraîcheur intense en quatre étapes :</p>
+        <ul>
+          <li><strong>Purification :</strong> nettoyage en profondeur qui élimine impuretés et résidus de produits.</li>
+          <li><strong>Dynamisation :</strong> des ingrédients stimulants réveillent la circulation et les racines.</li>
+          <li><strong>Oxygénation :</strong> les follicules respirent mieux, pour une chevelure plus saine.</li>
+          <li><strong>Réparation :</strong> des agents réparateurs nourrissent et apaisent le cuir chevelu.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="prix" id="prix">
+    <div class="wrap">
+      <div class="head"><p class="label">Liste des prix 2026</p><h2>Des prix clairs, en ligne.</h2><p>Prix affichés en francs, TVA incluse.</p></div>
+      <nav class="sec-nav" aria-label="Catégories"><a href="#p-dames">Dames</a><a href="#p-messieurs">Messieurs</a><a href="#p-enfants">Filles &amp; garçons</a><a href="#p-couleurs">Colorations</a><a href="#p-divers">Ondulation &amp; divers</a></nav>
+      <div class="p-grid">
+        <div class="block" id="p-dames">
+          <h3>Dames</h3>
+          <table>
+            <tr><th></th><th>Court</th><th>Moyen</th><th>Long</th><th>Très long</th><th>Extra</th></tr>
+            <tr><td>Brushing</td><td>40.–</td><td>43.–</td><td>50.–</td><td>65.–</td><td>74.–</td></tr>
+            <tr><td>Mise en plis</td><td>40.–</td><td>43.–</td><td>50.–</td><td>65.–</td><td>74.–</td></tr>
+            <tr><td>Coupe brushing</td><td>72.–</td><td>76.–</td><td>82.–</td><td>92.–</td><td>97.–</td></tr>
+            <tr><td>Coupe séchage</td><td>63.–</td><td>67.–</td><td>72.–</td><td>77.–</td><td>82.–</td></tr>
+            <tr><td>Coupe sans séchage</td><td>45.–</td><td>45.–</td><td>50.–</td><td>50.–</td><td>55.–</td></tr>
+            <tr><td>Séchage naturel</td><td>25.–</td><td>30.–</td><td>35.–</td><td>35.–</td><td>40.–</td></tr>
+            <tr><td>Supplément brushing</td><td>15.–</td><td>20.–</td><td>20.–</td><td></td><td></td></tr>
+            <tr><td>Frange</td><td>5.–</td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>Botox au caviar, avec brushing</td><td>85.–</td><td></td><td></td><td></td><td></td></tr>
+            <tr class="sub"><td colspan="6">Sur rendez-vous</td></tr>
+            <tr><td>Coiffure événement</td><td>65.–</td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>Coiffure mariage</td><td>150.–</td><td>160.–</td><td>180.–</td><td>220.–</td><td></td></tr>
+            <tr><td>Head Spa Igloo</td><td>160.–</td><td>160.–</td><td>180.–</td><td>180.–</td><td></td></tr>
+            <tr><td>Mésothérapie, 1 séance</td><td>160.–</td><td></td><td></td><td></td><td></td></tr>
+          </table>
+        </div>
+        <div class="block" id="p-couleurs">
+          <h3>Colorations</h3>
+          <table>
+            <tr><th></th><th>Court</th><th>Moyen</th><th>Long</th></tr>
+            <tr><td>Coloration (émergence)</td><td>62.–</td><td>64.–</td><td>79.– / 81.–</td></tr>
+            <tr><td>Color Xpress</td><td>64.–</td><td>68.–</td><td>85.–</td></tr>
+            <tr><td>Mèches palette traditionnelle</td><td>77.–</td><td>86.–</td><td>93.–</td></tr>
+            <tr><td>Mèches palette doubles couleurs</td><td>109.–</td><td>120.–</td><td>135.–</td></tr>
+            <tr><td>Patine</td><td>24.–</td><td>44.–</td><td>46.–</td></tr>
+            <tr><td>Retouche couleur</td><td></td><td>30.–</td><td></td></tr>
+            <tr><td>Retouche couleur Xpress</td><td></td><td>35.–</td><td></td></tr>
+            <tr><td>Supplément couleur (sur épaisseur)</td><td>15.–</td><td>20.–</td><td>25.–</td></tr>
+            <tr><td>Contouring, mèches alu, crêpage, Instagram, décoloration complète</td><td colspan="3">sur devis</td></tr>
+          </table>
+        </div>
+        <div class="block" id="p-messieurs">
+          <h3>Messieurs</h3>
+          <table>
+            <tr><th></th><th>Prix</th></tr>
+            <tr><td>Coupe avec shampoing</td><td>39.–</td></tr>
+            <tr><td>Coupe sans shampoing</td><td>35.–</td></tr>
+            <tr><td>Coupe Taper (coupe insta)</td><td>43.–</td></tr>
+            <tr><td>Coupe couronne</td><td>20.–</td></tr>
+            <tr><td>Coupe tondeuse</td><td>27.–</td></tr>
+            <tr><td>Coupe uniquement côté</td><td>20.–</td></tr>
+            <tr><td>Coupe côté Taper</td><td>25.–</td></tr>
+            <tr><td>Head Spa Igloo sans coupe, sur rendez-vous</td><td>100.–</td></tr>
+            <tr><td>Décoloration, givrage</td><td>sur devis</td></tr>
+          </table>
+        </div>
+        <div class="block" id="p-enfants">
+          <h3>Filles &amp; garçons</h3>
+          <table>
+            <tr><th>Filles, jusqu'à 20 ans</th><th>Court</th><th>Moyen</th><th>Long</th><th>Très long</th></tr>
+            <tr><td>De 1 à 3 ans</td><td>20.–</td><td>23.–</td><td>25.–</td><td></td></tr>
+            <tr><td>De 4 à 7 ans</td><td>28.–</td><td>30.–</td><td>35.–</td><td></td></tr>
+            <tr><td>De 8 à 15 ans</td><td>35.–</td><td>40.–</td><td>45.–</td><td></td></tr>
+            <tr><td>De 16 à 20 ans, brushing</td><td>61.–</td><td>66.–</td><td>74.–</td><td>76.–</td></tr>
+            <tr><td>De 16 à 20 ans, séchage naturel</td><td>54.–</td><td>59.–</td><td>64.–</td><td>70.–</td></tr>
+          </table>
+          <table style="margin-top:14px">
+            <tr><th>Garçons</th><th>Prix</th></tr>
+            <tr><td>De 1 à 3 ans</td><td>20.–</td></tr>
+            <tr><td>De 4 à 7 ans</td><td>25.–</td></tr>
+            <tr><td>De 8 à 20 ans sans shampoing</td><td>33.–</td></tr>
+            <tr><td>De 8 à 20 ans avec shampoing</td><td>37.–</td></tr>
+            <tr><td>Coupe Taper (insta) 8 à 20 ans</td><td>39.–</td></tr>
+            <tr><td>Waves (ondulation)</td><td>50.–</td></tr>
+          </table>
+        </div>
+        <div class="block" id="p-divers">
+          <h3>Ondulation &amp; divers</h3>
+          <table>
+            <tr><th>Ondulation</th><th>Court</th><th>Moyen</th><th>Long</th></tr>
+            <tr><td>Waves</td><td>67.–</td><td>72.–</td><td>82.–</td></tr>
+            <tr><td>Demi-tête</td><td>50.–</td><td></td><td></td></tr>
+          </table>
+          <table style="margin-top:14px">
+            <tr><th>Divers</th><th>Prix</th></tr>
+            <tr><td>Fixatif</td><td>7.–</td></tr>
+            <tr><td>Soin avec massage</td><td>15.–</td></tr>
+            <tr><td>Soin sans massage</td><td>6.–</td></tr>
+            <tr><td>Soin cascade détox (20 min)</td><td>45.–</td></tr>
+            <tr><td>Soin cascade express (10 min)</td><td>20.–</td></tr>
+            <tr><td>Mousse</td><td>5.–</td></tr>
+            <tr><td>Teinture sourcils</td><td>15.–</td></tr>
+            <tr><td>Épilation sourcils (pince)</td><td>15.–</td></tr>
+            <tr><td>Épilation sourcils cire</td><td>25.–</td></tr>
+            <tr><td>Extensions</td><td>sur demande</td></tr>
+          </table>
+        </div>
+      </div>
+      <p class="legal">Prix affichés TVA incluse. Extensions : prix sur demande et sur place.</p>
+    </div>
+  </section>
+
+  <section class="salon" id="salon">
+    <div class="wrap">
+      <div>
+        <p class="label">Le salon</p>
+        <h2>Maxi Coiffure, votre salon familial à Morges.</h2>
+        <p>Situé à deux pas de la gare de Morges, Maxi Coiffure est un salon familial où le bien-être de nos clients est au centre de nos priorités. Depuis plus de 24 ans, nous accueillons nos clientes et clients dans une ambiance chaleureuse et familiale.</p>
+        <p>Nous travaillons avec les dernières technologies et restons attentifs aux tendances. Nous sommes spécialisés dans tous les types de colorations flashy et tendances, ainsi que dans les extensions et les microlignes de la marque Hairdreams.</p>
+        <p>Pour vous offrir un accueil personnalisé, nous recevons désormais notre clientèle sur rendez-vous. Le salon est climatisé, proche de deux parkings souterrains et à 5 minutes à pied du centre-ville. Nous sommes aussi un salon formateur, et je suis titulaire du brevet fédéral.</p>
+      </div>
+      <img src="img/barber.jpg" alt="Barber service Maxi Coiffure">
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; contact</p>
+      <h2>Rue de la Gare 24, Morges.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tr><td>Lundi</td><td>fermé</td></tr>
+            <tr><td>Mardi – vendredi</td><td>8h30 – 18h non-stop</td></tr>
+            <tr><td>Samedi</td><td>8h30 – 15h non-stop</td></tr>
+            <tr><td>Dimanche</td><td>fermé</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Rendez-vous</h3>
+          <p><a class="plain big" href="tel:+41218016941">021 801 69 41</a></p>
+          <p><a class="plain" href="mailto:maxicoiffure@bluewin.ch">maxicoiffure@bluewin.ch</a></p>
+          <a class="btn" href="https://salonkee.ch/salon/maxi-coiffure-morges" target="_blank" rel="noopener">Réserver en ligne</a>
+          <p class="tip" style="margin-top:12px">Complet ? Rejoignez la liste d'attente en ligne et soyez averti·e dès qu'une place se libère.</p>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Maxi Coiffure<br>Rue de la Gare 24<br>1110 Morges</p>
+          <a class="btn light" href="https://maps.google.com/?q=Maxi+Coiffure,+Rue+de+la+Gare+24,+1110+Morges" target="_blank" rel="noopener">Itinéraire</a>
+          <p style="margin-top:14px"><a class="plain" href="https://www.instagram.com/maxicoiffure/" target="_blank" rel="noopener">Instagram @maxicoiffure</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>Maxi Coiffure · Rue de la Gare 24, 1110 Morges · 021 801 69 41</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Maxi Coiffure · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
