@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sushi Aux 5 Épices · Sushis faits maison · Rue du Midi, Lausanne</title>
+<meta name="description" content="Sushi Aux 5 Épices, traiteur et take-away de sushis faits maison entre Saint-François et la gare de Lausanne, Rue du Midi 4. Nigiri, makis, rolls, assortiments dès 23.–, mochis. Commande au 021 553 08 08, livraison Smood et Uber Eats.">
+<link rel="icon" href="img/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --bg-2:#fff5ee; --ink:#1b1f24; --muted:#656d76; --line:#f0e2d8;
+  --orange:#f26a21; --orange-2:#d2540f; --navy:#15232b; --sakura:#f9d4dc; --leaf:#6aa84f;
+  --head:"Baloo 2","Trebuchet MS",sans-serif; --body:Figtree,system-ui,sans-serif; --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:700;line-height:1.05}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--orange);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--orange);font-size:.95rem;transition:.2s}
+.btn:hover{background:var(--orange-2);border-color:var(--orange-2)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.light{background:#fff;color:var(--navy);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.v{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--leaf);color:#fff;font-size:.6rem;font-weight:800;text-align:center;line-height:16px;vertical-align:middle;margin-left:6px;font-family:var(--body)}
+.hot{color:var(--orange);font-size:.85em;margin-left:4px}
+
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand img{height:48px;width:48px;border-radius:50%}
+.brand span{font-family:var(--head);font-size:1.25rem;line-height:1.05;color:var(--navy)}
+.brand small{display:block;font-family:var(--body);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);font-weight:700;margin-top:2px}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:.9rem;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--orange)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:60px 0 56px;position:relative}
+.hero .label{color:#ffb98a}
+.hero h1{font-size:clamp(2.8rem,6.2vw,4.8rem);font-weight:800;margin-top:8px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .lead{font-size:1.12rem;max-width:50ch;margin:16px 0 0;color:#d9e0e6}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .quick{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.95rem}
+.hero .quick b{display:block;font-weight:700;color:#ffb98a;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:2px}
+.hero .visual{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero .visual img{border-radius:18px;aspect-ratio:1;object-fit:cover}
+.hero .visual img:first-child{grid-column:1/-1;aspect-ratio:16/10}
+
+.strip{background:var(--orange);color:#fff;padding:13px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-weight:700;font-size:.9rem}
+.strip span::before{content:"✿ ";color:#ffe3d1}
+
+.carte{padding:60px 0 70px}
+.carte-head{text-align:center;max-width:60ch;margin:0 auto 20px}
+.carte-head h2{font-size:clamp(2.4rem,4.6vw,3.6rem);margin-top:8px;font-weight:800}
+.carte-head p{color:var(--muted)}
+.sec-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:sticky;top:72px;z-index:10;background:var(--bg);padding:12px 0}
+.sec-nav a{text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.sec-nav a:hover{border-color:var(--orange);color:var(--orange)}
+.section{padding:40px 0;border-bottom:1px solid var(--line);scroll-margin-top:134px}
+.section:last-of-type{border-bottom:0}
+.section h2{font-size:clamp(2rem,3.4vw,2.8rem);margin-bottom:4px}
+.section h2 small{font-family:var(--body);font-size:.95rem;color:var(--muted);font-weight:500;margin-left:8px}
+.section .note{margin:0 0 18px;color:var(--muted);font-size:1rem}
+.items{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 32px}
+.items.two{grid-template-columns:1fr 1fr}
+.item-head{display:flex;align-items:baseline;gap:8px}
+.item-head .n{font-weight:600;font-size:1rem}
+.item-head .dots{flex:1;border-bottom:1px dotted #d9c4b6;transform:translateY(-5px)}
+.item-head .p{white-space:nowrap;font-weight:700;color:var(--orange);font-family:var(--head);font-size:1.05rem}
+.item .d{margin:0;color:var(--muted);font-size:.88rem;line-height:1.4}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start}
+.sec-photo img{border-radius:16px;aspect-ratio:1;object-fit:cover;position:sticky;top:134px}
+.callout{background:var(--bg-2);border-radius:14px;padding:14px 18px;margin-top:18px;font-size:.95rem;display:flex;gap:12px;align-items:center}
+.callout b{color:var(--orange)}
+.assort{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.box{border:2px solid var(--line);border-radius:18px;padding:22px 20px;background:#fff}
+.box.star{border-color:var(--orange);background:var(--bg-2)}
+.box h3{font-size:1.6rem}
+.box .pr{font-family:var(--head);font-size:2.2rem;color:var(--orange);line-height:1;margin:4px 0 8px;font-weight:800}
+.box p{margin:0;color:var(--muted);font-size:.9rem}
+.box .pers{display:inline-block;margin-top:10px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--navy);background:var(--sakura);padding:4px 10px;border-radius:999px}
+
+.commande{background:var(--navy);color:#fff;padding:70px 0}
+.c-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.commande .label{color:#ffb98a}
+.commande h2{font-size:clamp(2.2rem,4.2vw,3.4rem);margin:8px 0 14px;font-weight:800}
+.commande p{color:#d9e0e6;margin:0 0 12px}
+.ways{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:22px}
+.ways a{display:block;text-decoration:none;border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px;background:rgba(255,255,255,.04)}
+.ways a:hover{border-color:var(--orange)}
+.ways b{display:block;font-family:var(--head);font-size:1.25rem;color:var(--orange)}
+.ways span{font-size:.86rem;color:#c6d0d8}
+.commande img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+
+.infos{padding:70px 0}
+.infos h2{font-size:clamp(2.2rem,4.2vw,3.4rem);margin:8px 0 30px;font-weight:800}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.info h3{font-family:var(--body);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);font-weight:700;margin-bottom:12px}
+.info p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.hours td.closed{color:var(--muted);font-weight:400}
+.info .btn{margin-top:14px}
+.info a.plain{text-decoration:none;border-bottom:2px solid var(--orange)}
+.info .big{font-family:var(--head);font-size:1.7rem;font-weight:800}
+.info .tip{font-size:.92rem;color:var(--muted);margin-top:10px}
+
+footer{background:#0e171d;padding:30px 0 26px;font-size:.88rem;color:#aab6c0}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .items{grid-template-columns:1fr 1fr}
+  .sec-grid{grid-template-columns:1fr}
+  .sec-photo img{position:static;aspect-ratio:16/9}
+  .assort{grid-template-columns:1fr 1fr}
+  .c-grid{grid-template-columns:1fr;gap:30px}
+  .infos-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu,.nav .btn{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .nav{height:64px}
+  .brand img{height:40px;width:40px}
+  .brand span{font-size:1.1rem}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 0}
+  .menu.open a{display:block;padding:14px 20px;border:0;border-top:1px solid var(--line)}
+  .hero .wrap{padding:40px 0 40px}
+  .carte,.commande,.infos{padding:46px 0}
+  .sec-nav{top:64px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-nav a{white-space:nowrap}
+  .section{padding:32px 0;scroll-margin-top:118px}
+  .items,.items.two{grid-template-columns:1fr}
+  .assort{grid-template-columns:1fr}
+  .ways{grid-template-columns:1fr}
+  .infos-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Proposition de nouveau site pour Sushi Aux 5 Épices, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span>Sushi Aux 5 Épices<small>Sushis faits maison · Lausanne</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#assortiments">Assortiments</a></li>
+      <li><a href="#commander">Commander</a></li>
+      <li><a href="#infos">Horaires &amp; accès</a></li>
+    </ul>
+    <a class="btn" href="tel:+41215530808"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 021 553 08 08</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Traiteur &amp; take-away · Rue du Midi 4, Lausanne</p>
+        <h1>Des sushis <em>faits maison,</em> entre Saint-François et la gare.</h1>
+        <p class="lead">Nigiri, makis, rolls croustillants et assortiments préparés à la commande au cœur de Lausanne. À emporter, livrés par Smood ou Uber Eats, ou à déguster sur place au comptoir.</p>
+        <div class="actions">
+          <a class="btn" href="#carte">Voir la carte</a>
+          <a class="btn light" href="tel:+41215530808">Commander · 021 553 08 08</a>
+        </div>
+        <div class="quick">
+          <div><b>Mardi</b>17h – 21h</div>
+          <div><b>Mercredi – jeudi</b>11h30 – 14h30 · 17h – 21h</div>
+          <div><b>Vendredi</b>11h30 – 14h30 · 17h – 21h30</div>
+          <div><b>Samedi</b>12h – 15h · 17h – 21h30</div>
+          <div><b>Dimanche</b>17h – 21h</div>
+        </div>
+      </div>
+      <div class="visual">
+        <img src="img/roll-saumon.jpg" alt="Rolls au saumon et roquette" fetchpriority="high">
+        <img src="img/roll-poulet.jpg" alt="Rolls au poulet frit">
+        <img src="img/roll-anguille.jpg" alt="Rolls à l'anguille grillée">
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>Faits maison à la commande</span><span>Options végétariennes</span><span>Assortiments dès 23.–</span><span>Livraison Smood &amp; Uber Eats</span>
+  </div></div>
+
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <p class="label">La carte</p>
+        <h2>Nigiri, makis, rolls et cornets.</h2>
+        <p>Prix en francs suisses. <span class="v">V</span> végétarien · <span class="hot">🌶</span> piquant. Crispy maki : + 2.– pour des makis croustillants.</p>
+      </div>
+      <nav class="sec-nav" aria-label="Sections de la carte">
+        <a href="#entrees">Entrées</a><a href="#sashimi">Sashimi &amp; nigiri</a><a href="#maki">Makis</a><a href="#rolls">Rolls</a><a href="#cornets">Cornets</a><a href="#assortiments">Assortiments</a><a href="#desserts">Desserts</a>
+      </nav>
+    </div>
+
+    <div class="wrap section" id="entrees">
+      <h2>Entrées</h2>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">Riz sushi</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Riz vinaigré.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Miso soupe<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Soupe de soja avec tofu et algue.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Edamame<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Fèves de soja salées.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Kaiso salade<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Salade d'algues.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Gyoza poulet</span><span class="dots"></span><span class="p">10.–</span></div><p class="d">6 raviolis grillés au poulet.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Gyoza légumes<span class="v">V</span></span><span class="dots"></span><span class="p">10.–</span></div><p class="d">6 raviolis grillés aux légumes.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Gyoza bœuf</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">6 raviolis grillés au bœuf.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Gyoza bœuf wagyu</span><span class="dots"></span><span class="p">16.–</span></div><p class="d">6 raviolis grillés au bœuf wagyu.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Rouleaux de printemps légumes<span class="v">V</span></span><span class="dots"></span><span class="p">6.–</span></div><p class="d">2 pièces.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Nem poulet</span><span class="dots"></span><span class="p">6.–</span></div><p class="d">2 pièces.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Takoyaki</span><span class="dots"></span><span class="p">10.–</span></div><p class="d">4 boulettes de poulpe cuites.</p></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="sashimi">
+      <div class="sec-grid">
+        <div>
+          <h2>Sashimi <small>3 pièces</small></h2>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Saumon</span><span class="dots"></span><span class="p">7.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Thon</span><span class="dots"></span><span class="p">8.–</span></div></div>
+            <div class="item"><div class="item-head"><span class="n">Assortiment sashimi</span><span class="dots"></span><span class="p">21.–</span></div><p class="d">10 pièces.</p></div>
+          </div>
+          <h2 style="margin-top:34px">Nigiri sushi <small>la pièce</small></h2>
+          <div class="items">
+            <div class="item"><div class="item-head"><span class="n">Sake</span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Saumon.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Sake flambé</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Saumon caramélisé.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Maguro</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Thon.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Unagi</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Anguille grillée.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Hotategai</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Noix de Saint-Jacques.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tobiko</span><span class="dots"></span><span class="p">4.–</span></div><p class="d">Œufs de poisson volant.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ebi</span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Crevette cuite.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Amaebi</span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Crevette douce.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tako</span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Poulpe.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Ika</span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Seiche.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Avoka<span class="v">V</span></span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Avocat.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Wakame<span class="v">V</span></span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Salade d'algues.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Tamago<span class="v">V</span></span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Omelette.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Inari<span class="v">V</span></span><span class="dots"></span><span class="p">2.50</span></div><p class="d">Pâte de soja frite.</p></div>
+            <div class="item"><div class="item-head"><span class="n">Kani crispy</span><span class="dots"></span><span class="p">7.–</span></div><p class="d">Surimi crispy, 2 pièces.</p></div>
+          </div>
+        </div>
+        <figure class="sec-photo"><img src="img/roll-anguille.jpg" alt="Rolls à l'anguille"></figure>
+      </div>
+    </div>
+
+    <div class="wrap section" id="maki">
+      <h2>Rouleaux de maki <small>6 pièces</small></h2>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">Sakemaki</span><span class="dots"></span><span class="p">6.–</span></div><p class="d">Saumon.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Tekkamaki</span><span class="dots"></span><span class="p">7.–</span></div><p class="d">Thon.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Thon cuit maki</span><span class="dots"></span><span class="p">7.–</span></div><p class="d">Thon cuit, mayonnaise.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Sakeavokamaki</span><span class="dots"></span><span class="p">7.–</span></div><p class="d">Saumon, avocat.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Unagimaki</span><span class="dots"></span><span class="p">7.–</span></div><p class="d">Anguille grillée, concombre.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Kanimaki</span><span class="dots"></span><span class="p">6.–</span></div><p class="d">Crabe surimi.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Kappamaki<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Concombre.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Avokamaki<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Avocat.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Tamagomaki<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Omelette.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Kanpyomaki<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Courgette japonaise.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Shinkomaki<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Radis mariné.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Manguemaki<span class="v">V</span></span><span class="dots"></span><span class="p">5.–</span></div><p class="d">Mangue.</p></div>
+      </div>
+      <h2 style="margin-top:34px">Gros maki <small>8 pièces</small></h2>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">Alaska crispy</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Saumon, crevette panée, avocat.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Dynamique crispy</span><span class="dots"></span><span class="p">19.–</span></div><p class="d">Saumon, avocat, anguille grillée, fromage blanc, tobiko.</p></div>
+      </div>
+      <div class="callout"><b>Crispy maki</b> Supplément de 2.– pour avoir vos makis croustillants.</div>
+    </div>
+
+    <div class="wrap section" id="rolls">
+      <h2>Rouleaux de roll <small>8 pièces</small></h2>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">Végétarien roll<span class="v">V</span></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Pâte de soja frite, avocat, concombre.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Bamboo roll<span class="v">V</span></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Légumes frits, concombre.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Ebifried roll</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Crevette panée, salade, mayonnaise.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Ebifried spicy roll<span class="hot">🌶</span></span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Crevette panée, salade, mayonnaise, piments.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Petit California roll</span><span class="dots"></span><span class="p">12.–</span></div><p class="d">Crabe surimi, avocat, œufs de poisson volant.</p></div>
+        <div class="item"><div class="item-head"><span class="n">SweetNem roll</span><span class="dots"></span><span class="p">13.–</span></div><p class="d">Poulet, légumes, concombre.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Sunshine roll</span><span class="dots"></span><span class="p">13.–</span></div><p class="d">Saumon, avocat, œufs de poisson volant.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Tuna spicy roll<span class="hot">🌶</span></span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Thon, avocat, piments.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Dragon roll</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Crevette panée, pomme, crevette cuite.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Santé roll</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Saumon, fromage blanc, avocat.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Rainbow roll</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Saumon caramélisé, crevette panée, mangue.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Tigre roll</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Crevette panée, avocat, anguille grillée.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Royal roll</span><span class="dots"></span><span class="p">14.–</span></div><p class="d">Saumon caramélisé, crevette panée, fromage blanc.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Unagi roll</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Thon cuit, avocat, salade, anguille grillée, sésame.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Lucky roll</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Saumon, mangue, fromage blanc, crevette cuite.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Oyshi roll</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Saumon, avocat, fromage blanc, tobiko, crevette cuite.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Poulet spicy roll<span class="hot">🌶🌶🌶</span></span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Poulet frit, pomme, sauce piquante.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Green roll</span><span class="dots"></span><span class="p">15.–</span></div><p class="d">Saumon, fromage blanc, concombre, salade d'algues.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Jazz roll</span><span class="dots"></span><span class="p">16.–</span></div><p class="d">Crevette panée, fromage blanc, avocat, anguille grillée.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Lion roll</span><span class="dots"></span><span class="p">16.–</span></div><p class="d">Crevette panée, thon, concombre.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Poulet luxe roll</span><span class="dots"></span><span class="p">16.–</span></div><p class="d">Poulet frit, saumon caramélisé, concombre.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Deluxe roll</span><span class="dots"></span><span class="p">17.–</span></div><p class="d">Saumon, thon, anguille grillée, surimi, avocat.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Teriyaki roll</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Poulet frit, concombre, avocat.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Soft crabe roll</span><span class="dots"></span><span class="p">18.–</span></div><p class="d">Crabe mou, avocat, œufs de poisson volant. Préparation 20 min.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Foie gras roll</span><span class="dots"></span><span class="p">23.–</span></div><p class="d">Foie gras, mangue, champignons. Préparation 20 min.</p></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="cornets">
+      <h2>Cornets <small>1 pièce</small></h2>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">California hand roll</span><span class="dots"></span><span class="p">8.–</span></div><p class="d">Crabe surimi, avocat, concombre, salade, tobiko.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Sake hand roll</span><span class="dots"></span><span class="p">8.–</span></div><p class="d">Saumon, avocat, salade.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Maguro hand roll</span><span class="dots"></span><span class="p">9.–</span></div><p class="d">Thon, avocat, salade.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Anguille hand roll</span><span class="dots"></span><span class="p">9.–</span></div><p class="d">Anguille grillée, avocat, salade.</p></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="assortiments">
+      <h2>Assortiments sushi</h2>
+      <p class="note">Pour une personne ou pour la tablée. Composés par le chef, prêts à emporter.</p>
+      <div class="assort">
+        <div class="box"><h3>Hokkaido</h3><div class="pr">23.–</div><p>17 pièces : 5 nigiri (2 saumon, crevette cuite, omelette, salade d'algues) et 12 makis saumon et avocat.</p><span class="pers">1 personne</span></div>
+        <div class="box star"><h3>Sakura</h3><div class="pr">50.–</div><p>36 pièces : 12 makis et 24 rolls.</p><span class="pers">2 personnes</span></div>
+        <div class="box"><h3>Osaka</h3><div class="pr">75.–</div><p>54 pièces : 30 makis et 24 rolls.</p><span class="pers">2 à 3 personnes</span></div>
+        <div class="box"><h3>Tokyo</h3><div class="pr">99.–</div><p>55 pièces : 15 nigiri, 24 makis et 16 rolls.</p><span class="pers">3 à 4 personnes</span></div>
+      </div>
+    </div>
+
+    <div class="wrap section" id="desserts">
+      <h2>Desserts <small>1 pièce</small></h2>
+      <div class="items">
+        <div class="item"><div class="item-head"><span class="n">Mochi glacé</span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Thé vert, vanille, mangue, pistache ou passion.</p></div>
+        <div class="item"><div class="item-head"><span class="n">Mochi sec</span><span class="dots"></span><span class="p">3.–</span></div><p class="d">Pâte de riz fourrée aux haricots rouges.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="commande" id="commander">
+    <div class="wrap c-grid">
+      <div>
+        <p class="label">Commander</p>
+        <h2>À emporter, livré, ou sur place.</h2>
+        <p>Tout est préparé à la commande. Pour un assortiment ou une grande commande, appelez-nous un peu à l'avance : c'est prêt quand vous arrivez.</p>
+        <div class="ways">
+          <a href="tel:+41215530808"><b>Par téléphone</b><span>021 553 08 08 · 076 717 21 31. Retrait Rue du Midi 4.</span></a>
+          <a href="https://www.smood.ch/fr/livraison-retrait/stores/lausanne/aux-5-epices" target="_blank" rel="noopener"><b>Smood</b><span>Livraison et retrait à Lausanne.</span></a>
+          <a href="https://www.ubereats.com/ch-fr/store/sushi-aux-5-epices/nkD817_qXe6aai-xOX8Qzw" target="_blank" rel="noopener"><b>Uber Eats</b><span>Livraison à domicile et au bureau.</span></a>
+        </div>
+      </div>
+      <img src="img/salle.jpg" alt="Le comptoir et la salle">
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <p class="label">Horaires &amp; accès</p>
+      <h2>Rue du Midi 4, 1003 Lausanne.</h2>
+      <div class="infos-grid">
+        <div class="info">
+          <h3>Nous sommes ouverts</h3>
+          <table class="hours">
+            <tr><td>Lundi</td><td class="closed">fermé</td></tr>
+            <tr><td>Mardi</td><td>17:00 – 21:00</td></tr>
+            <tr><td>Mercredi – jeudi</td><td>11:30 – 14:30 · 17:00 – 21:00</td></tr>
+            <tr><td>Vendredi</td><td>11:30 – 14:30 · 17:00 – 21:30</td></tr>
+            <tr><td>Samedi</td><td>12:00 – 15:00 · 17:00 – 21:30</td></tr>
+            <tr><td>Dimanche</td><td>17:00 – 21:00</td></tr>
+          </table>
+        </div>
+        <div class="info">
+          <h3>Nous trouver</h3>
+          <p>Sushi Aux 5 Épices<br>Rue du Midi 4<br>1003 Lausanne</p>
+          <p class="tip">Au cœur de Lausanne, entre la place Saint-François et la gare. Métro M2, arrêt Lausanne-Flon ou Gare.</p>
+          <a class="btn ghost" href="https://maps.google.com/?q=Sushi+Aux+5+%C3%89pices,+Rue+du+Midi+4,+1003+Lausanne" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <div class="info">
+          <h3>Nous contacter</h3>
+          <p><a class="plain big" href="tel:+41215530808">021 553 08 08</a></p>
+          <p><a class="plain" href="tel:+41767172131">076 717 21 31</a></p>
+          <p><a class="plain" href="mailto:sushiaux5epices@hotmail.com">sushiaux5epices@hotmail.com</a></p>
+          <p class="tip">Allergies ou intolérances : sur demande, nous vous renseignons volontiers sur les mets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Sushi Aux 5 Épices · Rue du Midi 4, 1003 Lausanne</div>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Sushi Aux 5 Épices · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
