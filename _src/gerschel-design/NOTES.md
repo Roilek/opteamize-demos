@@ -7,3 +7,5 @@ Texte repris tel quel : bio (Princeton Day School, New Jersey ; SketchUp et Soli
 Image : lampe en dodécaèdres (fond transparent → aplati sur noir). Instagram : « Furniture Design student at Princeton Day School », 5 posts, 67 abonnés (probe ok 5 posts). Posts non récupérés (API Instagram refusée, pas de contournement).
 Démo en anglais (site d'origine en anglais). Projets affichés en cartes titre seul, à compléter avec ses photos. Contact uniquement via Instagram (aucune adresse e-mail trouvée).
 À noter : profil d'étudiante aux États-Unis, pas un commerce lausannois.
+
+Amie d'Elior : surprise, PAS dans le catalogue, pas de prospection. Textes uniquement repris de l'archive et de la bio Instagram, aucun ajout.
