@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le National · Café, bar, restaurant · Vevey</title>
+<meta name="description" content="Le National, café / bar / restaurant, Rue du Torrent 9, 1800 Vevey. Terrasse sous le cèdre du Liban, cuisine de saison, vins au verre, cocktails, Sauna Club.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4efe4; --paper:#fffaf0; --ink:#17201a; --muted:#5b6157; --line:#ddd4c2;
+  --green:#1f3d2f; --green-2:#142a20; --red:#d8432f; --amber:#f2b33d;
+  --head:"Bricolage Grotesque",system-ui,sans-serif; --body:Newsreader,Georgia,serif; --wrap:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:800;line-height:1;letter-spacing:-.02em;text-wrap:balance}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-family:var(--head);font-weight:700;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(20,42,32,.96);backdrop-filter:blur(8px);color:#f4efe4}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px}
+.brand{text-decoration:none;font-family:var(--head);font-weight:800;font-size:1.6rem;letter-spacing:.04em}
+.brand span{color:var(--amber)}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0;align-items:center;font-family:var(--head);font-weight:500}
+.menu a{text-decoration:none;font-size:.95rem;color:#d7dccf}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;background:var(--red);color:#fff !important;font-family:var(--head);font-weight:700;text-decoration:none;border:1.5px solid var(--red);font-size:.95rem}
+.btn:hover{background:#b8321f;border-color:#b8321f}
+.btn.line{background:transparent;border-color:currentColor;color:inherit !important}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:10px;width:44px;height:44px;font-size:20px}
+.hero{background:var(--green-2);color:#f4efe4;padding:46px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero .label{color:var(--amber)}
+.hero h1{font-size:clamp(3rem,7.5vw,6.2rem);margin:14px 0 20px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p{font-size:1.15rem;color:#cdd3c6;margin:0;max-width:46ch}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.quick{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-family:var(--head);font-size:.95rem}
+.quick b{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px 28px 28px 4px}
+.hero figcaption{position:absolute;left:-20px;bottom:24px;background:var(--amber);color:var(--ink);font-family:var(--head);font-weight:700;padding:10px 16px;border-radius:12px;max-width:240px;font-size:.92rem;line-height:1.25}
+section{padding:88px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.3rem,5vw,4rem);margin-top:10px}
+.sec-head p{max-width:44ch;margin:0;color:var(--muted)}
+.midi{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.plate{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.plate h3{font-size:1.15rem;letter-spacing:0}
+.plate p{margin:0;color:var(--muted);font-size:1rem}
+.plate b{font-family:var(--head);font-size:1.8rem;color:var(--red);margin-top:auto}
+.envies{margin-top:18px;background:var(--green);color:#e3e7dc;border-radius:20px;padding:22px 26px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:baseline;font-family:var(--head)}
+.envies strong{color:var(--amber);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.envies span b{color:#fff}
+.soir{background:var(--paper)}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.col{border-top:3px solid var(--ink);padding-top:16px}
+.col h3{font-size:1.5rem;margin-bottom:10px}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:8px 0;border-bottom:1px solid var(--line)}
+.pedro{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:var(--amber);border-radius:22px;padding:24px 28px}
+.pedro h3{font-size:1.6rem}
+.pedro ul{margin:0;padding-left:20px}
+.dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px}
+.dishes img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+.bar{background:var(--green-2);color:#e3e7dc}
+.bar .label{color:var(--amber)}
+.bar h2{color:#fff}
+.bar .sec-head p{color:#b8c1b2}
+.b-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px}
+.item{display:flex;align-items:baseline;gap:10px;padding:9px 0}
+.item .nm small{display:block;font-size:.85rem;color:#9fae9e;font-family:var(--head)}
+.item .dots{flex:1;border-bottom:1px dotted rgba(255,255,255,.3);transform:translateY(-4px);min-width:16px}
+.item b{white-space:nowrap;font-family:var(--head);color:var(--amber)}
+.wnote{font-family:var(--head);font-size:.8rem;color:#9fae9e;margin:0 0 6px}
+.cocktails{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cocktails span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-family:var(--head);font-size:.92rem}
+.c-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.c-pics img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.sirop{margin-top:22px;background:rgba(255,255,255,.06);border-radius:16px;padding:18px 20px;font-size:.98rem}
+.sirop b{font-family:var(--head);color:var(--amber)}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.story h2{font-size:clamp(2.3rem,5vw,4rem);margin:10px 0 24px}
+.story p{margin:0 0 16px}
+.story .big{font-size:1.3rem;font-style:italic}
+.story figure{margin:0;position:sticky;top:100px}
+.story figure img{width:100%;border-radius:16px}
+.story figcaption{font-family:var(--head);font-size:.82rem;color:var(--muted);margin-top:8px}
+.story details summary{cursor:pointer;font-family:var(--head);font-weight:700;color:var(--red)}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.gallery img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+.gallery img.w{grid-column:span 2;aspect-ratio:2/1}
+.sauna{background:#120d10;color:#eadfe4}
+.sauna .grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.sauna h2{font-size:clamp(2.3rem,5vw,4rem);color:#fff;margin:10px 0 18px}
+.sauna .label{color:#ff6b9a}
+.sauna img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.sauna p{margin:0 0 14px;color:#c9bcc3}
+.visit .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.card b{display:block;font-family:var(--head);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.card p{margin:0 0 8px}
+footer{background:var(--green-2);color:#9fae9e;padding:28px 0;font-size:.9rem;font-family:var(--head)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.foot p{margin:0}
+.credit a{color:#F5C400;text-decoration:none}
+@media (max-width:960px){
+  .hero .wrap,.story .grid,.sauna .grid,.b-grid{grid-template-columns:1fr;gap:36px}
+  .midi{grid-template-columns:1fr 1fr}
+  .s-grid,.visit .grid{grid-template-columns:1fr}
+  .dishes{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .story figure{position:static}
+}
+@media (max-width:760px){
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu{display:none;position:absolute;top:70px;left:0;right:0;background:var(--green-2);flex-direction:column;align-items:flex-start;padding:18px 16px 24px;gap:16px}
+  .menu.open{display:flex}
+  .burger{display:block}
+  section{padding:58px 0}
+  .hero{padding:30px 0 50px}
+  .hero figcaption{left:12px}
+  .midi{grid-template-columns:1fr}
+  .pedro{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery img.w{grid-column:span 2}
+}
+</style>
+</head>
+<body>
+<div class="demo-banner">Proposition de nouveau site pour Le National, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">LE NATIO<span>NAL</span></a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="#midi">Midi</a></li>
+      <li><a href="#soir">Soir</a></li>
+      <li><a href="#bar">Vins &amp; cocktails</a></li>
+      <li><a href="#histoire">L’histoire</a></li>
+      <li><a href="#sauna">Sauna Club</a></li>
+      <li><a class="btn" href="tel:+41219237625">021 923 76 25</a></li>
+    </ul>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Café · Bar · Restaurant · Vevey</p>
+        <h1>Le voici, notre <em>Esprit National</em> !</h1>
+        <p>Ce lieu déborde de vie. Du matin au soir se succèdent une foule de visages de partout et de tous âges, heureux de partager du bon temps. La musique les accompagne et les discussions fusent dans toutes les langues.</p>
+        <div class="actions"><a class="btn" href="tel:+41219237625">Réserver · 021 923 76 25</a><a class="btn line" href="#midi">La carte du jour</a></div>
+        <div class="quick">
+          <div><b>Ouverture</b>Dès 11h</div>
+          <div><b>Fermé</b>Le dimanche</div>
+          <div><b>Adresse</b>Rue du Torrent 9, Vevey</div>
+        </div>
+      </div>
+      <figure>
+        <img src="img/terrasse-cedre.jpg" alt="La terrasse du National sous le cèdre, le soir" fetchpriority="high">
+        <figcaption>La terrasse, abritée par un immense cèdre du Liban</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="midi">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Midi</p><h2>Nos ardoises vous renseignent !</h2></div></div>
+      <div class="midi">
+        <div class="plate"><h3>Assiette du jour</h3><p>Nos ardoises vous renseignent !</p><b>22.–</b></div>
+        <div class="plate"><h3>Une autre assiette du jour</h3><p>Nos ardoises vous renseignent !</p><b>20.–</b></div>
+        <div class="plate"><h3>Nos grandes salades de saison</h3><p>Cromesquis champignons, céleri et chou · Houmous rouge et tempeh · Courge rôtie et sa burrata</p><b>20.–</b></div>
+        <div class="plate"><h3>Parisienne de bœuf (CH)</h3><p>Garniture du jour</p><b>29.–</b></div>
+      </div>
+      <div class="envies"><strong>Petites envies, quand la cuisine est au repos</strong><span>Tapenade ou houmous <b>5.–</b></span><span>« Toto » la planche apéro <b>16.–</b></span><span>Trio de bruschetta <b>14.–</b></span><span>Sardinas piquantes <b>13.–</b></span><span>Portion d’olives <b>6.–</b></span></div>
+    </div>
+  </section>
+
+  <section class="soir" id="soir">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Soir</p><h2>Les suggestions du soir</h2></div></div>
+      <div class="s-grid">
+        <div class="col"><h3>Entrées</h3><ul><li>Velouté de panais-butternut</li><li>Poireaux rôtis et crème de parmesan</li><li>Malakoff aux graines de moutarde</li><li>Ravioles maison d’aiglefin fumé</li><li>Tataki de chevreuil</li></ul></div>
+        <div class="col"><h3>Plats</h3><ul><li>Cœur de parisienne de bœuf, jus airelles</li><li>Ramen, lait de coco et miso</li><li>Médaillons de cerf, façon chasse</li><li>Siphon polenta au bleu et légumes</li><li>Chou vert, haricots, noisettes et pomme</li><li>Pleurotes au chèvre et romarin</li><li>Poulpe à la méditerranéenne</li></ul></div>
+        <div class="col"><h3>Desserts</h3><ul><li>Cœur coulant au cassis-coco</li><li>Demi-poire pochée aux épices</li><li>Crumble mirabelles et lavande</li></ul><h3 style="margin-top:22px">Glaces &amp; sorbets</h3><ul><li>Sésame noir · Pain d’épices</li><li>Vanille bourbon · Nougat</li><li>Caramel · Gingembre</li><li>Sorbets : coco-citron vert, orange sanguine, chocolat noir</li></ul></div>
+      </div>
+      <div class="pedro"><h3>La suggestion de Pedro</h3><ul><li>Ravioles maison à l’aiglefin</li><li>Poulpe à la méditerranéenne</li><li>Crumble mirabelles et lavande</li><li>Engrescada, vin nature orange, catalan</li></ul></div>
+      <div class="dishes">
+        <img src="img/assiette.jpg" alt="Assiette du National" loading="lazy"><img src="img/assiette-3.jpg" alt="Assiette" loading="lazy"><img src="img/assiette-2.jpg" alt="Entrée" loading="lazy"><img src="img/assiette-4.jpg" alt="Assiette" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="bar" id="bar">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Vins &amp; cocktails</p><h2>Crus au verre</h2></div><p>Nos choix, au décilitre ou à la bouteille.</p></div>
+      <div class="b-grid">
+        <div><p class="wnote">Prix : dl / bouteille</p><div class="item"><div class="nm">Le rouge d’ici · La main rouge</div><span class="dots"></span><b>7.70 / 57.–</b></div><div class="item"><div class="nm">Le rouge d’ailleurs · Les Graves 25, Loire</div><span class="dots"></span><b>5.60 / 42.–</b></div><div class="item"><div class="nm">Association vit. Yvorne<small>Blanc</small></div><span class="dots"></span><b>5.60 / 42.–</b></div><div class="item"><div class="nm">Pinot gris, Bienne Demeter<small>Blanc</small></div><span class="dots"></span><b>7.70 / 57.–</b></div><div class="item"><div class="nm">Les Blassinges, Grand Cru St-Saphorin<small>Blanc</small></div><span class="dots"></span><b>5.70 / 43.–</b></div><div class="item"><div class="nm">Almodi Petit, Catalogne<small>Rouge</small></div><span class="dots"></span><b>5.60 / 42.–</b></div><div class="item"><div class="nm">Ch. Gigognan, Côtes du Rhône<small>Rouge</small></div><span class="dots"></span><b>8.– / 62.–</b></div><div class="item"><div class="nm">Quadrille, Divico Lavaux<small>Rouge</small></div><span class="dots"></span><b>5.40 / 39.–</b></div><div class="item"><div class="nm">Pinot noir, St-Saphorin<small>Rouge</small></div><span class="dots"></span><b>6.60 / 47.–</b></div><div class="item"><div class="nm">Règle N°1, rosé Minervois<small>Rosé</small></div><span class="dots"></span><b>4.50 / 33.–</b></div></div>
+        <div>
+          <h3 style="font-size:1.6rem;color:#fff">Cocktails</h3>
+          <div class="cocktails"><span>Mojito</span><span>Caïpirinha</span><span>Gin’Gembre</span><span>Passionnata</span><span>Fraiseur</span><span>Sangria</span><span>Basilic Smash</span><span>Huguette Vervino</span><span>Bitcoing</span><span>Fou du Roi</span><span>Robin des bois</span><span>Moscow Mule</span><span>Chupito’s du moment</span></div>
+          <div class="c-pics"><img src="img/martini.jpg" alt="Cocktail" loading="lazy"><img src="img/ginfizz.jpg" alt="Cocktail" loading="lazy"></div>
+          <div class="sirop"><b>Notre sirop</b><br>100 g de verveine citronnée, 1 l d’eau et 1 kg de sucre. Portez à ébullition l’eau et le sucre, retirez du feu. Ajoutez la verveine, laissez tirer 4 h, retirez les feuilles et ramenez à ébullition. Le sirop est prêt !</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="histoire">
+    <div class="wrap grid">
+      <figure><img src="img/histoire.jpg" alt="Photo ancienne du bâtiment" loading="lazy"></figure>
+      <div>
+        <p class="label">L’histoire</p>
+        <h2>Un lieu de persévérance et de résistance</h2>
+        <p class="big">Du National, vous savez probablement déjà tout, quand bien même vous n’y auriez jamais mis les pieds (et vous auriez bien tort !).</p>
+        <p>Promis à la démolition, l’immeuble a été acheté dans les années nonante par quelques esprits courageux, décidés à remettre debout l’édifice prêt à s’écrouler. Leur projet : créer, sous forme de coopérative, des appartements pour y loger leurs familles, tout en gardant le rez-de-chaussée ouvert au public. Ils imaginaient servir aux amis de passage des tapas, des tartines et des grillades en été. Tout comme à la maison…</p>
+        <p>Du sous-sol à la toiture, tout a été vidé, consolidé, démoli et reconstruit, en conservant tous les éléments d’architecture qui tenaient encore debout. Avec un budget d’une modestie frôlant l’inconscience, ils ont fait tout ça eux-mêmes. Pensez-y la prochaine fois que vous irez y boire un verre : tout ce que vous voyez, c’est eux qui l’ont construit…</p>
+        <details><summary>Lire la suite</summary>
+          <p>Dès l’ouverture, la clientèle a afflué en masse. Quelques semaines plus tard, il a fallu tout recommencer : fermer le restaurant, construire une cuisine, agrandir le bar, engager du personnel… et apprendre à devenir restaurateurs. Ils l’ont fait. Ils ont développé une offre culturelle foisonnante, transformé la cave en un remuant petit club (le Sauna Club), et agrandi et décoré l’ensemble avec goût, humour et malice.</p>
+          <p>La terrasse du National est abritée par un immense et majestueux cèdre du Liban. Cet arbre est un emblème de grandeur, de noblesse, de force, de pérennité et d’incorruptibilité. Et contrairement à beaucoup d’autres, il ne pourrit pas. Il n’y a pas de hasard…</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Ambiance</p><h2>Du matin au soir</h2></div></div>
+      <div class="gallery">
+        <img class="w" src="img/salle.jpg" alt="La salle" loading="lazy">
+        <img src="img/bar.jpg" alt="Le bar" loading="lazy">
+        <img src="img/terrasse.jpg" alt="La terrasse" loading="lazy">
+        <img class="w" src="img/facade-nuit.jpg" alt="Le National de nuit" loading="lazy">
+        <img src="img/sirops.jpg" alt="Sirops maison" loading="lazy">
+        <img src="img/balcon.jpg" alt="Détail de la salle" loading="lazy">
+        <img class="w" src="img/tablee.jpg" alt="Une grande tablée" loading="lazy">
+        <img class="w" src="img/salle-2.jpg" alt="La salle dressée" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="sauna" id="sauna">
+    <div class="wrap grid">
+      <div>
+        <p class="label">Au sous-sol</p>
+        <h2>Le Sauna Club</h2>
+        <p>Ils ont transformé la cave en un remuant petit club : le Sauna Club. La liste des concerts, projections et événements fabuleux organisés au National est trop longue pour la rapporter ici.</p>
+      </div>
+      <img src="img/sauna.jpg" alt="Le bar du Sauna Club" loading="lazy">
+    </div>
+  </section>
+
+  <section class="visit" id="contact">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Venir</p><h2>Rue du Torrent 9, Vevey</h2></div></div>
+      <div class="grid">
+        <div class="card"><b>Adresse</b><p>Le National<br>Rue du Torrent 9<br>1800 Vevey</p><p><a href="https://goo.gl/maps/CFDwKMtmJ1v" target="_blank" rel="noopener">Plan d’accès</a></p></div>
+        <div class="card"><b>Horaires</b><p>Ouverture à 11h</p><p>Fermé le dimanche</p></div>
+        <div class="card"><b>Contact</b><p><a href="tel:+41219237625">+41 21 923 76 25</a><br><a href="mailto:info@natwork.ch">info@natwork.ch</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>Le National · Café / Bar / Restaurant · Rue du Torrent 9, 1800 Vevey</p>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Le National · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
