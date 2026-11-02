@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dr Laurent Benamran · Orthodontiste à Courbevoie</title>
+<meta name="description" content="Cabinet d'orthodontie adulte et enfant du Dr Laurent Benamran, 333 boulevard Saint-Denis, 92400 Courbevoie (Bécon / gare d'Asnières-sur-Seine).">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6fafc; --paper:#fff; --ink:#14212b; --muted:#5a6b78; --line:#dde8ee;
+  --blue:#0eb6e5; --blue-2:#0b86ab; --blue-soft:#e3f5fb; --deep:#0d2b3a; --wine:#7c1f30;
+  --head:Sora,system-ui,sans-serif; --body:"Source Sans 3",system-ui,sans-serif; --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:600;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-family:var(--head);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--blue-2);font-weight:600}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand img{height:58px;width:auto}
+.menu{display:flex;gap:24px;list-style:none;margin:0;padding:0;align-items:center}
+.menu a{text-decoration:none;font-size:.95rem;font-weight:600;color:var(--muted)}
+.menu a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:12px;background:var(--blue-2);color:#fff !important;font-family:var(--head);font-weight:600;text-decoration:none;border:1.5px solid var(--blue-2);font-size:.88rem}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.line{background:transparent;color:var(--ink) !important;border-color:var(--line)}
+.btn.line:hover{border-color:var(--ink)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:20px}
+.hero{padding:54px 0 70px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,4.6vw,3.7rem);margin:14px 0 16px}
+.hero h1 span{color:var(--blue-2)}
+.hero .lead{color:var(--muted);font-size:1.12rem;margin:0;max-width:46ch}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.quick{display:grid;grid-template-columns:repeat(3,auto);gap:24px;margin-top:32px;padding-top:22px;border-top:1px solid var(--line);font-size:.95rem}
+.quick b{display:block;font-family:var(--head);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-2)}
+.hero figure{margin:0;position:relative}
+.hero figure img{border-radius:24px;aspect-ratio:3/2;object-fit:cover;width:100%}
+.hero figcaption{position:absolute;left:-18px;bottom:-22px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 14px 36px rgba(13,43,58,.14);font-family:var(--head);font-weight:600;font-size:.95rem;max-width:260px}
+.hero figcaption small{display:block;font-family:var(--body);font-weight:400;color:var(--muted);font-size:.85rem}
+.strip{background:var(--deep);color:#cfe5ee;padding:16px 0;font-size:.95rem}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:center}
+.strip span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-right:10px;vertical-align:middle}
+section{padding:88px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:10px}
+.sec-head p{max-width:48ch;color:var(--muted);margin:0}
+.sec-nav{position:sticky;top:78px;z-index:20;background:rgba(246,250,252,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.sec-nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.sec-nav a{flex:none;text-decoration:none;font-size:.88rem;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.treats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.treat{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.treat img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.treat div{padding:22px 24px 26px}
+.treat .age{display:inline-block;font-family:var(--head);font-size:.72rem;font-weight:600;color:var(--blue-2);background:var(--blue-soft);border-radius:999px;padding:4px 10px}
+.treat h3{font-size:1.25rem;margin:12px 0 8px}
+.treat p{margin:0;color:#3a4a56;font-size:.97rem}
+.adult{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 34px;display:grid;grid-template-columns:repeat(2,1fr);gap:22px 40px}
+.adult h3{font-size:1.1rem;margin-bottom:6px}
+.adult p{margin:0;color:#3a4a56;font-size:.97rem}
+.adult .full{grid-column:1/-1}
+.steps{background:var(--blue-soft)}
+.step-list{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{background:#fff;border-radius:20px;padding:28px 26px;border:1px solid #cdeaf4}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--head);font-weight:700;color:var(--blue);font-size:1.6rem}
+.step h3{font-size:1.25rem;margin:10px 0 10px}
+.step p{margin:0 0 10px;font-size:.97rem;color:#3a4a56}
+.step ul{margin:0 0 10px;padding-left:18px;font-size:.95rem;color:#3a4a56}
+.step .price{background:var(--blue-soft);border-radius:12px;padding:12px 14px;font-size:.92rem}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.case{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.case .ba{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line)}
+.case .ba figure{margin:0;position:relative}
+.case .ba img{aspect-ratio:7/5;object-fit:cover;width:100%}
+.case .ba figcaption{position:absolute;left:8px;top:8px;background:rgba(13,43,58,.8);color:#fff;font-size:.72rem;font-weight:600;border-radius:6px;padding:2px 8px}
+.case div.t{padding:18px 20px}
+.case h3{font-size:1.08rem}
+.case p{margin:4px 0 0;color:var(--muted);font-size:.93rem}
+.team-top{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.team-top img{border-radius:22px;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top}
+.team-top h3{font-size:1.7rem}
+.team-top .role{color:var(--blue-2);font-weight:600;margin:4px 0 14px}
+.team-top ul{margin:0 0 14px;padding-left:18px;color:#3a4a56}
+.team-top li{margin-bottom:4px}
+.team-top .wink{font-style:italic;color:var(--muted)}
+.crew{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
+.mate{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.mate img{aspect-ratio:1/1;object-fit:cover;object-position:top;width:100%;background:#f1f1f1}
+.mate div{padding:14px 16px 18px}
+.mate b{font-family:var(--head);font-size:1.05rem}
+.mate span{display:block;color:var(--blue-2);font-size:.84rem;font-weight:600;margin:2px 0 8px}
+.mate p{margin:0;font-size:.88rem;color:#3a4a56}
+.place{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.place img{border-radius:14px;aspect-ratio:3/2;object-fit:cover;width:100%}
+.place img:first-child{grid-column:span 2;grid-row:span 2;height:100%}
+.urg{display:grid;grid-template-columns:1fr 1fr;gap:40px;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:34px}
+.urg h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:8px 0 14px}
+.urg p{margin:0 0 12px;color:#3a4a56}
+.links{display:grid;gap:10px;align-content:start}
+.links a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;padding:14px 18px;border:1px solid var(--line);border-radius:14px;font-weight:600}
+.links a:hover{border-color:var(--blue-2)}
+.links a::after{content:"→";color:var(--blue-2)}
+.visit{background:var(--deep);color:#d6e8ef}
+.visit .label{color:#7fd4ef}
+.visit h2{color:#fff;font-size:clamp(2rem,4vw,3rem);margin:10px 0 24px}
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px 24px}
+.card b{display:block;font-family:var(--head);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#7fd4ef;margin-bottom:10px}
+.card a{color:#fff}
+.card p{margin:0 0 8px}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.15);vertical-align:top}
+.hours td:last-child{text-align:right}
+.visit .btn{background:var(--blue);border-color:var(--blue);color:var(--deep) !important}
+.visit .btn.line{background:transparent;border-color:rgba(255,255,255,.3);color:#fff !important}
+footer{background:#081c26;color:#87a3b0;padding:30px 0;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.foot p{margin:0}
+.credit a{color:#F5C400;text-decoration:none}
+@media (max-width:960px){
+  .hero .wrap,.team-top,.urg{grid-template-columns:1fr;gap:36px}
+  .treats,.gal,.step-list,.v-grid{grid-template-columns:1fr 1fr}
+  .crew{grid-template-columns:repeat(3,1fr)}
+  .adult{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 16px 24px;gap:16px;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .burger{display:block}
+  .brand img{height:48px}
+  section{padding:58px 0}
+  .hero{padding:32px 0 56px}
+  .hero figcaption{left:12px;bottom:-18px}
+  .quick{grid-template-columns:1fr 1fr}
+  .treats,.gal,.step-list,.v-grid{grid-template-columns:1fr}
+  .crew{grid-template-columns:1fr 1fr}
+  .place{grid-template-columns:1fr 1fr}
+  .urg,.adult{padding:24px}
+}
+</style>
+</head>
+<body>
+<div class="demo-banner">Proposition de nouveau site pour le cabinet du Dr Benamran, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Dr Laurent Benamran, Orthodontiste"></a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="#traitements">Les traitements</a></li>
+      <li><a href="#etapes">Les étapes</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#equipe">L'équipe</a></li>
+      <li><a href="#urgences">Urgences</a></li>
+      <li><a class="btn" href="#venir">Venir au cabinet</a></li>
+    </ul>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Cabinet d'orthodontie adulte · enfant</p>
+        <h1>Dr Laurent Benamran, <span>orthodontiste à Courbevoie</span></h1>
+        <p class="lead">L'équipe du Dr Benamran, orthodontiste à Courbevoie (quartier Bécon / gare d'Asnières-sur-Seine), est heureuse de vous accueillir. Notre objectif est de pouvoir assurer les meilleurs soins à nos patients, adultes et enfants.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+33146358445">01 46 35 84 45</a>
+          <a class="btn line" href="mailto:orthodontiebenamran@gmail.com">orthodontiebenamran@gmail.com</a>
+        </div>
+        <div class="quick">
+          <div><b>Adresse</b>333 bd Saint-Denis<br>92400 Courbevoie</div>
+          <div><b>Ouvert</b>Lundi, mardi,<br>mercredi, vendredi</div>
+          <div><b>Spécialiste</b>Qualifié en Orthopédie<br>Dento-Faciale</div>
+        </div>
+      </div>
+      <figure>
+        <img src="img/equipe.jpg" alt="Le Dr Benamran et son équipe" fetchpriority="high">
+        <figcaption>Notre meilleure récompense, c'est votre sourire<small>Le Dr Benamran et son équipe</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap"><span>Orthodontie interceptive</span><span>Bagues métal ou céramique</span><span>Orthodontie linguale</span><span>Aligneurs Invisalign</span></div></div>
+
+  <section id="traitements">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Les traitements</p><h2>Des traitements conformes aux données actuelles de la science</h2></div>
+        <p>L'orthodontie permet de mettre les dents « à la bonne place » : rétablir un alignement des dents et ainsi obtenir un sourire harmonieux, mais aussi une occlusion fonctionnelle entre les deux arcades.</p>
+      </div>
+      <div class="treats">
+        <article class="treat">
+          <img src="img/interception.jpg" alt="Appareil amovible">
+          <div><span class="age">6 à 10 ans</span><h3>Traitement d'interception</h3><p>Utilisé généralement chez le jeune enfant, pour des corrections liées aux mauvaises habitudes (succion du pouce, interposition de la langue) ou pour rattraper un décalage de croissance (palais trop étroit, mandibule rétruse…). On peut utiliser des appareillages fixes ou amovibles.</p></div>
+        </article>
+        <article class="treat">
+          <img src="img/bagues.jpg" alt="Bagues orthodontiques">
+          <div><span class="age">10 à 16 ans</span><h3>Traitement de l'adolescent</h3><p>Ce sont « les bagues » ! Technique de référence et la plus utilisée. Les attaches, en métal ou en céramique (transparentes), sont collées sur la surface externe des dents. Un fil ou arc métallique les relie entre elles et applique des forces, provoquant le déplacement des dents.</p></div>
+        </article>
+        <article class="treat">
+          <img src="img/aligneurs.jpg" alt="Aligneurs transparents">
+          <div><span class="age">À tout âge</span><h3>Traitement de l'adulte</h3><p>Les adultes peuvent réaligner leurs dents de la même façon que les enfants et les adolescents. Techniques esthétiques : orthodontie linguale (brackets collés sur la face interne des dents) et orthodontie par aligneurs (Invisalign).</p></div>
+        </article>
+      </div>
+      <div class="adult">
+        <div><h3>Intérêts chez l'adulte</h3><p>Si l'objectif esthétique est essentiel, la recherche du bon fonctionnement de l'ensemble dentaire est également primordiale : des dents bien alignées facilitent le brossage, évitant la formation de caries et les dépôts de tartre, et protègent les gencives. Les fonctions de la bouche (mastication, phonation, respiration) se trouvent également améliorées.</p></div>
+        <div><h3>Les préalables au traitement</h3><p>Tout traitement orthodontique ne peut se faire que dans une bouche saine et propre. La maîtrise du brossage est un préalable indispensable. Un bilan dentaire doit être réalisé avant le début du traitement afin de s'assurer qu'il n'existe ni carie, ni gingivite, ni déchaussement des dents en évolution.</p></div>
+        <div><h3>Particularités chez l'adulte</h3><p>Chez l'adulte porteur de bridges reliant plusieurs dents, le déplacement de ce secteur est impossible, à moins de couper le bridge. Les dents sur implants sont également impossibles à déplacer. Pour les situations les plus sévères, des techniques chirurgicales peuvent être associées au traitement. Dans certains cas, des mini-vis ou mini-implants peuvent être mis en place pour un ancrage solide ; ils sont retirés à la fin du traitement et ne laissent aucune séquelle.</p></div>
+        <div><h3>Le coût du traitement</h3><p>Les traitements orthodontiques sont partiellement pris en charge par la Sécurité Sociale s'ils débutent avant l'âge de 16 ans. Ils ne sont jamais remboursés chez l'adulte, sauf dans le cas d'un traitement orthodontique associé à un traitement chirurgical ; la Sécurité Sociale prend alors en charge un semestre de traitement. Certaines mutuelles peuvent les prendre partiellement ou totalement en charge. Le coût global dépend en général de la durée et de la technique utilisée (visible ou invisible).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="etapes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Les étapes</p><h2>Comment se met en place un traitement orthodontique ?</h2></div>
+        <p>De la première consultation jusqu'au démarrage, toutes les étapes pour débuter un traitement. Chaque patient est unique, chaque traitement est unique.</p>
+      </div>
+      <div class="step-list">
+        <article class="step">
+          <h3>La première consultation</h3>
+          <p>Bienvenue ! Vous arrivez pour la première fois au cabinet, et nous faisons connaissance. L'objectif est de poser ou non l'indication d'un traitement orthodontique : « Ai-je besoin d'un traitement ? », « Maintenant, ou plus tard ? », « Que se passe-t-il si je ne fais rien ? »</p>
+          <p>Chez les enfants, il faut choisir le meilleur moment pour démarrer, en fonction de l'évolution des dents, de la croissance et de nombreux autres facteurs.</p>
+          <p class="price">Depuis le 1<sup>er</sup> janvier 2011, cette consultation est d'un montant de 23 euros, fixé par la Sécurité Sociale, remboursé à 70 % pour les patients au régime général, sans distinction d'âge.</p>
+        </article>
+        <article class="step">
+          <h3>Le bilan orthodontique</h3>
+          <p>Un enregistrement permettant un diagnostic :</p>
+          <ul>
+            <li>un examen clinique plus détaillé, assorti d'éléments fonctionnels ;</li>
+            <li>des examens radiographiques (panoramique dentaire et téléradiographie de profil dans la plupart des cas), qui peuvent être réalisés au cabinet ;</li>
+            <li>des modèles d'études : une empreinte faite avec une caméra qui numérise en temps réel la morphologie des dents (adieu l'empreinte avec la « pâte » !) ;</li>
+            <li>des photos du visage et des arcades dentaires.</li>
+          </ul>
+          <p>La plupart du temps, le compte rendu est fait le jour même, avec les devis définitifs. Ce rendez-vous peut durer jusqu'à 1 heure.</p>
+        </article>
+        <article class="step">
+          <h3>Le traitement</h3>
+          <p>C'est parti ! Le début d'un traitement d'orthodontie est toujours un moment important : c'est un engagement qui se fait dans la durée. Il est très important pour le cabinet que vous compreniez tout ce qui se passe.</p>
+          <p>Des moments sont réservés pour que vous ayez toutes les explications nécessaires : « Que va-t-on faire ? », « Comment faire pour se brosser les dents ? », « Ai-je des règles à respecter ? ». L'objectif affiché est que vous puissiez vous sentir en confiance dès le début.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="label">Galerie de traitements</p><h2>Quelques exemples de traitements du cabinet</h2></div></div>
+      <div class="gal">
+        <article class="case">
+          <div class="ba"><figure><img src="img/g1-avant.jpg" alt="Décalage antéropostérieur, avant" loading="lazy"><figcaption>Avant</figcaption></figure><figure><img src="img/g1-apres.jpg" alt="Décalage antéropostérieur, après" loading="lazy"><figcaption>Après</figcaption></figure></div>
+          <div class="t"><h3>Décalage antéropostérieur</h3><p>Patient de 14 ans. 26 mois de traitement.</p></div>
+        </article>
+        <article class="case">
+          <div class="ba"><figure><img src="img/g2-avant.jpg" alt="Béance, avant" loading="lazy"><figcaption>Avant</figcaption></figure><figure><img src="img/g2-apres.jpg" alt="Béance, après" loading="lazy"><figcaption>Après</figcaption></figure></div>
+          <div class="t"><h3>Béance antérieure</h3><p>Patiente de 28 ans. 7 mois de traitement, par aligneurs Invisalign.</p></div>
+        </article>
+        <article class="case">
+          <div class="ba"><figure><img src="img/g3-avant.jpg" alt="Encombrement, avant" loading="lazy"><figcaption>Avant</figcaption></figure><figure><img src="img/g3-apres.jpg" alt="Encombrement, après" loading="lazy"><figcaption>Après</figcaption></figure></div>
+          <div class="t"><h3>Encombrement sévère</h3><p>Patiente de 26 ans. 24 mois de traitement.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipe" style="background:#fff">
+    <div class="wrap">
+      <div class="team-top">
+        <img src="img/dr-benamran.jpg" alt="Dr Laurent Benamran" loading="lazy">
+        <div>
+          <p class="label">L'équipe</p>
+          <h3 style="margin-top:10px">Dr Laurent Benamran</h3>
+          <p class="role">Chirurgien-dentiste, spécialiste qualifié en Orthopédie Dento-Faciale · Pratique exclusive de l'orthodontie, adulte et enfant</p>
+          <ul>
+            <li>Techniques classiques et esthétiques (céramique, linguale, gouttières)</li>
+            <li>Certificat d'Études Cliniques Spécialisées Mention Orthodontie (CECSMO)</li>
+            <li>Ancien attaché de l'AP-HP</li>
+            <li>Certificat d'Études Supérieures technologie des biomatériaux en art dentaire</li>
+            <li>Certification Incognito · Certification Invisalign</li>
+            <li>DIU Apnée du sommeil</li>
+            <li>N° d'inscription 92-4-15903-1, praticien conventionné</li>
+          </ul>
+          <p class="wink">Installé depuis 2011, les assistantes ont toutes pu voir ses cheveux blancs pousser les uns après les autres.</p>
+        </div>
+      </div>
+      <div class="crew">
+        <div class="mate"><img src="img/lisa.jpg" alt="Lisa" loading="lazy"><div><b>Lisa</b><span>Assistante dentaire</span><p>En formation ESAD, responsable des assistantes. Aide opératoire, gestion des stocks, secrétariat. Lisa vient de Rennes, elle parle aussi anglais.</p></div></div>
+        <div class="mate"><img src="img/nathalie.jpg" alt="Nathalie" loading="lazy"><div><b>Nathalie</b><span>Secrétaire médicale</span><p>Accueille chaque patient et veille au bon déroulement de son parcours. Elle gère les rendez-vous, les formalités administratives et reste disponible pour vos questions.</p></div></div>
+        <div class="mate"><img src="img/tatiana.jpg" alt="Tatiana" loading="lazy"><div><b>Tatiana</b><span>Assistante dentaire</span><p>Diplômée en 2022, qualification ESAD. Aide opératoire, secrétariat. Originaire de Moldavie, elle maîtrise aussi le roumain et le russe.</p></div></div>
+        <div class="mate"><img src="img/claudia.jpg" alt="Claudia" loading="lazy"><div><b>Claudia</b><span>Assistante dentaire</span><p>En formation. Aide opératoire, secrétariat. Originaire du Pérou, elle parle espagnol, portugais et anglais.</p></div></div>
+        <div class="mate"><img src="img/andreia.jpg" alt="Andreia" loading="lazy"><div><b>Andreia</b><span>Assistante dentaire</span><p>Diplômée en 2019, qualification AFPPCD. Aide opératoire, stérilisation. Originaire du Portugal, elle parle portugais et espagnol.</p></div></div>
+      </div>
+      <div class="place">
+        <img src="img/salle-attente.jpg" alt="Salle d'attente" loading="lazy">
+        <img src="img/accueil.jpg" alt="Accueil" loading="lazy">
+        <img src="img/fauteuil.jpg" alt="Salle de soins" loading="lazy">
+        <img src="img/radio.jpg" alt="Radiographie" loading="lazy">
+        <img src="img/sterilisation.jpg" alt="Stérilisation" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="urgences">
+    <div class="wrap urg">
+      <div>
+        <p class="label">Urgences</p>
+        <h2>Que faire en cas de problème pendant votre traitement ?</h2>
+        <p>Un mail : <a href="mailto:orthodontiebenamran@gmail.com">orthodontiebenamran@gmail.com</a>. Parfois, certaines urgences peuvent se régler à distance. C'est d'autant plus pratique si vous êtes à des centaines de kilomètres du cabinet (on le sait, il vous arrive d'avoir une vie et d'être en vacances).</p>
+        <p>Il sera beaucoup plus facile de vous aider si vous y joignez des photos ou même des vidéos.</p>
+        <p>Pour se préserver des urgences, il est indispensable de respecter les consignes : un brossage complet et efficace, et le respect des consignes pour éviter de casser. <em>Dr Benamran</em></p>
+      </div>
+      <div class="links">
+        <a href="mailto:orthodontiebenamran@gmail.com">Envoyer un mail</a>
+        <a href="https://www.youtube.com/watch?v=9ez4WumKvt4" target="_blank" rel="noopener">Apprendre à faire des photos de ses dents chez soi</a>
+        <a href="https://www.youtube.com/watch?v=ARYAWWWR0jg" target="_blank" rel="noopener">Les conseils d'Etienne</a>
+        <a href="https://www.youtube.com/watch?v=dobSzwhc2v0" target="_blank" rel="noopener">Consignes de la FFO</a>
+        <a href="https://benamran.orthofastweb.fr/" target="_blank" rel="noopener">Portail patient</a>
+        <a href="http://www.meshlab.net" target="_blank" rel="noopener">Voir vos modèles d'étude numériques (MeshLab)</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="venir">
+    <div class="wrap">
+      <p class="label">Venir au cabinet</p>
+      <h2>Sur rendez-vous, du lundi au vendredi</h2>
+      <div class="v-grid">
+        <div class="card"><b>Horaires</b>
+          <table class="hours">
+            <tr><td>Lundi</td><td>9h30–12h30 · 13h30–19h15</td></tr>
+            <tr><td>Mardi</td><td>9h30–12h30 · 14h00–19h15</td></tr>
+            <tr><td>Mercredi</td><td>9h30–12h30 · 13h30–19h15</td></tr>
+            <tr><td>Vendredi</td><td>9h30–12h30 · 13h30–18h30</td></tr>
+          </table>
+          <p style="margin-top:12px;font-size:.92rem">Les patients adultes sont reçus avant 16h00 (hors mercredi après-midi).</p>
+        </div>
+        <div class="card"><b>Contact</b>
+          <p>333 boulevard Saint-Denis<br>92400 Courbevoie</p>
+          <p><a href="tel:+33146358445">01 46 35 84 45</a><br><a href="mailto:orthodontiebenamran@gmail.com">orthodontiebenamran@gmail.com</a></p>
+          <p style="font-size:.92rem">Pour une demande de 1<sup>er</sup> rendez-vous, précisez un numéro de téléphone, votre date de naissance et vos éventuelles disponibilités.</p>
+          <p><a href="https://www.facebook.com/Orthodontiecourbevoie" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+        <div class="card"><b>Accès</b>
+          <p><strong>À pied</strong> : à 150 m du groupe scolaire Montalembert (Courbevoie) et à 700 m de l'Institution Sainte-Geneviève (Asnières-sur-Seine).</p>
+          <p><strong>En voiture</strong> : parking Watteau, place Mermoz, à 200 m (30 min gratuites).</p>
+          <p><strong>Bus</strong> 175 : arrêt Haussmann · 275, 167 : arrêt Mermoz<br><strong>Gare</strong> Asnières-sur-Seine (450 m), Bécon-les-Bruyères (900 m)<br><strong>Métro 3</strong> : Pont de Levallois (950 m)</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+        <a class="btn" href="tel:+33146358445">Appeler le cabinet</a>
+        <a class="btn line" href="https://maps.google.fr/maps?q=Dr+Laurent+Benamran&amp;cid=489011440802168318" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>Dr Laurent Benamran, Orthodontiste · 333 boulevard Saint-Denis, 92400 Courbevoie · 01 46 35 84 45</p>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © Dr Laurent Benamran · Ceci n'est pas le site officiel.</p>
+  </div>
+</footer>
+</body>
+</html>
