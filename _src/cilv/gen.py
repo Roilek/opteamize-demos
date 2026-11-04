@@ -194,7 +194,7 @@ def footer():
     cols = []
     for label, sub in NAV:
         if isinstance(sub, str):
-            cols.append(f'<div><b>{label}</b><a href="{B}{sub}">Le restaurant O’Centre</a><a href="https://ocentrecilv.ch/" target="_blank" rel="noopener">ocentrecilv.ch</a></div>')
+            cols.append(f'<div><b>{label}</b><a href="{B}{sub}">Le restaurant O’Centre</a><a href="/ocentre/">La carte</a></div>')
         else:
             links = "".join(f'<a href="{B}{s}">{t}</a>' for t, s in sub if s) or "".join(f'<a href="{MEMBRES}">{t}</a>' for t, s in sub)
             cols.append(f"<div><b>{label}</b>{links}</div>")
@@ -591,7 +591,7 @@ page("restaurant/", "Restaurant O’Centre · CILV", "O’Centre, restaurant et 
   <p>Le restaurant O’Centre et la CILV vous souhaitent la bienvenue et se réjouissent de contribuer à la réussite de vos moments précieux.</p>
   <p>Que vous soyez en famille, entre amis, seul ou dans le cadre d’une rencontre professionnelle, nous vous accompagnons pour tous vos événements : anniversaires, Bar ou Bat Mitzvah, mariages, kiddoushim, fêtes de famille, conférences ou séminaires.</p>
   <p>Notre service traiteur cacher allie fiabilité, qualité et convivialité. Nos équipes imaginent avec vous une expérience sur mesure, sur place, chez vous ou dans le lieu de votre choix. Des salles sont également à votre disposition pour accueillir vos invités.</p>
-  <div class="actions"><a class="btn" href="tel:+41213417242">+41 21 341 72 42</a><a class="btn line" href="https://ocentrecilv.ch/" target="_blank" rel="noopener">Ouvrir le site web du restaurant</a></div>
+  <div class="actions"><a class="btn" href="/ocentre/">Voir la carte</a><a class="btn line" href="tel:+41213417242">+41 21 341 72 42</a></div>
 </div></article><aside class="aside">""" + RESTO + "</aside></div></section>")
 
 # ---------------------------------------------------------------- JEUNESSE

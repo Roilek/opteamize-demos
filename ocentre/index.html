@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La carte · O’Centre, restaurant cacher de la CILV · Lausanne</title>
+<meta name="description" content="La carte d’O’Centre, restaurant et traiteur cacher (basari) de la CILV, Avenue Georgette 3, Lausanne : menu du jour, Shabbat, hallot maison, salades, sushi, boissons, menus entreprise, kiddouch, anniversaires, salles et livraison.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#faf6ee; --paper:#fffdf8; --ink:#1b1d2a; --muted:#62677a; --line:#e8dfcf;
+  --blue:#3a43a6; --blue-2:#232a72; --night:#151a45; --saffron:#e7a53a; --tomato:#d8553a;
+  --head:"DM Serif Display",Georgia,serif; --body:"DM Sans",system-ui,sans-serif; --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.05;margin:0;letter-spacing:-.005em}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--tomato)}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+
+header{background:var(--night);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:72px}
+.brand{font-family:var(--head);font-size:1.9rem;text-decoration:none;line-height:1}
+.brand span{color:var(--saffron)}
+.brand small{display:block;font-family:var(--body);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#aab0d6;margin-top:3px}
+.nav nav{display:flex;gap:22px;align-items:center;font-weight:500;font-size:.93rem}
+.nav nav a{text-decoration:none;color:#d6daf2}
+.nav nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--saffron);color:var(--night) !important;font-weight:700;text-decoration:none;font-size:.92rem;border:0}
+.btn.ghost{background:transparent;color:#fff !important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.btn.blue{background:var(--blue);color:#fff !important}
+
+.hero{background:var(--night);color:#fff;padding:20px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end}
+.hero .txt{padding:30px 0 56px}
+.hero .label{color:var(--saffron)}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);margin:12px 0 16px}
+.hero h1 em{color:var(--saffron)}
+.hero p{color:#cdd2ee;margin:0;max-width:44ch;font-size:1.08rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 13px;font-size:.84rem;color:#e6e8f6}
+.hero .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hero figure{margin:0;align-self:stretch;position:relative;min-height:380px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:26px 26px 0 0}
+
+.tabs{position:sticky;top:0;z-index:30;background:rgba(250,246,238,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;font-size:.88rem;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);white-space:nowrap}
+.tabs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.tabs .sep{flex:none;width:1px;background:var(--line);margin:4px 6px}
+
+.group-title{padding:70px 0 6px}
+.group-title h2{font-size:clamp(2.4rem,5vw,3.8rem)}
+.group-title p{color:var(--muted);margin:8px 0 0;max-width:60ch}
+
+.block{padding:44px 0;border-bottom:1px solid var(--line)}
+.block:last-of-type{border-bottom:0}
+.bgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.bgrid.flip{grid-template-columns:1.15fr .85fr}
+.bgrid.flip figure{order:2}
+.block figure{margin:0;position:sticky;top:90px}
+.block figure img{width:100%;border-radius:22px;aspect-ratio:4/3;object-fit:cover}
+.block figure.tall img{aspect-ratio:4/5}
+.block h3{font-size:2.3rem;margin-bottom:6px}
+.block .intro{color:var(--muted);margin:0 0 18px}
+.cat{font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:22px 0 4px}
+.cat:first-of-type{margin-top:6px}
+.it{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.it .n{font-weight:500}
+.it .n small{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
+.it .d{flex:1}
+.it b{white-space:nowrap;font-weight:700;color:var(--blue-2)}
+.price-tag{display:inline-block;background:var(--saffron);color:var(--night);font-weight:700;border-radius:999px;padding:5px 14px;font-size:.9rem;margin:0 0 14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.92rem}
+.note{font-size:.88rem;color:var(--muted);margin-top:12px}
+.kids{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:22px}
+.kids .cat{margin-top:0}
+.menus4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.menus4 div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;font-size:.9rem}
+.menus4 strong{display:block;font-family:var(--head);font-weight:400;font-size:1.35rem;color:var(--blue);margin-bottom:6px}
+.menus4 p{margin:0 0 4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.rooms .it .n small{display:inline;margin-left:6px}
+
+.dark{background:var(--night);color:#d6daf2}
+.dark .block{border-color:rgba(255,255,255,.1)}
+.dark h3,.dark .group-title h2{color:#fff}
+.dark .group-title p,.dark .block .intro,.dark .note{color:#a9b0d6}
+.dark .it{border-color:rgba(255,255,255,.14)}
+.dark .it .n small{color:#a9b0d6}
+.dark .it b{color:var(--saffron)}
+.dark .cat{color:var(--saffron)}
+.dark .pills span{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.dark .label{color:var(--saffron)}
+
+.kasher{background:var(--blue);color:#e6e8fb;border-radius:26px;padding:34px 38px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin:70px 0}
+.kasher .seal{width:96px;height:96px;border-radius:50%;border:2px dashed rgba(255,255,255,.6);display:grid;place-items:center;text-align:center;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#fff;line-height:1.3}
+.kasher h3{font-size:2rem;color:#fff;margin-bottom:8px}
+.kasher ul{margin:0;padding-left:18px}
+
+.infos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:80px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 26px}
+.card h3{font-size:1.5rem;margin-bottom:10px}
+.card p{margin:0 0 8px}
+.card a{color:var(--blue);font-weight:700;text-decoration:none}
+.card table{width:100%;border-collapse:collapse;font-size:.95rem}
+.card td{padding:6px 0;border-bottom:1px solid var(--line)}
+.card td:last-child{text-align:right;font-weight:500}
+footer{background:var(--night);color:#a9b0d6;padding:28px 0;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.foot p{margin:0}
+.foot a{color:#fff}
+.credit a{color:#F5C400;text-decoration:none}
+
+@media (max-width:960px){
+  .hero .wrap,.bgrid,.bgrid.flip{grid-template-columns:1fr;gap:26px}
+  .bgrid.flip figure{order:0}
+  .block figure{position:static}
+  .hero figure{min-height:300px}
+  .menus4{grid-template-columns:1fr 1fr}
+  .infos{grid-template-columns:1fr}
+  .nav nav a:not(.btn){display:none}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .hero .txt{padding:16px 0 34px}
+  .block figure img,.block figure.tall img{aspect-ratio:16/10}
+  .block h3{font-size:1.9rem}
+  .cols,.menus4{grid-template-columns:1fr}
+  .kasher{grid-template-columns:1fr;padding:26px 22px}
+  .group-title{padding-top:50px}
+  html{scroll-padding-top:70px}
+}
+</style>
+<script defer src="https://stats.eliorpap.fr/script.js" data-website-id="c527fc52-5570-4611-a9e8-56e4c7506f9c"></script>
+<script defer src="/suivi.js"></script>
+</head>
+<body>
+<div class="demo-banner">Proposition de nouvelle carte pour O’Centre, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">O’<span>Centre</span><small>Restaurant cacher de la CILV</small></a>
+    <nav>
+      <a href="#menus">Nos menus</a>
+      <a href="#evenements">Événements</a>
+      <a href="#infos">Infos</a>
+      <a href="/cilv/">La CILV</a>
+      <a class="btn" href="tel:+41213417242">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <p class="label">Restaurant &amp; traiteur cacher · Lausanne</p>
+      <h1>La <em>carte</em></h1>
+      <p>Un lieu où tradition, convivialité et esprit communautaire se rencontrent. Cuisine strictement basari, sous la surveillance du Rabbinat de Lausanne.</p>
+      <div class="chips"><span>Mardi – vendredi · 11h30 – 14h00</span><span>Dimanche &amp; lundi sur demande</span><span>Avenue Georgette 3</span></div>
+      <div class="actions"><a class="btn" href="tel:+41213417242">021 341 72 42</a><a class="btn ghost" href="https://wa.me/41767553605">WhatsApp</a></div>
+    </div>
+    <figure><img src="img/table-big-hp.webp" alt="Une table dressée chez O’Centre, poisson grillé et frites" fetchpriority="high"></figure>
+  </div>
+</section>
+
+<div class="tabs" id="tabs"><div class="wrap">
+  <a href="#menu-du-restaurant">Restaurant</a>
+  <a href="#menu-de-shabbat">Shabbat</a>
+  <a href="#nos-hallots-maison">Hallot</a>
+  <a href="#charcuterie">Charcuterie</a>
+  <a href="#salades">Salades</a>
+  <a href="#sushi">Sushi</a>
+  <a href="#carte-des-boissons-vins">Boissons &amp; vins</a>
+  <a href="#menu-hotel-entreprise">Hôtel &amp; entreprise</a>
+  <span class="sep"></span>
+  <a href="#cocktails-kiddoush">Cocktails &amp; kiddouch</a>
+  <a href="#petit-dejeuner">Petit-déjeuner</a>
+  <a href="#formule-anniversaire">Anniversaire</a>
+  <a href="#gouters-sucres">Goûters</a>
+  <a href="#gateau-anniversaire">Gâteaux</a>
+  <a href="#location-salle">Salles</a>
+  <a href="#livraison">Livraison</a>
+</div></div>
+
+<div id="menus">
+<div class="wrap group-title"><p class="label">Nos menus</p><h2>À table chez O’Centre</h2><p>Prix en CHF, TVA comprise.</p></div>
+
+<section class="block" id="menu-du-restaurant"><div class="wrap bgrid">
+  <figure class="tall"><img src="img/menu-du-jour-fallafel.webp" alt="Assiette de falafels, pita et salade israélienne" loading="lazy"></figure>
+  <div>
+    <h3>Menu du restaurant</h3>
+    <p class="intro">Le midi, du mardi au vendredi.</p>
+    <p class="cat">Entrées</p>
+    <div class="it"><span class="n">Salade mêlée<small>Batavia, concombre, tomate, maïs, carotte</small></span><span class="d"></span><b>5.–</b></div>
+    <div class="it"><span class="n">Salade israélienne<small>Concombre, tomate, persil, citron</small></span><span class="d"></span><b>5.–</b></div>
+    <p class="cat">Plats</p>
+    <div class="it"><span class="n">Sandwich falafel<small>Pita, falafel, houmous, crudités, sauce tahina</small></span><span class="d"></span><b>23.–</b></div>
+    <div class="it"><span class="n">Filet de daurade grillé<small>Servi avec la garniture du jour</small></span><span class="d"></span><b>23.–</b></div>
+    <div class="it"><span class="n">Entrecôte de bœuf<small>Servie avec la garniture du jour</small></span><span class="d"></span><b>23.–</b></div>
+    <div class="it"><span class="n">Schnitzel de dinde maison, 200 g<small>Servi avec quartier de citron &amp; frites</small></span><span class="d"></span><b>23.–</b></div>
+    <p class="cat">Desserts</p>
+    <div class="it"><span class="n">Cake de la semaine</span><span class="d"></span><b>5.–</b></div>
+    <div class="it"><span class="n">Dessert du moment</span><span class="d"></span><b>8.–</b></div>
+    <div class="it"><span class="n">Fruit frais</span><span class="d"></span><b>1.–</b></div>
+    <div class="kids">
+      <p class="cat">Mini Miam · enfants jusqu’à 12 ans</p>
+      <div class="it"><span class="n">Schnitzel 100 g<small>Frites &amp; légumes</small></span><span class="d"></span><b>12.–</b></div>
+      <div class="it"><span class="n">Frites &amp; salade<small>Salade israélienne &amp; frites</small></span><span class="d"></span><b>12.–</b></div>
+      <div class="it" style="border:0"><span class="n">Hot dog<small>Pain, saucisse &amp; frites</small></span><span class="d"></span><b>12.–</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="menu-de-shabbat"><div class="wrap bgrid flip">
+  <figure><img src="img/menu-shabbat.webp" alt="Plat mijoté du menu de Shabbat" loading="lazy"></figure>
+  <div>
+    <h3>Menu de Shabbat</h3>
+    <p class="intro">À commander pour votre table de Shabbat. Prix par personne sur demande.</p>
+    <p class="cat">Entrées</p>
+    <div class="it"><span class="n">3 à 5 salades à partager<small>250 g par personne, cuites ou crues</small></span></div>
+    <p class="cat">Plat</p>
+    <div class="it"><span class="n">Plat principal<small>Deux garnitures, légumes et féculents</small></span></div>
+    <div class="it"><span class="n">Hallot maison<small>200 g par personne</small></span></div>
+    <p class="cat">Dessert</p>
+    <div class="it"><span class="n">Le dessert du jour</span></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap cols" style="gap:0 48px">
+  <div id="nos-hallots-maison">
+    <h3>Nos hallot maison</h3>
+    <p class="intro">Pour Shabbat et les fêtes. Sur commande, prix sur demande.</p>
+    <div class="it"><span class="n">Petite</span><span class="d"></span><b>100 g</b></div>
+    <div class="it"><span class="n">Moyenne</span><span class="d"></span><b>200 g</b></div>
+    <div class="it"><span class="n">Grande</span><span class="d"></span><b>400 g</b></div>
+  </div>
+  <div id="charcuterie">
+    <h3>Charcuterie</h3>
+    <p class="intro">Pour vos apéritifs et kiddouchim.</p>
+    <div class="it"><span class="n">Plateau de charcuterie</span><span class="d"></span><b>sur demande</b></div>
+  </div>
+</div></section>
+
+<section class="block" id="salades"><div class="wrap bgrid flip">
+  <figure><img src="img/nos-salades.webp" alt="Assortiment de salades maison" loading="lazy"></figure>
+  <div>
+    <h3>Nos salades</h3>
+    <span class="price-tag">CHF 16.50 / 400 g</span>
+    <div class="pills">
+      <span>Salade israélienne</span><span>Concombre à l’aneth</span><span>Carottes râpées aux herbes &amp; citron</span><span>Carotte rouge à l’orange</span><span>Carottes au cumin</span><span>Chou râpé</span><span>Coleslaw</span><span>Courgettes marinées au vinaigre</span><span>Poivrons grillés</span><span>Aubergines grillées, ail &amp; persil</span><span>Caviar d’aubergines</span><span>Houmous maison</span><span>Pois chiches, poivrons &amp; oignons</span><span>Salade d’œufs</span><span>Thon, pommes de terre &amp; mayonnaise</span><span>Salade du Chef</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="sushi"><div class="wrap bgrid">
+  <figure><img src="img/sushi.webp" alt="Plateau de sushis" loading="lazy"></figure>
+  <div>
+    <h3>Sushi</h3>
+    <p class="intro">Préparés par Sushi Zen à Lausanne, sous la surveillance du rabbin. Les maki sont vendus par paire, les nigiri à l’unité. Commande uniquement par l’intermédiaire du Centre.</p>
+    <div class="cols">
+      <div><p class="cat">Maki</p>
+        <div class="it"><span class="n">Concombre</span></div><div class="it"><span class="n">Salade d’algues</span></div><div class="it"><span class="n">Avocat</span></div><div class="it"><span class="n">Saumon</span></div><div class="it"><span class="n">Thon</span></div><div class="it"><span class="n">Thon &amp; sésame</span></div><div class="it"><span class="n">Saumon &amp; avocat</span></div></div>
+      <div><p class="cat">Nigiri</p>
+        <div class="it"><span class="n">Saumon</span></div><div class="it"><span class="n">Avocat</span></div><div class="it"><span class="n">Thon</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="carte-des-boissons-vins"><div class="wrap bgrid flip">
+  <figure><img src="img/reservation-bg.webp" alt="Une table du restaurant, eau et poisson grillé" loading="lazy"></figure>
+  <div>
+    <h3>Boissons &amp; vins</h3>
+    <p class="cat">Sans alcool</p>
+    <div class="it"><span class="n">Verre de soft, 30 cl<small>Coca, Coca Zero, Sprite, Fanta, thé froid citron ou pêche, jus de pomme</small></span><span class="d"></span><b>4.–</b></div>
+    <div class="it"><span class="n">Bouteille de soft, 150 cl</span><span class="d"></span><b>12.–</b></div>
+    <div class="it"><span class="n">Eau plate ou gazeuse, 150 cl</span><span class="d"></span><b>9.–</b></div>
+    <div class="it"><span class="n">Carafe d’eau</span><span class="d"></span><b>offerte avec une boisson</b></div>
+    <div class="it"><span class="n">Koumkoum thé &amp; café</span><span class="d"></span><b>offert avec une boisson</b></div>
+    <p class="cat">Boissons chaudes</p>
+    <div class="it"><span class="n">Café, expresso, crème</span><span class="d"></span><b>2.–</b></div>
+    <div class="it"><span class="n">Thé</span><span class="d"></span><b>2.–</b></div>
+    <p class="cat">Vins</p>
+    <div class="it"><span class="n">Vin au verre<small>Cantina Merlot · Cantina Cabernet Sauvignon</small></span><span class="d"></span><b>6.–</b></div>
+    <div class="it"><span class="n">Vin blanc, vin rouge en bouteille</span><span class="d"></span><b>sur demande</b></div>
+    <div class="it"><span class="n">Jus de raisin</span><span class="d"></span><b>sur demande</b></div>
+    <div class="it"><span class="n">Droit de bouchon</span><span class="d"></span><b>sur demande</b></div>
+  </div>
+</div></section>
+
+<section class="block" id="menu-hotel-entreprise"><div class="wrap">
+  <div class="bgrid" style="margin-bottom:10px">
+    <figure><img src="img/menu-hotel.webp" alt="Buffet servi pour une entreprise" loading="lazy"></figure>
+    <div>
+      <h3>Menu Hôtel &amp; Entreprise</h3>
+      <p class="intro">Menus composables (entrée, plat, dessert), livrés ou servis sur place. Deux garnitures à choix par plat.</p>
+      <p class="cat">Entrées</p>
+      <div class="pills"><span>Tartelettes aux légumes</span><span>Salade mêlée</span><span>Bouillon de poulet aux petites pâtes</span><span>Crème de légumes</span><span>Potage du jour</span><span>Velouté de tomates</span></div>
+      <p class="cat">Plats</p>
+      <div class="pills"><span>Pavé de saumon mariné soja-miel, sésame</span><span>Filet de dorade sauce citronnée</span><span>Poulet rôti aux herbes</span><span>Émincé de dinde au curry</span><span>Magret de canard à l’orange (+ 5.–)</span><span>Tajine d’agneau aux pruneaux</span><span>Rôti de bœuf haché et son jus</span><span>Ragoût de bœuf sauce du Chef</span><span>Lasagne végétarienne</span><span>Chausson aux champignons</span></div>
+      <p class="cat">Garnitures</p>
+      <div class="pills"><span>Riz basmati</span><span>Riz pilaf</span><span>Pommes de terre sautées</span><span>Pâtes</span><span>Haricots verts</span><span>Courgettes poêlées</span><span>Ratatouille</span><span>Épinards hachés</span><span>Légumes du marché</span></div>
+      <p class="cat">Desserts</p>
+      <div class="pills"><span>Salade de fruits frais</span><span>Tarte de Linz</span><span>Compote de pommes</span><span>Cake marbré</span><span>Cake au citron</span></div>
+    </div>
+  </div>
+  <p class="cat" style="margin-top:30px">Nos suggestions</p>
+  <div class="menus4">
+    <div><strong>Menu 1</strong><p>Salade mêlée</p><p>Poulet rôti aux herbes, haricots verts &amp; riz pilaf</p><p>Salade de fruits frais</p></div>
+    <div><strong>Menu 2</strong><p>Bouillon de poulet aux petites pâtes</p><p>Pavé de saumon mariné soja-miel, épinards &amp; riz basmati</p><p>Cake marbré</p></div>
+    <div><strong>Menu 3</strong><p>Potage du jour</p><p>Rôti de bœuf haché et son jus, haricots verts &amp; pâtes</p><p>Tarte de Linz</p></div>
+    <div><strong>Menu 4</strong><p>Salade mêlée</p><p>Lasagne végétarienne, légumes du marché &amp; pommes de terre sautées</p><p>Cake marbré</p></div>
+  </div>
+  <p class="cat" style="margin-top:30px">Apéritif &amp; pause café</p>
+  <div class="pills"><span>Börekas végétarien</span><span>Triangle au thon</span><span>Triangle au saumon</span><span>Triangle aux œufs</span><span>Saumon fumé</span><span>Tarte de Linz</span><span>Brochette de fruits frais</span><span>Cake marbré</span><span>Cake au citron</span></div>
+</div></section>
+</div>
+
+<div class="dark" id="evenements">
+<div class="wrap group-title"><p class="label">Événements</p><h2>Pour vos fêtes et réceptions</h2><p>Kiddouchim, Bar et Bat Mitzvah, anniversaires, réunions : sur place, chez vous ou dans le lieu de votre choix.</p></div>
+
+<section class="block" id="cocktails-kiddoush"><div class="wrap bgrid">
+  <figure><img src="img/plate-hone4.webp" alt="Plateau de légumes rôtis du traiteur" loading="lazy"></figure>
+  <div>
+    <h3>Cocktails &amp; kiddouch</h3>
+    <p class="intro">Pièces salées à composer selon votre réception. Demandes hors menu possibles.</p>
+    <div class="pills">
+      <span>Chips</span><span>Cacahuètes</span><span>Olives</span><span>Bretzels</span><span>Mini pizza</span><span>Flûte au sésame</span><span>Flûte au curry</span><span>Crudités &amp; sauce</span><span>Choux à la mousse de thon</span><span>Canapé au saumon fumé</span><span>Canapé au thon</span><span>Canapé aux œufs</span><span>Verrine houmous &amp; pita</span><span>Œuf mimosa</span><span>Saucisse en cage</span><span>Cuillère de babaganoush</span><span>Dés de quiche aux légumes</span><span>Falafel &amp; sauce tahina</span><span>Verrine salade d’œufs &amp; pommes de terre</span><span>Verrine de taboulé aux herbes</span><span>Verrine avocat &amp; tomate</span><span>Mini kefta</span><span>Wings de poulet</span><span>Brochette de dinde</span><span>Verrine avocat &amp; saumon fumé</span><span>Verrine thon &amp; pêche</span><span>Bouchée de saumon frais soja &amp; sésame</span><span>Beignet de poisson</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="petit-dejeuner"><div class="wrap bgrid flip">
+  <figure><img src="img/petit-dej.webp" alt="Formule petit-déjeuner" loading="lazy"></figure>
+  <div>
+    <h3>Formule petit-déjeuner</h3>
+    <span class="price-tag">CHF 35.–</span>
+    <div class="pills"><span>Saumon fumé</span><span>Fruits frais</span><span>Pain</span><span>Margarine &amp; confiture</span><span>Croissant &amp; pain au chocolat (halavi)</span><span>Jus d’orange</span></div>
+  </div>
+</div></section>
+
+<section class="block" id="formule-anniversaire"><div class="wrap bgrid">
+  <figure><img src="img/gat-anniversaire.webp" alt="Gâteau d’anniversaire" loading="lazy"></figure>
+  <div>
+    <h3>Formule anniversaire</h3>
+    <span class="price-tag">De 1 à 99 ans</span>
+    <p>Pour célébrer un anniversaire, O’Centre prépare le gâteau et le goûter, sur place ou ailleurs. Une salle peut être louée pour accueillir vos invités.</p>
+    <p>Pour l’organisation générale (mise en place de la salle, animations, garde des enfants…), contactez M. Simon Bismuth, responsable jeunesse à la CILV : <a href="tel:+41796256667" style="color:var(--saffron)">079 625 66 67</a>.</p>
+  </div>
+</div></section>
+
+<section class="block" id="gouters-sucres"><div class="wrap bgrid flip">
+  <figure><img src="img/gouter.webp" alt="Goûters sucrés" loading="lazy"></figure>
+  <div>
+    <h3>Nos goûters sucrés</h3>
+    <span class="price-tag">CHF 35.– le plateau de 10 pièces</span>
+    <div class="pills"><span>Mini crêpes</span><span>Cookies</span><span>Cake maison</span><span>Pain perdu</span><span>Roulade à la confiture</span><span>Brochette de fruits</span><span>Verrine de fruits frais</span><span>Popcorn sucré</span></div>
+  </div>
+</div></section>
+
+<section class="block" id="gateau-anniversaire"><div class="wrap">
+  <h3>Gâteaux d’anniversaire</h3>
+  <div class="cols" style="margin-top:14px">
+    <div>
+      <div class="it"><span class="n">Cake au chocolat<small>10 personnes</small></span><span class="d"></span><b>18.–</b></div>
+      <div class="it"><span class="n">Cake au citron<small>10 personnes</small></span><span class="d"></span><b>18.–</b></div>
+      <div class="it"><span class="n">Cake marbré<small>10 personnes</small></span><span class="d"></span><b>18.–</b></div>
+      <div class="it"><span class="n">Cake aux céréales<small>10 personnes</small></span><span class="d"></span><b>18.–</b></div>
+    </div>
+    <div>
+      <div class="it"><span class="n">Tarte aux pommes<small>26 cm ⌀</small></span><span class="d"></span><b>22.–</b></div>
+      <div class="it"><span class="n">Gâteau aux amandes<small>26 cm ⌀</small></span><span class="d"></span><b>22.–</b></div>
+      <div class="it"><span class="n">Gâteau au chocolat<small>26 cm ⌀</small></span><span class="d"></span><b>22.–</b></div>
+      <div class="it"><span class="n">Tarte de Linz<small>26 cm ⌀</small></span><span class="d"></span><b>22.–</b></div>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="it"><span class="n">Génoise aux fruits frais<small>Décoration incluse · minimum 5 personnes</small></span><span class="d"></span><b>5.– / pers.</b></div>
+    <div class="it"><span class="n">Génoise au chocolat<small>Décoration incluse · minimum 5 personnes</small></span><span class="d"></span><b>5.– / pers.</b></div>
+  </div>
+</div></section>
+
+<section class="block rooms" id="location-salle"><div class="wrap bgrid">
+  <figure class="tall"><img src="img/ocentre-salle.webp" alt="La salle du restaurant" loading="lazy"></figure>
+  <div>
+    <h3>Location de salles</h3>
+    <p class="intro">Prix pour 3 heures, frais de nettoyage compris. CHF 70.– par heure supplémentaire.</p>
+    <p class="cat">Centre communautaire</p>
+    <div class="it"><span class="n">Petite salle<small>10 places</small></span><span class="d"></span><b>140.–</b></div>
+    <div class="it"><span class="n">Salle du restaurant<small>100 places</small></span><span class="d"></span><b>370.–</b></div>
+    <div class="it"><span class="n">Salle du 2e étage<small>60 places</small></span><span class="d"></span><b>370.–</b></div>
+    <div class="it"><span class="n">Bibliothèque<small>12 places</small></span><span class="d"></span><b>140.–</b></div>
+    <p class="cat">Synagogue</p>
+    <div class="it"><span class="n">Oratoire « Petite Synagogue »<small>40 places</small></span><span class="d"></span><b>250.–</b></div>
+    <p class="note"><b style="color:#fff">Salle offerte</b> (hors sécurité) si la commande traiteur dépasse le prix de la location. Frais de sécurité en sus. Capacité des salles à respecter, document à signer pour validation.</p>
+  </div>
+</div></section>
+
+<section class="block" id="livraison"><div class="wrap">
+  <h3>Livraison</h3>
+  <p class="intro">Du lundi au vendredi, de 8h00 à 17h00. En dehors de ces horaires, au cas par cas, avec un tarif adapté. Distance calculée sur Google Maps.</p>
+  <div class="cols">
+    <div class="it"><span class="n">Lausanne<small>Lausanne, Pully, Paudex, Prilly, Renens, Chavannes-près-Renens</small></span><span class="d"></span><b>35.–</b></div>
+    <div class="it"><span class="n">Hors Lausanne, jusqu’à 20 km<small>+ CHF 1.– par km, aller-retour</small></span><span class="d"></span><b>35.– + km</b></div>
+    <div class="it"><span class="n">Au-delà de 20 km</span><span class="d"></span><b>sur demande</b></div>
+  </div>
+</div></section>
+<div style="height:40px"></div>
+</div>
+
+<div class="wrap">
+  <div class="kasher">
+    <div class="seal">Strictement<br>basari</div>
+    <div>
+      <h3>Cacherout &amp; supervision</h3>
+      <ul>
+        <li>Sous la surveillance rabbinique de la CILV : le Rav Eliezer Di Martino et son adjoint Olivier Karsenty.</li>
+        <li>Tous les plats à emporter sont préparés et scellés selon ses directives et portent le sceau du Rabbinat de Lausanne.</li>
+        <li>Certificat de cacherout disponible sur place ou sur demande (CHF 30.–).</li>
+        <li>Plats à réchauffer selon la feuille de directives jointe à la livraison.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="infos" id="infos">
+    <div class="card"><h3>Horaires</h3><table><tr><td>Mardi – vendredi</td><td>11h30 – 14h00</td></tr><tr><td>Dimanche &amp; lundi</td><td>sur demande</td></tr></table><p class="note" style="margin-top:12px">Réservation conseillée.</p></div>
+    <div class="card"><h3>Nous trouver</h3><p>Centre communautaire de la CILV<br>Avenue Georgette 3, 1001 Lausanne</p><p><a href="https://maps.app.goo.gl/BxKcGCA5Yt3KnSiFA" target="_blank" rel="noopener">Itinéraire →</a></p></div>
+    <div class="card"><h3>Réserver &amp; commander</h3><p><a href="tel:+41213417242">021 341 72 42</a></p><p><a href="https://wa.me/41767553605">WhatsApp 076 755 36 05</a></p><p><a href="mailto:events@cilv.ch">events@cilv.ch</a></p><p><a href="https://g.page/r/CaKzN_sywVP3EAE/review" target="_blank" rel="noopener">Laisser un avis Google →</a></p></div>
+  </div>
+</div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>O’Centre · Restaurant cacher de la <a href="/cilv/">CILV</a> · Avenue Georgette 3, 1001 Lausanne</p>
+    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © O’Centre · Ceci n’est pas le site officiel.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('#tabs a')),bar=document.querySelector('#tabs .wrap');
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function upd(){
+    var y=window.scrollY+160,cur=-1;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+    if(cur>=0){var a=links[cur];var l=a.offsetLeft-bar.clientWidth/2+a.clientWidth/2;bar.scrollTo({left:l,behavior:'smooth'})}
+  }
+  var t;window.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(upd,60)},{passive:true});upd();
+})();
+</script>
+</body>
+</html>
