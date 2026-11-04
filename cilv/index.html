@@ -5,616 +5,72 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>CILV · Communauté Israélite de Lausanne et du Canton de Vaud</title>
-<meta name="description" content="Communauté Israélite de Lausanne et du Canton de Vaud : Grande Synagogue, offices, centre communautaire, restaurant cacher O’Centre, jeunesse, mikvé, cimetières, service social. Avenue Georgette 3, 1001 Lausanne.">
+<meta name="description" content="Communauté Israélite de Lausanne et du Canton de Vaud : synagogue, offices, vie juive, restaurant cacher, jeunesse. Avenue Georgette 3, 1001 Lausanne.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --stone:#f6f1e7; --paper:#fffcf6; --ink:#161b2e; --muted:#5d6172; --line:#e3d9c6;
-  --navy:#16224a; --navy-2:#0e1633; --gold:#c39a3e; --gold-2:#e2c27a; --terra:#a5462f;
-  --head:Fraunces,Georgia,serif; --body:Inter,system-ui,sans-serif; --wrap:1180px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--stone);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
-img{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
-.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
-.label{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center}
-.demo-banner a{color:#1A1A1A;font-weight:700}
-.util{background:var(--navy-2);color:#b9bfd3;font-size:.85rem}
-.util .wrap{display:flex;justify-content:space-between;gap:16px;padding:7px 0;flex-wrap:wrap}
-.util a{text-decoration:none;color:#fff}
-header{position:sticky;top:0;z-index:40;background:rgba(255,252,246,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand svg{width:38px;height:38px;flex:none}
-.brand b{font-family:var(--head);font-size:1.55rem;font-weight:700;letter-spacing:.04em;color:var(--navy)}
-.brand small{display:block;font-size:.68rem;color:var(--muted);letter-spacing:.02em;line-height:1.3;max-width:200px}
-.menu{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
-.menu a{text-decoration:none;font-weight:500;font-size:.93rem;color:var(--ink)}
-.menu a:hover{color:var(--terra)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:var(--navy);color:#fff !important;font-weight:600;text-decoration:none;border:1.5px solid var(--navy);font-size:.93rem}
-.btn:hover{background:var(--navy-2)}
-.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--navy-2) !important}
-.btn.line{background:transparent;color:inherit !important;border-color:currentColor}
-.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:20px;color:var(--navy)}
-
-.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,51,.15) 0%,rgba(14,22,51,.55) 45%,rgba(14,22,51,.92) 100%)}
-.hero .wrap{position:relative;z-index:1;padding:120px 0 64px}
-.hero .label{color:var(--gold-2)}
-.hero h1{font-size:clamp(2.6rem,6vw,5rem);max-width:15ch;margin:14px 0 18px}
-.hero p{font-size:1.15rem;max-width:56ch;color:#e3e6f0;margin:0}
-.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.facts{background:var(--navy);color:#dfe3ef}
-.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-.facts div{padding:22px 22px;border-left:1px solid rgba(255,255,255,.1)}
-.facts div:first-child{border-left:0;padding-left:0}
-.facts b{display:block;font-family:var(--head);font-size:1.9rem;color:var(--gold-2);font-weight:600;line-height:1.1}
-.facts span{font-size:.88rem}
-
-section{padding:96px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
-.sec-head h2{font-size:clamp(2.1rem,4.4vw,3.4rem);margin-top:10px}
-.sec-head p{max-width:46ch;margin:0;color:var(--muted)}
-
-/* Agenda */
-.agenda{background:var(--paper);border-bottom:1px solid var(--line)}
-.agenda .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
-.agenda h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 14px}
-.agenda p{color:var(--muted);margin:0 0 20px}
-.events{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.events li{background:var(--stone);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:500;display:flex;gap:12px;align-items:flex-start}
-.events li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--gold);margin-top:8px}
-.live{font-size:.78rem;color:var(--muted);margin-top:12px}
-
-/* Offices */
-.offices .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.offices figure{margin:0;position:relative}
-.offices figure img{border-radius:20px;width:100%;aspect-ratio:4/3;object-fit:cover}
-.offices figure img.small{position:absolute;width:44%;aspect-ratio:1/1;right:-18px;bottom:-30px;border:6px solid var(--stone);border-radius:16px}
-.tl{list-style:none;margin:22px 0 0;padding:0;border-left:2px solid var(--gold)}
-.tl li{padding:0 0 18px 22px;position:relative}
-.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--stone);border:2px solid var(--gold)}
-.tl b{display:block;font-family:var(--head);font-size:1.12rem}
-.tl span{color:var(--muted);font-size:.95rem}
-.note{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:.92rem;color:var(--muted);margin-top:8px}
-.note a{color:var(--terra);font-weight:600}
-
-/* Synagogue */
-.syn{background:var(--navy-2);color:#d9deeb}
-.syn .label{color:var(--gold-2)}
-.syn h2{color:#fff}
-.syn .sec-head p{color:#aeb6cc}
-.syn-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px}
-.syn-text p{margin:0 0 16px}
-.syn-text .lead{font-family:var(--head);font-size:1.45rem;line-height:1.35;color:#fff}
-.syn details summary{cursor:pointer;color:var(--gold-2);font-weight:600;margin-bottom:14px}
-.dates{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
-.dates div{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px}
-.dates b{display:block;font-family:var(--head);font-size:1.6rem;color:var(--gold-2)}
-.dates span{font-size:.85rem;color:#aeb6cc}
-.quote{margin:0;position:relative}
-.quote img{width:100%;border-radius:18px;aspect-ratio:3/2;object-fit:cover}
-.quote figcaption{font-family:var(--head);font-style:italic;font-size:1.25rem;color:#fff;margin-top:14px;line-height:1.35}
-.quote figcaption small{display:block;font-family:var(--body);font-style:normal;font-size:.8rem;color:#aeb6cc;margin-top:6px}
-.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:46px}
-.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px;aspect-ratio:1/1}
-.gal img.w{grid-column:span 2;aspect-ratio:auto}
-.visit-box{margin-top:28px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px 22px}
-.visit-box a{color:var(--gold-2)}
-
-/* Communauté */
-.words{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.word{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.word img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 25%}
-.word .in{padding:26px 28px 28px}
-.word h3{font-size:1.6rem;margin:8px 0 12px}
-.word p{margin:0 0 12px;color:#363a4a}
-.word .sig{font-family:var(--head);font-style:italic;color:var(--terra);margin-top:auto}
-.buts{margin-top:24px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.buts div{border-top:2px solid var(--navy);padding-top:14px;font-size:.95rem}
-.buts b{display:block;font-family:var(--head);font-size:2rem;color:var(--gold);line-height:1}
-
-/* Lieux */
-.lieux{background:var(--paper)}
-.places{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.place{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--stone);display:flex;flex-direction:column}
-.place img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.ph{aspect-ratio:4/3;background:var(--navy);color:#dfe3ef;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;gap:4px;background-image:radial-gradient(circle at 85% 20%,rgba(226,194,122,.25),transparent 55%)}
-.ph span{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2);font-weight:700}
-.ph b{font-family:var(--head);font-size:2.6rem;color:#fff;font-weight:600;line-height:1}
-.ph small{font-size:.85rem;color:#aeb6cc}
-.place .in{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
-.place h3{font-size:1.45rem}
-.place p{margin:0;font-size:.97rem;color:#3b3f4f}
-.place .meta{margin-top:auto;font-size:.9rem;border-top:1px solid var(--line);padding-top:12px}
-.place .meta a{color:var(--terra);font-weight:600}
-.cim{margin-top:22px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:16px;background:var(--navy);color:#dfe3ef;border-radius:20px;padding:26px 28px}
-.cim h3{color:#fff;font-size:1.5rem}
-.cim p{margin:0;font-size:.93rem}
-.cim b{color:var(--gold-2);display:block;font-weight:600}
-.cim a{color:var(--gold-2)}
-
-/* Vie juive */
-.vie-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
-.resto{background:var(--terra);color:#fbeee8;border-radius:24px;padding:36px 36px 32px;display:flex;flex-direction:column;gap:14px}
-.resto .label{color:#ffd9a8}
-.resto h3{font-size:2.3rem;color:#fff}
-.resto p{margin:0}
-.resto .hours{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
-.resto .hours div{background:rgba(0,0,0,.14);border-radius:14px;padding:14px 16px;font-size:.93rem}
-.resto .hours b{display:block;color:#fff}
-.resto .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
-.resto .btn{background:#fff;border-color:#fff;color:var(--terra) !important}
-.resto .btn.line{background:transparent;color:#fff !important;border-color:#fff}
-.stack{display:grid;gap:16px}
-.mini{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
-.mini h3{font-size:1.3rem;margin-bottom:8px}
-.mini p{margin:0 0 8px;font-size:.95rem;color:#3b3f4f}
-.mini a{color:var(--terra);font-weight:600}
-.shops{margin-top:24px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.shop{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 18px}
-.shop b{display:block;font-family:var(--head);font-size:1.12rem}
-.shop small{display:block;color:var(--gold);font-weight:600;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;margin:2px 0 8px}
-.shop p{margin:0;font-size:.88rem;color:var(--muted)}
-.cours{margin-top:24px;background:var(--navy);color:#dfe3ef;border-radius:22px;padding:30px 32px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}
-.cours h3{color:#fff;font-size:1.8rem;margin:8px 0 10px}
-.cours .label{color:var(--gold-2)}
-.cours ul{list-style:none;margin:0;padding:0}
-.cours li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.95rem}
-.cours li b{color:var(--gold-2);display:block;font-weight:600}
-
-/* Jeunesse */
-.jeun{background:var(--paper)}
-.kids{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.kid{border-radius:22px;padding:28px 28px 26px;display:flex;flex-direction:column;gap:10px}
-.kid:nth-child(1){background:#e9efe2}
-.kid:nth-child(2){background:#f8e7c9}
-.kid:nth-child(3){background:#e2e6f3}
-.kid .age{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
-.kid h3{font-size:1.65rem}
-.kid p{margin:0;font-size:.96rem;color:#33374a}
-.kid ul{margin:0;padding-left:18px;font-size:.93rem;color:#33374a}
-.kid .meta{margin-top:auto;padding-top:12px;border-top:1px solid rgba(0,0,0,.1);font-size:.9rem}
-.kid .meta a{color:var(--navy);font-weight:600}
-.uejl{margin-top:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.uejl div{background:var(--stone);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:.9rem;color:#3b3f4f}
-.uejl b{display:block;font-family:var(--head);font-size:1.08rem;color:var(--ink)}
-.uejl small{color:var(--gold);font-weight:700}
-
-/* Membre */
-.membre .grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
-.membre h2{font-size:clamp(2.1rem,4.4vw,3.4rem);margin:10px 0 18px}
-.membre p{margin:0 0 14px}
-.steps{list-style:none;margin:20px 0 26px;padding:0;counter-reset:s}
-.steps li{counter-increment:s;padding:12px 0 12px 52px;position:relative;border-bottom:1px solid var(--line)}
-.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
-.classes{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px 28px}
-.classes h3{font-size:1.4rem;margin-bottom:6px}
-.classes p{font-size:.92rem;color:var(--muted)}
-.cl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
-.cl span{background:var(--stone);border-radius:10px;padding:8px 10px;font-size:.85rem;display:flex;justify-content:space-between;gap:6px}
-.cl span b{font-weight:600}
-.biblio{margin-top:18px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:var(--navy);color:#dfe3ef;border-radius:20px;padding:20px 24px}
-.biblio img{width:110px;border-radius:8px}
-.biblio h3{color:#fff;font-size:1.25rem;margin-bottom:6px}
-.biblio p{margin:0;font-size:.9rem}
-
-/* Social */
-.social{background:var(--navy-2);color:#d9deeb}
-.social .grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
-.social h2{color:#fff;font-size:clamp(2rem,4vw,3rem);margin:10px 0 18px}
-.social .label{color:var(--gold-2)}
-.social ul{margin:0 0 16px;padding-left:20px}
-.social .box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px 24px;margin-bottom:16px}
-.social .box h3{color:#fff;font-size:1.3rem;margin-bottom:8px}
-.social .box p{margin:0 0 8px;font-size:.95rem}
-.social a{color:var(--gold-2)}
-
-/* Contact */
-.contacts{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
-.sec{background:var(--navy);color:#dfe3ef;border-radius:24px;padding:32px 34px}
-.sec h3{color:#fff;font-size:2rem;margin:8px 0 16px}
-.sec .label{color:var(--gold-2)}
-.sec p{margin:0 0 10px}
-.sec a{color:#fff}
-.sec table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
-.sec td{padding:9px 0;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
-.sec td:first-child{color:var(--gold-2);width:44%}
-.dir{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px 28px}
-.dir h3{font-size:1.4rem;margin-bottom:10px}
-.dir div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.93rem;flex-wrap:wrap}
-.dir div:last-child{border-bottom:0}
-.dir a{color:var(--terra);font-weight:600;text-decoration:none}
-.links{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
-.links a{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:.86rem;text-decoration:none}
-.links a:hover{border-color:var(--gold)}
-footer{background:var(--navy-2);color:#9ea6bf;padding:30px 0;font-size:.88rem}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
-.foot p{margin:0}
-.credit a{color:#F5C400;text-decoration:none}
-
-@media (max-width:1020px){
-  .menu{gap:16px}
-  .agenda .grid,.offices .grid,.syn-grid,.membre .grid,.social .grid,.contacts,.vie-grid,.cours{grid-template-columns:1fr}
-  .places,.kids{grid-template-columns:1fr 1fr}
-  .shops,.uejl,.buts{grid-template-columns:1fr 1fr}
-  .cim{grid-template-columns:1fr 1fr}
-  .gal{grid-template-columns:repeat(3,1fr)}
-  .offices figure img.small{right:10px}
-}
-@media (max-width:860px){
-  .menu{display:none;position:absolute;top:74px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:flex-start;padding:18px 16px 24px;gap:16px;border-bottom:1px solid var(--line)}
-  .menu.open{display:flex}
-  .burger{display:block}
-  .brand small{display:none}
-}
-@media (max-width:640px){
-  body{font-size:16px}
-  .wrap{width:min(var(--wrap),100% - 32px)}
-  section{padding:64px 0}
-  .hero{min-height:560px}
-  .hero .wrap{padding:90px 0 44px}
-  .facts .wrap{grid-template-columns:1fr 1fr}
-  .facts div{border-left:0;padding:16px 0}
-  .events,.words,.places,.kids,.shops,.uejl,.dates,.cim,.resto .hours{grid-template-columns:1fr}
-  .buts{grid-template-columns:1fr 1fr}
-  .cl{grid-template-columns:1fr 1fr}
-  .gal{grid-template-columns:1fr 1fr}
-  .gal img.w{grid-column:span 2}
-  .offices figure img.small{display:none}
-  .resto,.sec,.cours{padding:26px 22px}
-  .biblio{grid-template-columns:1fr}
-}
-</style>
+<link rel="stylesheet" href="/cilv/style.css">
 <script defer src="https://stats.eliorpap.fr/script.js" data-website-id="c527fc52-5570-4611-a9e8-56e4c7506f9c"></script>
 <script defer src="/suivi.js"></script>
 </head>
 <body>
 <div class="demo-banner">Proposition de nouveau site pour la CILV, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
-<div class="util"><div class="wrap"><span>Avenue Georgette 3, 1001 Lausanne</span><span>Secrétariat : <a href="tel:+41213417240">+41 21 341 72 40</a> · mardi à jeudi, 9h–12h</span></div></div>
+<div class="util"><div class="wrap"><span>Secrétariat : <a href="tel:+41213417240">+41 21 341 72 40</a> · mardi à jeudi, 9h–12h</span><span><b class="lang">FR</b> · EN</span></div></div>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top">
+    <a class="brand" href="/cilv/">
       <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#16224a"/><path d="M20 8l10.4 18H9.6zM20 32L9.6 14h20.8z" fill="none" stroke="#e2c27a" stroke-width="1.8" stroke-linejoin="round"/></svg>
       <span><b>CILV</b><small>Communauté Israélite de Lausanne et du Canton de Vaud</small></span>
     </a>
     <button class="burger" aria-label="Menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
-    <ul class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
-      <li><a href="#offices">Offices</a></li>
-      <li><a href="#synagogue">Synagogue</a></li>
-      <li><a href="#vie-juive">Vie juive</a></li>
-      <li><a href="#jeunesse">Jeunesse</a></li>
-      <li><a href="#membre">Devenir membre</a></li>
-      <li><a class="btn" href="#contact">Contact</a></li>
-    </ul>
+    <ul class="menu"><li class="dd"><button type="button" aria-haspopup="true">La CILV<span class="chev">▾</span></button><div class="sub"><a href="/cilv/qui-sommes-nous/">Qui sommes-nous ?</a><a class="m" href="/cilv/espace-membres/">Le comité<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a class="m" href="/cilv/espace-membres/">Le bureau<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a href="/cilv/historique/">Historique</a><a class="m" href="/cilv/espace-membres/">Statuts<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a href="/cilv/batiments/">Bâtiments</a><a href="/cilv/cimetieres/">Cimetières</a><a class="m" href="/cilv/espace-membres/">Associations communautaires<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a href="/cilv/liens-utiles/">Liens utiles</a><a href="/cilv/contact/">Écrivez-nous</a><a href="/cilv/le-mot-du-president/">Le mot du président</a><a href="/cilv/le-mot-du-rabbin/">Le mot du Rabbin</a></div></li><li class="dd"><button type="button" aria-haspopup="true">Horaires<span class="chev">▾</span></button><div class="sub"><a class="m" href="/cilv/espace-membres/">Offices des shabbatot<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a class="m" href="/cilv/espace-membres/">Offices de la semaine<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a class="m" href="/cilv/espace-membres/">Calendrier des fêtes juives<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a></div></li><li class="dd"><button type="button" aria-haspopup="true">Vie juive<span class="chev">▾</span></button><div class="sub"><a href="/cilv/cours/">Cours</a><a href="/cilv/bibliotheque/">Bibliothèque</a><a href="/cilv/produits-cachers/">Listes des produits cachers</a><a href="/cilv/ou-passer-shabbat/">Où passer Shabbat ?</a><a class="m" href="/cilv/espace-membres/">Culture<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a class="m" href="/cilv/espace-membres/">Welcome kit<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a href="/cilv/magasins-cacher/">Magasins cacher</a><a class="m" href="/cilv/espace-membres/">Shalom Magazine<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a href="/cilv/service-social/">Service social</a></div></li><li><a href="/cilv/restaurant/">Restaurant</a></li><li class="dd"><button type="button" aria-haspopup="true">Jeunesse<span class="chev">▾</span></button><div class="sub"><a href="/cilv/cjjl/">CJJL</a><a class="m" href="/cilv/espace-membres/">Talmud-Thora<svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg></a><a href="/cilv/gan-chlomo/">Gan Chlomo et l’École Marx</a><a href="/cilv/uejl/">UEJL</a></div></li></ul>
+    <a class="membres-btn" href="/cilv/espace-membres/"><svg class="lock" viewBox="0 0 16 16" aria-label="réservé aux membres"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/></svg>Espace membre</a>
   </div>
 </header>
+<main>
 
-<main id="top">
-  <section class="hero" style="padding:0">
-    <img src="img/facade.jpg" alt="La façade de la Grande Synagogue de Lausanne" fetchpriority="high" style="object-position:center 35%">
-    <div class="wrap">
-      <p class="label">Depuis 1910 au cœur de Lausanne</p>
-      <h1>Communauté Israélite de Lausanne et du Canton de Vaud</h1>
-      <p>Une communauté traditionnelle, historiquement de rite ashkénaze, qui accueille chaleureusement toutes les personnes de confession juive, quels que soient leur sensibilité et le niveau de leur pratique.</p>
-      <div class="actions"><a class="btn gold" href="#offices">Offices et cours</a><a class="btn line" href="#membre">Devenir membre</a></div>
-    </div>
-  </section>
-
-  <div class="facts"><div class="wrap">
-    <div><b>600</b><span>familles venues de divers horizons</span></div>
-    <div><b>1910</b><span>inauguration de la Grande Synagogue</span></div>
-    <div><b>3</b><span>cimetières, à Prilly et à La Tour-de-Peilz</span></div>
-    <div><b>5–18 ans</b><span>activités jeunesse au CJJL, toute l’année</span></div>
-  </div></div>
-
-  <section class="agenda" id="agenda" style="padding:72px 0">
-    <div class="wrap grid">
-      <div>
-        <p class="label">À l’agenda</p>
-        <h2>Ce qui se passe dans la communauté</h2>
-        <p>Conférences, repas, galas et rencontres des associations. La liste se met à jour toute seule depuis le calendrier de la CILV.</p>
-        <a class="btn" href="#contact">S’inscrire à un événement</a>
-      </div>
-      <div>
-        <ul class="events" id="events">
-          <li>Conférence exceptionnelle par Franck Melloul</li>
-          <li>Rencontre exceptionnelle d’Ilana Gritzewsky, citoyenne israélo-mexicaine, ancienne otage du Hamas</li>
-          <li>Soirée de Gala – Magen David Adom</li>
-          <li>Save the date – Brunch solidaire de l’EFIL</li>
-          <li>L’EFIL danse la hora 👯🇮🇱👯</li>
-          <li>Les repas de l’Âge d’Or</li>
-          <li>Marché cadeau de la Wizo</li>
-        </ul>
-        <p class="live" id="live">Événements publiés sur le calendrier de la CILV.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="offices" id="offices">
-    <div class="wrap grid">
-      <figure>
-        <img src="img/petite-synagogue.jpg" alt="La petite synagogue, au sous-sol de la Grande Synagogue" loading="lazy">
-        <img class="small" src="img/dsc157.jpg" alt="Horloge des offices de la synagogue" loading="lazy">
-      </figure>
-      <div>
-        <p class="label">Offices &amp; cours</p>
-        <h2 style="font-size:clamp(2.1rem,4.4vw,3.4rem);margin:10px 0 16px">Prier et étudier ensemble</h2>
-        <p style="margin:0;color:var(--muted)">La Grande Synagogue est ouverte pour tous les offices de Shabbat et les grandes fêtes. Les offices quotidiens du matin et du soir ont lieu dans « la petite synagogue », au sous-sol du bâtiment, entrée par l’avenue Florimont.</p>
-        <ul class="tl">
-          <li><b>Chaque jour, après l’office du matin</b><span>Halakha journalière avec le Rabbin Eliezer Shai Di Martino, dans la petite synagogue</span></li>
-          <li><b>Vendredi soir, après l’office de Shabbat</b><span>Discours sur la Paracha de la semaine, dans la grande synagogue</span></li>
-          <li><b>Samedi matin, avant le kiddouch</b><span>Paroles de Torah sur la Paracha, dans la petite synagogue</span></li>
-          <li><b>Samedi après-midi, à l’Oneg Shabbat au Centre</b><span>Analyse approfondie d’un thème de la Paracha (cours sur texte)</span></li>
-        </ul>
-        <div class="note">Les horaires détaillés des offices de la semaine, des shabbatot et le calendrier des fêtes sont dans l’<a href="https://cilv.ch/horaires/offices-des-shabbatot">espace membres</a>. Vous souhaitez participer à un office ? <a href="#contact">Écrivez-nous</a>.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="syn" id="synagogue">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="label">Grande Synagogue</p><h2>Une maison de prière pour tous les peuples</h2></div><p>En haut de l’avenue de la Gare, à l’angle des avenues Juste-Olivier et Florimont.</p></div>
-      <div class="syn-grid">
-        <div class="syn-text">
-          <p class="lead">C’est le mardi 9 octobre 1909 que fut posée la première pierre de la synagogue de Lausanne. Son inauguration eut lieu le 7 novembre 1910.</p>
-          <p>À la genèse du projet, un riche mécène juif de Bordeaux, Daniel Iffla-Osiris, qui, en gage de reconnaissance aux Suisses pour l’accueil réservé à l’armée de Bourbaki en 1870, laissa par testament la somme de CHF 50’000.– à la Communauté Israélite de Lausanne afin qu’elle se construise une synagogue, à l’image de celle de la rue Buffault à Paris.</p>
-          <div class="dates">
-            <div><b>1870</b><span>L’armée de Bourbaki accueillie en Suisse</span></div>
-            <div><b>1909</b><span>Pose de la première pierre</span></div>
-            <div><b>1910</b><span>Inauguration, consacrée par le Grand Rabbin de Genève</span></div>
-          </div>
-          <details><summary>Lire toute l’histoire</summary>
-            <p>Il fallut obtenir de l’exécuteur testamentaire, qui n’était autre que l’ancien président de la République Émile Loubet, l’autorisation de construire un édifice moins important, mieux adapté aux besoins locaux. L’accord fut obtenu, mais pour respecter l’esprit du donateur, deux plaques, encore visibles aujourd’hui, furent fixées au pied de l’autel : elles rendent hommage aux grandes figures du judaïsme ainsi qu’aux Français non juifs qui ont œuvré pour la défense des droits des Juifs.</p>
-            <p>La construction débuta sur un terrain entouré de vignes, très excentré, au lieu-dit « En Bellefontaine ». Sous la première pierre, on déposa une cassette contenant les informations essentielles sur la communauté et les noms des membres du comité de l’époque, présidé par Louis Lob, avec MM. Isidore Dreyfuss, Lazare Rhein, Michel Lazare et Albert Katz.</p>
-            <p>Aujourd’hui, la synagogue n’a pas changé. Son environnement, lui, s’est transformé : la voici au cœur de la ville, visible de loin et accessible à tout un chacun.</p>
-          </details>
-          <div class="visit-box"><span><b style="color:#fff">Visites de groupes</b> sur rendez-vous auprès du Rabbin Eliezer Shai Di Martino</span><a href="mailto:rabbin@cilv.ch">rabbin@cilv.ch</a></div>
-        </div>
-        <figure class="quote">
-          <img src="img/dsc226.jpg" alt="Inscription au-dessus de la porte : Ma maison sera appelée une maison de prière pour tous les peuples" loading="lazy">
-          <figcaption>« Ma maison sera appelée une maison de prière pour tous les peuples »<small>Inscription gravée au-dessus de l’entrée, en français et en hébreu</small></figcaption>
-        </figure>
-      </div>
-      <div class="gal">
-        <img class="w" src="img/dsc207.jpg" alt="La façade de la Grande Synagogue" loading="lazy">
-        <img src="img/vitrail.jpg" alt="La rosace, vue de l’intérieur" loading="lazy">
-        <img src="img/tables-loi.jpg" alt="Les Tables de la Loi" loading="lazy">
-        <img class="w" src="img/dsc43.jpg" alt="L’arche sainte et la lampe éternelle" loading="lazy">
-        <img src="img/portes.jpg" alt="Les portes d’entrée" loading="lazy">
-        <img src="img/dsc235.jpg" alt="Étoile de David de la façade" loading="lazy">
-        <img class="w" src="img/dsc128.jpg" alt="La galerie et la rosace" loading="lazy">
-        <img class="w" src="img/dsc356.jpg" alt="Les coupoles de la synagogue" loading="lazy">
-      </div>
-    </div>
-  </section>
-
-  <section id="communaute">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="label">La communauté</p><h2>Qui sommes-nous ?</h2></div><p>Une association cultuelle reconnue d’intérêt public par la Constitution vaudoise, membre de la Fédération Suisse des Communautés Israélites (FSCI) et de la CICAD.</p></div>
-      <div class="words">
-        <article class="word">
-          <img src="img/president.jpg" alt="Me Elkaim, président de la CILV" loading="lazy">
-          <div class="in"><p class="label">Le mot du président</p><h3>Bienvenue à la CILV</h3>
-            <p>C’est avec très grand plaisir que nous vous accueillons. Notre communauté est une communauté traditionnelle historiquement de rite ashkénaze, forte de 600 familles venues de divers horizons en fonction de l’histoire.</p>
-            <p>Dès que vous serez membre, vous pourrez demander un code d’accès personnel qui vous permettra de consulter toutes les pages du site.</p>
-            <p class="sig">Me Elkaim, président</p></div>
-        </article>
-        <article class="word">
-          <img src="img/rabbin.jpg" alt="Le Rabbin Eliezer Shai Di Martino" loading="lazy">
-          <div class="in"><p class="label">Le mot du Rabbin</p><h3>Un rassembleur</h3>
-            <p>Notre communauté s’inscrit pleinement dans la ligne du judaïsme traditionnel. Elle accueille chaleureusement toutes les personnes de confession juive, et veille à la vie harmonieuse de ses membres dans un esprit d’ouverture et dans l’amour du prochain.</p>
-            <p>Le rabbin transmet son savoir et aide les fidèles dans toutes leurs démarches religieuses, de la naissance au décès. Il s’investit dans l’instruction des enfants, soutient la jeunesse et participe au dialogue interreligieux.</p>
-            <p class="sig">Rabbin Eliezer Shai Di Martino et son épouse Malka</p></div>
-        </article>
-      </div>
-      <div class="buts">
-        <div><b>I</b>Maintenir l’esprit religieux et la vie spirituelle selon la Hala’ha, et défendre les intérêts juifs.</div>
-        <div><b>II</b>Assurer le culte, les usages religieux, l’instruction religieuse et les ensevelissements.</div>
-        <div><b>III</b>Créer et soutenir les institutions à caractère social et religieux.</div>
-        <div><b>IV</b>Participer au dialogue interreligieux.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="lieux" id="lieux">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="label">Nos lieux</p><h2>Le Centre, le mikvé, les cimetières</h2></div></div>
-      <div class="places">
-        <article class="place">
-          <div class="ph"><span>Avenue Georgette 3</span><b>Le Centre</b><small>Hôtel particulier de la fin du XIXe siècle · acquis en 1980</small></div>
-          <div class="in"><h3>Centre communautaire</h3>
-            <p>Un hôtel particulier de la fin du XIXe siècle, acquis en 1980, à deux pas de la synagogue. Sur quatre niveaux : salles de la jeunesse, secrétariat, restaurant, salles de réception, classes du Talmud-Torah et grande salle polyvalente.</p>
-            <p>« Le Centre », comme disent les membres, c’est la fourmilière où se déroule presque toute la vie communautaire. Une vitrine-boutique propose des objets de culte introuvables ailleurs en ville.</p>
-            <p class="meta">Avenue Georgette 3, 1001 Lausanne</p></div>
-        </article>
-        <article class="place">
-          <img src="img/mikve.jpg" alt="Le mikvé de Lausanne" loading="lazy">
-          <div class="in"><h3>Mikvé</h3>
-            <p>Le bain rituel, l’un des piliers de la vie communautaire juive. Le Mikvé de Lausanne se trouve au sous-sol de la Grande Synagogue ; il a été inauguré par le Grand Rabbin Vadnaï Zal le 11 décembre 1985. On y plonge aussi les ustensiles de cuisine pour les rendre aptes à l’alimentation cachère.</p>
-            <p class="meta">Sur rendez-vous, un ou deux jours à l’avance, de préférence par WhatsApp : <a href="https://wa.me/41762208370">+41 76 220 83 70</a> · <a href="mailto:mikve@cilv.ch">mikve@cilv.ch</a></p></div>
-        </article>
-        <article class="place">
-          <img src="img/historique.jpg" alt="Livre d’Anne Weill-Lévy sur l’histoire de la CILV" loading="lazy">
-          <div class="in"><h3>Histoire &amp; bibliothèque</h3>
-            <p>L’histoire de la CILV racontée par Anne Weill-Lévy : « 1848-1948 : la chronique de cent ans de vie communautaire » et « La CILV de 1948 à nos jours : les années Vadnaï ». Les deux tomes : CHF 60.– au secrétariat.</p>
-            <p>Également : « La Synagogue de Lausanne » de Ronald Lévy et Eran Shamgar, et le CD du concert du centenaire.</p>
-            <p class="meta">Bibliothèque : réservation, suggestions d’achat, prêt aux heures d’ouverture · <a href="mailto:bibliotheque@cilv.ch">bibliotheque@cilv.ch</a></p></div>
-        </article>
-      </div>
-      <div class="cim">
-        <div><h3>Cimetières</h3><p style="margin-top:8px">Tous les membres de la CILV peuvent être inhumés dans un de ses cimetières, sans paiement. La commission des cimetières organise les obsèques selon la tradition, avec le Rabbin. <a href="https://res.cloudinary.com/djdkufwrh/image/upload/v1620968467/cilv/ReglementdescimetieresCILV.pdf" target="_blank" rel="noopener">Règlement (PDF)</a></p></div>
-        <p><b>Bois de Judée</b>Route de Cery<br>1008 Prilly<br><small>Créé en 2002</small></p>
-        <p><b>Avenue du Château</b>Avenue du Château<br>1008 Prilly<br><small>Depuis le début du XXe siècle</small></p>
-        <p><b>En Vassin</b>Chemin de Vassin 27<br>1814 La Tour-de-Peilz<br><small>Depuis la fusion avec Vevey-Montreux, 2008</small></p>
-      </div>
-    </div>
-  </section>
-
-  <section id="vie-juive">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="label">Vie juive à Lausanne</p><h2>Manger cacher, passer Shabbat, apprendre</h2></div></div>
-      <div class="vie-grid">
-        <div class="resto">
-          <p class="label">Restaurant &amp; traiteur cacher</p>
-          <h3>O’Centre</h3>
-          <p>Le restaurant O’Centre et la CILV se réjouissent de contribuer à la réussite de vos moments précieux : en famille, entre amis, seul ou pour une rencontre professionnelle.</p>
-          <p>Anniversaires, Bar et Bat Mitzvah, mariages, kiddouchim, fêtes de famille, conférences ou séminaires : service traiteur cacher sur place, chez vous ou dans le lieu de votre choix.</p>
-          <div class="hours">
-            <div><b>Midi, lundi à vendredi</b>12h00–14h00, sans réservation</div>
-            <div><b>En soirée</b>Sur demande, dès 20 convives</div>
-          </div>
-          <div class="actions"><a class="btn" href="tel:+41213417242">+41 21 341 72 42</a><a class="btn line" href="https://ocentrecilv.ch/" target="_blank" rel="noopener">Le site d’O’Centre</a></div>
-        </div>
-        <div class="stack">
-          <div class="mini"><h3>Où passer Shabbat ?</h3><p>Vous êtes étudiant, nouveau membre ou simplement de passage à Lausanne ? Un membre de la communauté vous accueille.</p><p><a href="mailto:secretaire.general@cilv.ch">Écrivez-nous</a></p></div>
-          <div class="mini"><h3>Listes de cacherout</h3><p>Toutes les listes sont dans l’application Swiss Kosher.</p><p><a href="https://apps.apple.com/il/app/swiss-kosher/id1505734047" target="_blank" rel="noopener">iPhone</a> · <a href="https://play.google.com/store/apps/details?id=il.co.bsx.swisskosher" target="_blank" rel="noopener">Android</a></p></div>
-          <div class="mini"><h3>Sushis cachers</h3><p>En partenariat avec Sushi Zen, 100 % cacher sous la surveillance de notre Rabbin. Commande uniquement par l’intermédiaire du Centre.</p></div>
-        </div>
-      </div>
-      <div class="shops">
-        <div class="shop"><b>Butcher by Greg</b><small>Boucherie cacher</small><p>Avenue Juste-Olivier 7, Lausanne<br><a href="tel:+41213121265">021 312 12 65</a></p></div>
-        <div class="shop"><b>Séverine &amp; Luca</b><small>Boulangerie</small><p>Avenue de la Gare 2, Lausanne<br><a href="tel:+41213126312">021 312 63 12</a></p></div>
-        <div class="shop"><b>Coop Grancy &amp; Caroline</b><small>Rayons cachers</small><p>Bd de Grancy 4 · Rue Caroline 6, Lausanne. Aussi sur coopathome.ch.</p></div>
-        <div class="shop"><b>Tommes cacher</b><small>Fromage</small><p>Sous la surveillance du Rabbin Michael Kohn de Berne. M. Rubi : <a href="tel:+41794645247">079 464 52 47</a></p></div>
-      </div>
-      <div class="cours">
-        <div><p class="label">Cours &amp; Torah</p><h3>Étudier avec nos rabbins</h3><p style="margin:0">Halakha, principes de la foi, Paracha de la semaine : des cours ouverts, de l’office du matin à l’Oneg Shabbat.</p></div>
-        <ul>
-          <li><b>Lundi, après l’office du soir</b>Principes de la foi juive, avec le Rabbin Di Martino (petite synagogue) · Cours du Rabbin Krief</li>
-          <li><b>Chaque jour, après l’office du matin</b>Halakha journalière, avec le Rabbin Di Martino</li>
-          <li><b>Vendredi soir</b>Discours sur la Paracha, dans la grande synagogue</li>
-          <li><b>Samedi</b>Paroles de Torah avant le kiddouch · cours sur texte à l’Oneg Shabbat</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="jeun" id="jeunesse">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="label">Jeunesse</p><h2>De 2 ans aux études</h2></div><p>Une école, un mouvement de jeunesse et une union d’étudiants, tous réunis au Centre.</p></div>
-      <div class="kids">
-        <article class="kid"><span class="age">2 à 10 ans</span><h3>Gan Chlomo &amp; École Marx</h3>
-          <p>Fondée en 1980, l’école intègre les disciplines juives aux programmes officiels, du jardin d’enfants au primaire, avec des élèves de toutes tendances religieuses. Aucun enfant ne doit être empêché de fréquenter l’école juive pour des raisons financières.</p>
-          <p class="meta"><a href="tel:+41213202349">021 320 23 49</a> · <a href="https://www.gan-chlomo.com" target="_blank" rel="noopener">gan-chlomo.com</a></p></article>
-        <article class="kid"><span class="age">5 à 18 ans</span><h3>CJJL</h3>
-          <p>Le Centre de la jeunesse juive de Lausanne : que les enfants s’amusent, tout en faisant passer un message moral, éducatif, historique et juif.</p>
-          <ul><li>Activités tous les mercredis dès 15h</li><li>Une sortie un dimanche par mois</li><li>Camps d’été, d’automne et d’hiver</li></ul>
-          <p class="meta">Simon Bismuth · <a href="tel:+41796256667">079 625 66 67</a> · <a href="mailto:jeunesse@cilv.ch">jeunesse@cilv.ch</a></p></article>
-        <article class="kid"><span class="age">Étudiants</span><h3>UEJL</h3>
-          <p>L’Union des étudiants juifs de Lausanne réunit les étudiants et accueille chaleureusement les nouveaux arrivants : soirées, repas, shabbats pleins et basket chaque semaine. Personne ne reste seul pour les fêtes.</p>
-          <p class="meta"><a href="tel:+41213417248">021 341 72 48</a></p></article>
-      </div>
-      <div class="uejl">
-        <div><small>UEJL</small><b>Hanouka à l’EPFL</b>20 étudiants réunis dans un auditoire pour allumer les bougies, prier, chanter et manger des soufganiot.</div>
-        <div><small>9–12 février 2025</small><b>Ski trip UEJL-CIG-Babaït</b>45 étudiants de Lausanne, Genève et Lyon aux Portes du Soleil.</div>
-        <div><small>28 février 2025</small><b>Shabbat provençal</b>Tapenade, daube et fougasse à la fleur d’oranger pour 25 étudiants.</div>
-        <div><small>2 mars 2025</small><b>Lâcher de ballons orange</b>En mémoire de Kfir et Ariel Bibas, après l’office de Minha.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="membre" id="membre">
-    <div class="wrap grid">
-      <div>
-        <p class="label">Devenir membre</p>
-        <h2>Rejoindre la communauté</h2>
-        <p>Être membre, c’est participer à la vie de la CILV, accéder à tout le site (horaires, associations, activités jeunesse) et bénéficier de ses institutions, jusqu’à l’inhumation dans ses cimetières.</p>
-        <p>Selon l’article 3 des statuts, l’admission entraîne aussi l’adhésion à la Hevrah pour les hommes et à l’Entraide des Femmes Israélites de Lausanne pour les femmes.</p>
-        <ol class="steps">
-          <li>Remplissez la demande d’admission, avec une copie de la Ketouba et de votre pièce d’identité.</li>
-          <li>Choisissez votre classe de cotisation selon votre revenu imposable et votre situation familiale.</li>
-          <li>Le président des admissions traite votre demande ; la cotisation est facturée par semestre.</li>
-        </ol>
-        <a class="btn" href="https://cilv.ch/cilv/adhesion-cilv">Demande d’admission</a>
-      </div>
-      <div>
-        <div class="classes">
-          <h3>Cotisation annuelle de base</h3>
-          <p>Hors sécurité et places à la synagogue. Une finance d’entrée proportionnelle à la classe est perçue. Aucune classe n’est enregistrée par e-mail ou téléphone.</p>
-          <div class="cl">
-            <span>Classe 12<b>260.–</b></span><span>Classe 11<b>330.–</b></span><span>Classe 10<b>540.–</b></span>
-            <span>Classe 9<b>740.–</b></span><span>Classe 8<b>950.–</b></span><span>Classe 7<b>1’250.–</b></span>
-            <span>Classe 6<b>1’600.–</b></span><span>Classe 5<b>2’000.–</b></span><span>Classe 4<b>2’500.–</b></span>
-            <span>Classe 4A<b>2’900.–</b></span><span>Classe 3<b>3’300.–</b></span><span>Classe 4B<b>4’150.–</b></span>
-            <span>Classe 4C<b>5’200.–</b></span><span>Classe C<b>6’200.–</b></span><span>Classe B<b>8’000.–</b></span>
-            <span>Classe A<b>9’500.–</b></span><span>Classe A1<b>12’500.–</b></span><span>Classe HC<b>15’000.–</b></span>
-          </div>
-          <p style="margin:12px 0 0">Tarif étudiant sur demande.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="social" id="social">
-    <div class="wrap grid">
-      <div>
-        <p class="label">Service social</p>
-        <h2>Personne ne doit rester seul</h2>
-        <p>Un·e assistant·e social·e professionnel·le, soumis·e à la stricte confidentialité, accompagne les coreligionnaires du canton de Vaud :</p>
-        <ul><li>isolement social, solitude</li><li>démarches administratives</li><li>situation financière précaire, désendettement</li><li>perte d’emploi et réinsertion professionnelle</li></ul>
-        <p>Écoute, orientation, aide au budget, relais pour des demandes d’aide financière. Le bureau est au dernier étage du Centre ; l’assistant·e se déplace à domicile si besoin.</p>
-      </div>
-      <div>
-        <div class="box"><h3>Prendre rendez-vous</h3><p><a href="tel:+41213417244">+41 21 341 72 44</a> · <a href="mailto:servicesocial@cilv.ch">servicesocial@cilv.ch</a></p><p>Mardi : 9h–12h, 14h–16h (rendez-vous à l’extérieur, permanence électronique)<br>Jeudi : 8h30–12h, 13h30–16h30</p><p>Ou par l’intermédiaire du Rabbin.</p></div>
-        <div class="box"><h3>Guil Hazahav</h3><p>Des liens entre générations : activités jeunes parents, visites d’adolescents chez les seniors pour les fêtes. Renseignements : Simon, <a href="tel:+41796256667">079 625 66 67</a>.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="label">Contact</p><h2>Nous sommes là pour vous répondre</h2></div></div>
-      <div class="contacts">
-        <div class="sec">
-          <p class="label">Secrétariat</p>
-          <h3>Avenue Georgette 3<br>1001 Lausanne</h3>
-          <p>Case postale 336 · <a href="tel:+41213417240">+41 21 341 72 40</a> · <a href="mailto:secretaire.general@cilv.ch">secretaire.general@cilv.ch</a></p>
-          <table>
-            <tr><td>Lundi</td><td>Fermé, permanence téléphonique uniquement</td></tr>
-            <tr><td>Mardi à jeudi</td><td>9h00 – 12h00</td></tr>
-            <tr><td>Vendredi et veilles de fêtes</td><td>Répondeur en cas d’urgence</td></tr>
-          </table>
-        </div>
-        <div class="dir">
-          <h3>Qui contacter ?</h3>
-          <div><span>Rabbin E. S. Di Martino</span><span><a href="tel:+41213417243">021 341 72 43</a> · <a href="mailto:rabbin@cilv.ch">rabbin@cilv.ch</a></span></div>
-          <div><span>Bedeau, M. Olivier Karsenty</span><span><a href="tel:+41782611006">078 261 10 06</a> · <a href="mailto:bedeau@cilv.ch">bedeau@cilv.ch</a></span></div>
-          <div><span>Restaurant O’Centre</span><a href="tel:+41213417242">021 341 72 42</a></div>
-          <div><span>Service social</span><a href="tel:+41213417244">021 341 72 44</a></div>
-          <div><span>Mikvé</span><a href="https://wa.me/41762208370">076 220 83 70</a></div>
-          <div><span>Jeunesse (CJJL)</span><a href="mailto:jeunesse@cilv.ch">jeunesse@cilv.ch</a></div>
-          <div><span>Événements</span><a href="mailto:events@cilv.ch">events@cilv.ch</a></div>
-          <div><span>Bibliothèque</span><a href="mailto:bibliotheque@cilv.ch">bibliotheque@cilv.ch</a></div>
-        </div>
-      </div>
-      <div class="links">
-        <a href="http://www.akadem.org/" target="_blank" rel="noopener">Akadem</a>
-        <a href="http://www.bnaibritheurope.org/" target="_blank" rel="noopener">B’nai B’rith</a>
-        <a href="https://www.cicad.ch" target="_blank" rel="noopener">CICAD</a>
-        <a href="https://www.swissjews.ch" target="_blank" rel="noopener">FSCI</a>
-        <a href="http://www.cicn.ch/" target="_blank" rel="noopener">CICN La Chaux-de-Fonds</a>
-        <a href="http://www.kkl-ch.ch/" target="_blank" rel="noopener">Fonds National Juif</a>
-        <a href="http://www.kh-uia.org.il/" target="_blank" rel="noopener">Keren Hayessod</a>
-        <a href="http://www.proleysin.ch/" target="_blank" rel="noopener">Pro Leysin</a>
-        <a href="http://www.wizo.ch/index.php/fr/" target="_blank" rel="noopener">Wizo</a>
-        <a href="https://www.gan-chlomo.com" target="_blank" rel="noopener">Gan Chlomo</a>
-      </div>
-    </div>
-  </section>
-</main>
-<footer>
-  <div class="wrap foot">
-    <p>CILV · Communauté Israélite de Lausanne et du Canton de Vaud · Avenue Georgette 3, 1001 Lausanne</p>
-    <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © CILV · Ceci n’est pas le site officiel.</p>
+<section class="hero" style="padding:0;min-height:560px">
+  <img src="/cilv/img/facade.jpg" alt="La façade de la Grande Synagogue de Lausanne" fetchpriority="high" style="object-position:center 35%">
+  <div class="wrap">
+    <p class="label">Depuis 1910 au cœur de Lausanne</p>
+    <h1>Communauté Israélite de Lausanne et du Canton de Vaud</h1>
+    <p>Une communauté traditionnelle qui accueille chaleureusement toutes les personnes de confession juive, quels que soient leur sensibilité et le niveau de leur pratique.</p>
   </div>
-</footer>
+</section>
+<section style="padding:70px 0 40px">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="label">Services proposés</p><h2>Que cherchez-vous ?</h2></div></div>
+    <div class="svc"><a href="/cilv/qui-sommes-nous/"><span class="ic">✡</span><h3>La CILV</h3><p>Découvrez notre communauté : histoire, bâtiments, cimetières.</p><span class="go">En savoir plus →</span></a><a href="/cilv/espace-membres/"><span class="ic">◷</span><h3>Horaires</h3><p>Les horaires des shabbatot, des offices de la semaine et des fêtes.</p><span class="go">Trouver une date →</span></a><a href="/cilv/cours/"><span class="ic">❦</span><h3>Vie juive</h3><p>Cours, bibliothèque, cacherout, Shabbat, service social.</p><span class="go">En savoir plus →</span></a><a href="/cilv/restaurant/"><span class="ic">✻</span><h3>Restaurant</h3><p>O’Centre, restaurant et traiteur cacher au Centre communautaire.</p><span class="go">Voir le restaurant →</span></a><a href="/cilv/cjjl/"><span class="ic">☺</span><h3>Jeunesse</h3><p>École juive, CJJL, étudiants : de 2 ans aux études.</p><span class="go">Trouver une activité →</span></a></div>
+  </div>
+</section>
+<section class="agenda" style="padding:60px 0;background:transparent;border:0">
+  <div class="wrap grid">
+    <div><p class="label">À l’agenda</p><h2>Ce qui se passe dans la communauté</h2><p>Conférences, repas, galas et rencontres des associations, directement depuis le calendrier de la CILV.</p><a class="btn" href="/cilv/contact/">S’inscrire à un événement</a></div>
+    <div><ul class="events" id="events">
+      <li>Conférence exceptionnelle par Franck Melloul</li>
+      <li>Rencontre exceptionnelle d’Ilana Gritzewsky, citoyenne israélo-mexicaine, ancienne otage du Hamas</li>
+      <li>Soirée de Gala – Magen David Adom</li>
+      <li>Save the date – Brunch solidaire de l’EFIL</li>
+      <li>L’EFIL danse la hora 👯🇮🇱👯</li>
+      <li>Les repas de l’Âge d’Or</li>
+      <li>Marché cadeau de la Wizo</li>
+    </ul><p class="live" id="live">Événements publiés sur le calendrier de la CILV.</p></div>
+  </div>
+</section>
+<section class="welcome" style="padding:40px 0 90px">
+  <div class="wrap grid">
+    <img src="/cilv/img/dsc43.jpg" alt="L’arche sainte de la Grande Synagogue" loading="lazy">
+    <div><p class="label">Bienvenue</p><h2>600 familles, une communauté</h2>
+      <p>Notre communauté est une communauté traditionnelle historiquement de rite ashkénaze, forte de 600 familles venues de divers horizons en fonction de l’histoire.</p>
+      <p>Elle est reconnue d’intérêt public par la Constitution vaudoise et membre de la Fédération Suisse des Communautés Israélites (FSCI) et de la CICAD.</p>
+      <div class="actions" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn" href="/cilv/le-mot-du-president/">Le mot du président</a><a class="btn line" href="/cilv/adhesion/" style="color:var(--navy) !important">Devenir membre</a></div>
+    </div>
+  </div>
+</section>
+<div class="infos"><div class="wrap">
+  <div><h3>Avenue Georgette 3</h3><p>1001 Lausanne<br><a href="tel:+41213417240">+41 21 341 72 40</a> · <a href="mailto:secretaire.general@cilv.ch">secretaire.general@cilv.ch</a></p></div>
+  <div><h3>Heures d’ouverture de la CILV</h3><p>Lundi : fermé, permanence téléphonique uniquement<br>Mardi à jeudi : 9h00 – 12h00<br>Vendredi et veilles de fêtes : répondeur en cas d’urgence</p></div>
+  <div><h3>Grande Synagogue</h3><p>Angle des avenues Juste-Olivier et Florimont, en haut de l’avenue de la Gare. Offices quotidiens à la petite synagogue, entrée par l’avenue Florimont.</p></div>
+</div></div>
 <script>
 (function(){
   var ul=document.getElementById('events'),live=document.getElementById('live');
@@ -628,5 +84,15 @@ footer{background:var(--navy-2);color:#9ea6bf;padding:30px 0;font-size:.88rem}
   }).catch(function(){});
 })();
 </script>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-nav"><div><b>La CILV</b><a href="/cilv/qui-sommes-nous/">Qui sommes-nous ?</a><a href="/cilv/historique/">Historique</a><a href="/cilv/batiments/">Bâtiments</a><a href="/cilv/cimetieres/">Cimetières</a><a href="/cilv/liens-utiles/">Liens utiles</a><a href="/cilv/contact/">Écrivez-nous</a><a href="/cilv/le-mot-du-president/">Le mot du président</a><a href="/cilv/le-mot-du-rabbin/">Le mot du Rabbin</a></div><div><b>Horaires</b><a href="/cilv/espace-membres/">Offices des shabbatot</a><a href="/cilv/espace-membres/">Offices de la semaine</a><a href="/cilv/espace-membres/">Calendrier des fêtes juives</a></div><div><b>Vie juive</b><a href="/cilv/cours/">Cours</a><a href="/cilv/bibliotheque/">Bibliothèque</a><a href="/cilv/produits-cachers/">Listes des produits cachers</a><a href="/cilv/ou-passer-shabbat/">Où passer Shabbat ?</a><a href="/cilv/magasins-cacher/">Magasins cacher</a><a href="/cilv/service-social/">Service social</a></div><div><b>Restaurant</b><a href="/cilv/restaurant/">Le restaurant O’Centre</a><a href="https://ocentrecilv.ch/" target="_blank" rel="noopener">ocentrecilv.ch</a></div><div><b>Jeunesse</b><a href="/cilv/cjjl/">CJJL</a><a href="/cilv/gan-chlomo/">Gan Chlomo et l’École Marx</a><a href="/cilv/uejl/">UEJL</a></div></div>
+    <div class="foot">
+      <p>CILV · Avenue Georgette 3, 1001 Lausanne · <a href="/cilv/adhesion/" style="color:#fff">Demande d’admission</a></p>
+      <p class="credit">Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © CILV · Ceci n’est pas le site officiel.</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

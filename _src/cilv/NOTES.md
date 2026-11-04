@@ -7,3 +7,7 @@ Agenda : l'API `cilvcalendargenerator.vischel.com/wp-json/CILV/v1/events/` ne re
 Rien d'inventé : textes repris et raccourcis ; seuls ajouts de liens externes connus (cicad.ch, swissjews.ch) pour CICAD / FSCI cités sur leur page « Liens utiles ».
 Pas de photo du Centre communautaire sur le site : carte avec en-tête typographique.
 Hooks : site en anglais par défaut dans l'état Nuxt (language:"en"), page d'accueil « Item 1 of 0 » (carrousel d'événements vide en rendu serveur), « Politique générale » vide, « Grande Synanogue », « Qui somme-nous? », page « les bons plans » en 404, l'essentiel derrière un login.
+
+## 4 nov. 2026 : passage en multi-pages
+Elior trouvait la page unique trop chargée : reprise de l'architecture de cilv.ch (menus La CILV / Horaires / Vie juive / Restaurant / Jeunesse, mêmes sous-rubriques dans le même ordre). Rubriques réservées aux membres sur cilv.ch → cadenas + page `espace-membres/`.
+Générateur : `python3 _src/cilv/gen.py` (depuis la racine), CSS commun `base.css` + extra → `cilv/style.css`. Ancienne version page unique gardée dans `ancienne-page-unique.html`.
