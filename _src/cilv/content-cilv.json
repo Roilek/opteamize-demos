@@ -1,0 +1,2388 @@
+{
+ "/cilv/acquisitions-recentes": {
+  "text": [
+   "Accueil",
+   "/",
+   "Bibliothèque",
+   "/ Acquisitions récentes",
+   "Acquisitions récentes",
+   "Dernière mise à jour du tableau: 10.04.2019"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/adhesion-cilv": {
+  "text": [
+   "Accueil",
+   "/ CILV / Demande d'admission à la CILV",
+   "Demande d'admission à la CILV",
+   "Dans le cadre d'une demande d'admission à la CILV, nous vous demandons de remplir entièrement ce formulaire. Merci de votre compréhension.",
+   "Informations sur le/la candidat(e)",
+   "Nom et prénom",
+   "Prénom hébraïque:",
+   "Fils / Fille de :",
+   "Adresse des parents",
+   "Date de naissance",
+   "Choisir une date",
+   "Lieu de naissance",
+   "Lieu d'origine",
+   "Nationalité",
+   "État civil",
+   "Merci de choisir un status",
+   "Célibataire",
+   "Marié(e)",
+   "Divorcé(e)",
+   "Veuf / Veuve",
+   "Date et lieu du mariage",
+   "Choisir une date",
+   "Prière de joindre une copie de la Ketouba et de votre document d'identité dans le même PDF.",
+   "Ajouter le PDF avec votre Ketouba et votre document d'identité",
+   "Date d'arrivée dans le district de Lausanne",
+   "Choisir une date",
+   "Coordonnées du (de la) candidat(e)",
+   "Adresse actuelle",
+   "Code postal / Lieu",
+   "Tél. privé",
+   "Tél. professionnel",
+   "E-mail",
+   "Enfants du (de la) candidat(e)",
+   "Un enfant par ligne avec la structure suivante, svp: Nom et Prénom / Etat Civil / Date de naissance / Activité",
+   "Profession du (de la) candidat(e)",
+   "Profession (indications détaillées)",
+   "Nom et adresse de l'employeur éventuel",
+   "Date de début d'activité chez l'employeur",
+   "Choisir une date",
+   "Appartenance à une autre communauté",
+   "Le candidat(e) a-t-il (elle) fait partie d'autre communauté suisse ou étrangère ? Si oui, laquelle ?",
+   "Conjoint(e) du (de la) candidat(e)",
+   "Nom et prénom du (de la) conjoint(e)",
+   "Prénom hébraique du (de la) conjoint(e)",
+   "Fils / Fille de :",
+   "Date de naissance",
+   "Choisir une date",
+   "Lieu de naissance",
+   "Lieu d'origine",
+   "Nationalité",
+   "Religion",
+   "Activité du (de la) conjoint(e)",
+   "Nom et adresse de l'employeur éventuel",
+   "Date de début de l'activité chez l'employeur",
+   "Choisir une date",
+   "N.B. Art. 3 des status de la CILV: l'admission d'un membre dans la Communauté entraînera son admission simultanée comme membre de la Hevrah s'il s'agit d'un homme, de l'Entraide des Femmes Israélites de Lausane s'il s'agit d'une femme.",
+   "Classe de Cotisation",
+   "La barème annexé 'Barème de classification des membres en fonction de leur revenu impossable' permet de définir la cotisation annuelle de base, sans la sécurité, ni place(s) à la synagogue (si besoin). D'autre part, une finance d'entré proportionnelle à la classe de cotisation sera perçue.",
+   "Veuillez choisir dans ce barème la colonne qui vous concerne selon votre revenu annuel imposable et votre situation familiale et vous obtiendrez la classe dans laquelle vous êtes.",
+   "La facture de cotisation semestrielle sera établie sur la base de cette déclaration.",
+   "Aucun enregistrement de classe ne se fera par email ou téléphone",
+   "J'atteste être en classe…",
+   "Merci de choisir une classification",
+   "Etudiant(e)",
+   "Classe 12 (CHF 260.–)",
+   "Classe 11 (CHF 330.–)",
+   "Classe 10 (CHF 540.–)",
+   "Classe 9 (CHF 740.–)",
+   "Classe 8 (CHF 950.–)",
+   "Classe 7 (CHF 1'250.–)",
+   "Classe 6 (CHF 1'600.–)",
+   "Classe 5 (CHF 2'000.–)",
+   "Classe 4 (CHF 2'500.–)",
+   "Classe 4A (CHF 2'900.–)",
+   "Classe 3 (CHF 3'300.–)",
+   "Classe 4B (CHF 4'150.–)",
+   "Classe 4C (CHF 5'200.–)",
+   "Classe C (CHF 6'200.–)",
+   "Classe B (CHF 8'000.–)",
+   "Classe A (CHF 9'500.–)",
+   "Classe A1 (CHF 12'500.–)",
+   "Classe HC (CHF 15'000.–)",
+   "Accord de la demande",
+   "En lieu et place de signature manuscrite j'accepte et atteste avoir remplis toutes les infos correctement me concernant.",
+   "Date de l'accord",
+   "Choisir une date",
+   "J'accepte et atteste avoir remplis toutes les infos correctement me concernant !",
+   "Envoyer",
+   "Président des admissions"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1668615584/cilv/bareme-de-classification.png"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/adhesion": {
+  "text": [
+   "Accueil",
+   "/",
+   "Bibliothèque",
+   "/ Adhésion",
+   "Adhésion",
+   "L’usage de la bibliothèque est réservé aux membres de la bibliothèque. Pour adhérer à la bibliothèque, il suffit de remplir le formulaire ci-après.",
+   "Des copies papier de ce document se trouvent au Centre Communautaire, à la Bibliothèque ou/et au Secrétariat. Il est aussi possible de l’obtenir sur simple demande à",
+   "[email protected]",
+   "Inscription",
+   "Nom et prénom:",
+   "Téléphone:",
+   "Adresse:",
+   "Localité:",
+   "Email:",
+   "Devenir adérant",
+   "Effacer",
+   "Mode d’emploi / Réglement",
+   "Ouvrir le réglement",
+   "Email",
+   "[email protected]",
+   "Menu",
+   "Adhésion",
+   "Liste des ouvrages",
+   "Suggestion d'achat",
+   "Acquisitions récentes",
+   "Réservation d'un ouvrage",
+   "Réservation de livres:",
+   "Sur le site de la CILV,",
+   "inscription obligatoire.",
+   "Retrait et dépose des livres:",
+   "Heures ouvertures de la CILV.",
+   "Fermé vendredi après-midi, fêtes juives",
+   "et vacances."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ],
+  "links": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ]
+ },
+ "/cilv/associations-communautaires": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/batiments": {
+  "text": [
+   "Accueil",
+   "/ CILV / Bâtiments",
+   "Bâtiments",
+   "Découvrez nos différents bâtiments en cliquant sur les liens ci-dessous.",
+   "Grande Synanogue",
+   "Lire l'article",
+   "Centre Communautaire",
+   "Lire l'article",
+   "Mikvé",
+   "Lire l'article",
+   "Cimetières",
+   "Lire l'article",
+   "Article précédent",
+   "Statuts",
+   "Prochain article",
+   "Associations Communautaires",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1608064345/cilv/mikve2_1.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/bibliotheque": {
+  "text": [
+   "Accueil",
+   "/ CILV / Bibliothèque",
+   "Bibliothèque",
+   "Bienvenue dans la section Bibliothèque",
+   "Nous vous offrons la possibilité de consulter notre liste de livres et également la possibilité de louer ou proposer des livres.",
+   "Services",
+   "de la bibliothèque",
+   "Adhésion",
+   "En savoir plus…",
+   "Pour adhérer à la bibliothèque, il suffit de remplir le formulaire ci-après.",
+   "Liste des ouvrages",
+   "Découvrir la liste",
+   "Des recherches peuvent être effectuées sur le titre d’un ouvrage, le ou les auteurs, des mots clés.",
+   "Suggestion d'achat",
+   "Ex: livre, CD, DVD",
+   "Proposez un nouvel ouvrage",
+   "Acquisitions récentes",
+   "Nouvelle acquisition",
+   "Découvrez nos nouveaux ouvrages",
+   "Réservation d'un ouvrage",
+   "Vous pouvez, à travers cet écran, réserver un ouvrage.",
+   "Réservation",
+   "Mode d’emploi / Réglement",
+   "Ouvrir le réglement",
+   "Email",
+   "[email protected]",
+   "Menu",
+   "Adhésion",
+   "Liste des ouvrages",
+   "Suggestion d'achat",
+   "Acquisitions récentes",
+   "Réservation d'un ouvrage",
+   "Réservation de livres:",
+   "Sur le site de la CILV,",
+   "inscription obligatoire.",
+   "Retrait et dépose des livres:",
+   "Heures ouvertures de la CILV.",
+   "Fermé vendredi après-midi, fêtes juives",
+   "et vacances."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ],
+  "links": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ]
+ },
+ "/cilv/cemetery-bois-de-judee-vassin": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/cemetery-chateau-prilly": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/cemetery-vassin-tour-de-peilz": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/centre-communautaire": {
+  "text": [
+   "Accueil",
+   "/ CILV / Bâtiments / Centre communautaire",
+   "Centre communautaire",
+   "Le Centre Communautaire de la CILV est situé dans un très bel hôtel particulier, acquis en 1980 grâce à un legs et d’autres sources de financement.",
+   "Cet ancien hôtel-pension, situé à l’avenue Georgette, c’est-à-dire au cœur même de la ville et à deux pas de la synagogue, représente un des fleurons de l’architecture de la fin du XIXe siècle.",
+   "D’importants travaux d’aménagements furent nécessaires pour adapter les surfaces disponibles aux exigences de nos besoins. Ainsi, sur quatre niveaux se répartissent les salles pour les activités de la jeunesse, le secrétariat de la CILV, le bureau de la Jeunesse, le restaurant et sa cuisine, des surfaces modulables par parois mobiles pour les réceptions, des salles de classe pour le Talmud-Torah et une grande salle polyvalente pour les réunions, les conférences, des projections et même pour la célébration d’offices religieux.",
+   "Le Centre comme disent familièrement les membres de la CILV mérite bien son nom car c’est la fourmilière dans laquelle se déroule la quasi totalité de la vie communautaire. Le restaurant attire bon nombre d’habitués chaque jour à midi pour un repas strictement cacher. Les nombreuses associations liées à la CILV y tiennent leurs réunions mais le bonheur est atteint lorsqu’on voit aller et venir la multitude d’enfants qui le fréquentent. Une vitrine-boutique propose une petite sélection d’objets de culte introuvables ailleurs en ville.",
+   "Article précédent",
+   "Bâtiments",
+   "Prochain article",
+   "Mikvé",
+   "Restaurant",
+   "et Centre Communautaire",
+   "Tél",
+   "+41 21 341 72 42",
+   "Email",
+   "[email protected]",
+   "Horaires",
+   "Lundi-Vendredi",
+   "12h00-14h00 (sans réservations)",
+   "En soirée sur demande le restaurant peut être ouvert (min. 20 convives)"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/cimetieres": {
+  "text": [
+   "Accueil",
+   "/ CILV",
+   "/ Bâtiments / Cimetières",
+   "Cimetières",
+   "Au même titre que la synagogue, lieu de culte et d’étude, le cimetière est une des institutions essentielles de toute communauté juive; son acquisition et son entretien sont un devoir sacré, et comptent parmi les premières responsabilités des dirigeants communautaires.",
+   "A l’aube du XXe siècle, la Communauté Israélite de Lausanne se voyait contrainte d’envisager l’achat et l’aménagement d’une nouvelle parcelle à l’avenue du Château à Prilly, sa concession de Montoie arrivant à saturation (afin d’éviter la désaffection, les tombes de Montoie seront d’ailleurs transférées à Prilly en 1950). On imagine la charge qu’a dû représenter cette acquisition pour la centaine de familles que comptait alors notre Communauté. Non seulement elles ont fait face à cette obligation, mais elles ont eu la clairvoyance et le courage de prévoir un terrain suffisant pour l’ensemble des juifs résidant dans le canton de Vaud (à l’exception de la région de Vevey-Montreux, qui possédait son propre cimetière), pendant tout un siècle.",
+   "Dès les années quatre-vingt, la question de l’acquisition d’un nouveau cimetière est de nouveau à l’ordre du jour. En 2002, un deuxième cimetière est créé à Prilly, au lieu-dit «Bois de Judée», si bien nommé.",
+   "Enfin, la CIL, devenue CILV, administre également en 2008, le cimetière «En Vassin» de la Tour-de-Peilz, en conséquence de la fusion avec la Communauté Israélite de Vevey-Montreux en 2008. Ce dernier site est réservé en priorité à nos coreligionnaires résidants dans cette région.",
+   "Tous les membres de la CILV peuvent être inhumés dans un de ses cimetières, sans paiement; Une place contigüe est éventuellement réservée pour le conjoint survivant.",
+   "Les personnes juives qui ne sont pas membres de la CILV peuvent également être inhumées moyennant l’achat d’une concession, dont le prix est fixé par le Comité de la CILV d’entente avec l’intéressé ou sa famille.",
+   "La commission des cimetières est responsable de l’organisation des obsèques, conformément à la tradition et en collaboration avec le Rabbin; elle règle les questions administratives avec l’administration communale concernée. Un émolument est facturé au titre de frais funéraires.",
+   "En principe, les funérailles ne peuvent avoir lieu moins de 48 heures après le décès, conformément aux lois civiles en vigueur.",
+   "Règlement des cimetières",
+   "La Hevrah-Kadicha",
+   "Plan isomorphique du cimetières",
+   "Veuillez sélectionner ci-dessous le cimetière où vous souhaitez",
+   "effectuer vos recherches.",
+   "Cimetière du Bois de",
+   "Judée",
+   "Cimetière de Vassin (La Tour-de-Peilz)",
+   "Cimetière de l’Avenue du Château à Prilly",
+   "Article précédent",
+   "Bâtiments",
+   "Prochain article",
+   "Liste des Jahrzeit",
+   "Adresses des cimetières",
+   "Cimetières du bois de Cery",
+   "Route de Cery",
+   "1008 Prilly",
+   "Cimetière de Prilly",
+   "Avenue du Château",
+   "1008 Prilly",
+   "Cimetière de Vassin",
+   "Chemin de Vassin 27",
+   "1814 La Tour-de-Peilz"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1620968467/cilv/ReglementdescimetieresCILV.pdf"
+  ],
+  "links": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1620968467/cilv/ReglementdescimetieresCILV.pdf"
+  ]
+ },
+ "/cilv/contact": {
+  "text": [
+   "Accueil",
+   "/ CILV / Contactez-nous",
+   "Contactez-nous",
+   "Vous avez une question concerant notre communauté? Vous souhaitez obtenir plus d'information? Nous sommes là pour y répondre.",
+   "Poser une question?",
+   "Nom et prénom:",
+   "Téléphone:",
+   "Email:",
+   "Merci de nous préciser votre demande",
+   "Envoyer",
+   "Effacer",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/culture": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/gala-de-soutien-cilv": {
+  "text": [
+   "Accueil",
+   "/ CILV / Gala de soutien CILV",
+   "Gala de soutien CILV",
+   "Informations",
+   "Billetterie",
+   "Acheter"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1689237333/cilv/Soire%CC%81e_de_Soutien_CILV_1__page-0001.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1689238232/cilv/gala.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/grande-synagogue": {
+  "text": [
+   "Accueil",
+   "/ CILV / Bâtiments / Grande Synagogue",
+   "Grande Synagogue",
+   "La très belle synagogue de Lausanne est située en haut de l’avenue de la Gare, à l’angle des avenues Juste-Olivier et Florimont.",
+   "Item 1 of 19",
+   "Elle peut être visitée par des groupes en prenant un rendez-vous préalable auprès du Rabbin de la CILV par email",
+   "[email protected]",
+   "ou",
+   "[email protected]",
+   ".",
+   "La grande synagogue est ouverte pour tous les offices de Shabbat et les grandes fêtes. Les offices quotidiens du matin et du soir ont lieu dans une salle dite “la petite synagogue” au sous-sol du bâtiment, entrée par l’avenue Florimont (",
+   "voir les horaires de la semaine",
+   "ou",
+   "des shabbatot",
+   ").",
+   "Historique",
+   "C’est le mardi 9 octobre 1909 que fut posée la première pierre de la synagogue de Lausanne. Son inauguration aura lieu le 7 novembre 1910. A la genèse du projet, on trouve un riche mécène juif de Bordeaux, en France, Daniel Iffla-Osiris qui, en gage de reconnaissance aux suisses pour l’accueil qu’ils avaient réservé à l’armée de Bourbaki en 1870, laisse par testament certaines sommes à la Ville de Lausanne. On trouve entre autre dans ce legs la somme de CHF 50’000.– à remettre à la Communauté Israélite de Lausanne (CIL) afin qu’elle se construise une synagogue. Celle-ci, précisait le testament, devait être à l’image de celle de la rue Buffault à Paris, cadeau du même mécène aux juifs parisiens en 1877.",
+   "Fort de ce capital de base auquel s’est ajouté un emprunt bancaire et de l’aval de l’assemblée générale, le comité de la CIL avait cependant encore un problème à résoudre avant de se lancer dans l’édification de ce nouveau temple. Il lui fallait en effet obtenir de l’exécuteur testamentaire, (qui, pour la petite histoire, n’était autre que l’ancien président de la République Emile Loubet) une dérogation aux dispositions du testateur, soit l’autorisation de construire un édifice moins important, mieux adapté aux besoins locaux.",
+   "L’accord fut obtenu mais pour respecter l’esprit du donateur, deux plaques, encore visibles aujourd’hui, ont été fixées au pied de l’autel qui rendent un hommage vibrant à toutes les grandes figures du judaïsme ainsi qu’à ceux parmi les français non-juifs qui ont œuvré pour la défense des droits des juifs. C’est sur un terrain entouré de vignes, très excentré par rapport au cœur de la ville, (était-ce voulu?), le lieu-dit “En Bellefontaine”, que débuta une construction qui devait être rapide.",
+   "Sous la première pierre on déposa une cassette qui contient les informations essentielles sur la CIL ainsi que les noms des membres du comité de l’époque présidé par Louis Lob, MM. Isidore Dreyfuss, Lazare Rhein, Michel Lazare et Albert Katz.",
+   "L’inauguration officielle succéda à deux journées pendant lesquelles la population lausannoise fut invitée à visiter le bâtiment. Elle fut l’occasion de nombreuses festivités et libations devant un parterre très fourni d’autorités communales, cantonales, judiciaires, religieuses et universitaires. C’est le Grand Rabbin de Genève qui consacra l’édifice.",
+   "Aujourd’hui, la synagogue de Lausanne n’a pas changé. Par contre son environnement s’est modifié car la voici maintenant au cœur de la ville, la rendant ainsi partie intégrante de la vie de la cité, visible de loin et accessible à tout un chacun.",
+   "Article précédent",
+   "Bâtiments",
+   "Prochain article",
+   "Centre Communautaire",
+   "Visite de la Synagogue",
+   "Prendre rendez-vous auprès du Rabbin Mr Rabbi Eliezer Shai Di Martino:",
+   "[email protected]",
+   "ou",
+   "[email protected]"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155293/cilv/Petite-Synagogue-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155293/cilv/Tables-de-la-loi-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155294/cilv/Vitrail-exterieur-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155294/cilv/Vitrail-grande-synagogue-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155295/cilv/Portes-d-entrees-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155295/cilv/Vue-interieur-Grande-Synagogue-vers-exterieur-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155296/cilv/Vue-exterieure-Grande-Synagogue-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591155296/cilv/Vue-interieur-Grande-Synagogue-800x600.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554586/cilv/DSC_0043-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554586/cilv/DSC_0062-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554587/cilv/DSC_0051-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554587/cilv/DSC_0092-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554587/cilv/DSC_0128-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554587/cilv/DSC_0157-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554588/cilv/DSC_0207-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554589/cilv/DSC_0226-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554589/cilv/DSC_0235-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554589/cilv/DSC_0356-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591554589/cilv/Tables-de-la-loi-800x530.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/historique": {
+  "text": [
+   "Accueil",
+   "/ CILV / Historique",
+   "Historique",
+   "L’histoire de la CILV vous est proposée d’après les livres fort bien faits et très documentés de Madame Anne Weill-Lévy.",
+   "Deux ouvrages sont disponibles au secrétariat de la CILV au prix de CHF 60.– les deux tomes:",
+   "1848-1948: La chronique de cent ans de vie communautaire",
+   "La CILV de 1948 à nos jours: Les années Vadnaï",
+   "« La Synagogue de Lausanne » des auteurs : Ronald Lévy  et Eran Shamgar",
+   "CD du concert classique du 100ème anniversaire de la Synagogue",
+   "Commander un ouvrage",
+   "Article précédent",
+   "Le comité",
+   "Prochain article",
+   "Statuts",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1594923027/cilv/historique.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/jahrzeit": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/le-mot-du-president": {
+  "text": [
+   "Accueil",
+   "/ CILV / Le mot du président",
+   "Le mot du président",
+   "Monsieur Me Elkaim",
+   "C’est avec très grand plaisir que nous vous accueillons sur le site internet de la CILV (Communauté Israélite de Lausanne et du Canton de Vaud).",
+   "La Communauté Israélite de Lausanne et du canton de Vaud (ci-après «CILV») est une association cultuelle constituée conformément aux articles 60 et suivants du code civil suisse, reconnue en tant qu’institution d’intérêt public au sens de l’article 171 de la Constitution Vaudoise. Son siège est à Lausanne. Elle est membre de la Fédération Suisse des Communautés Israélites (F.S.C.I.).",
+   "Elle a pour but:",
+   "de contribuer au maintien de l’esprit religieux et de la vie spirituelle selon les principes du judaïsme (Hala’ha); ainsi que de sauvegarder et de défendre les intérêts juifs;",
+   "d’assurer la célébration du culte, le maintien des usages religieux, l’instruction religieuse ainsi que les ensevelissements;",
+   "de créer et soutenir toutes institutions à caractère social et religieux intéressant le judaïsme;",
+   "de participer au dialogue inter-religieux.",
+   "Notre communauté est une communauté traditionnelle historiquement de rite ashkénaze, forte de 600 familles venues de divers horizons en fonction de l’histoire.",
+   "En consultant notre site internet vous pourrez découvrir une grande partie de notre organisation communautaire et dès que vous serez membre vous pourrez demander un code d’accès personnel qui vous permettra de consulter toutes les pages du site.",
+   "Nous vous souhaitons beaucoup de plaisir à surfer sur notre site.",
+   "Monsieur Me Elkaim",
+   "Article précédent",
+   "Le comité",
+   "Prochain article",
+   "Le mot du Rabbin",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1646073019/Me-Elkaim-big.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/le-mot-du-rabbin": {
+  "text": [
+   "Accueil",
+   "/ CILV / Le mot du Rabbin",
+   "Le mot du Rabbin",
+   "Message de notre Rabbin Eliezer Shai et son épouse Malka Di Martino",
+   "Notre communauté s’inscrit pleinement dans la ligne du judaïsme traditionnel. Elle a à cœur de rester fièrement fidèle aux valeurs et aux préceptes de la Torah transmise au pied du Mont Sinaï.",
+   "Elle accueille chaleureusement en son sein toutes les personnes de confession juive, quels que soient leur sensibilité et le niveau de leur pratique religieuse.",
+   "Ainsi, elle veille à la vie harmonieuse de ses membres dans un esprit d’ouverture et dans l’amour du prochain. Elle est profondément consciente du rôle fondamental que joue l’Etat d’Israël dans l’intérêt des communautés juives à travers le monde et entretient à travers lui son lien indéfectible à la terre promise.",
+   "Vigoureusement convaincu de ces valeurs, le rabbin se doit d’être un accompagnateur. Il transmet à ses fidèles son savoir, et les aide dans toutes leurs démarches religieuses, de la naissance au décès. Il participe au bon déroulement des offices. Il s’investit dans l’instruction religieuse des enfants et soutient les activités de la jeunesse.",
+   "Son état d’esprit est celui d’un rassembleur. Il travaille en étroite collaboration avec les Coprésidents et les membres du Comité, dans le but de faire progresser la communauté en lui proposant un judaïsme enrichissant.",
+   "Conscient de la place privilégiée qu’occupe la CILV dans la vie du canton, il participe à l’épanouissement du dialogue interreligieux.",
+   "Article précédent",
+   "Le mot du président",
+   "Prochain article",
+   "Le comité",
+   "Le Rabbin",
+   "Mr le Rabbin Eliezer Shai Di Martino",
+   "Tél",
+   "+41 21 341 72 43",
+   "Email",
+   "[email protected]",
+   "Bedeau",
+   "Monsieur Olivier Karsenty",
+   "Tél",
+   "+41 78 261 10 06",
+   "Email",
+   "[email protected]"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1649253828/rabbin-di-martino.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/lebureau": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/lecomite": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/liens-utiles": {
+  "text": [
+   "Accueil",
+   "/ CILV / Liens utiles",
+   "Liens utiles",
+   "Akadem – Le campus numérique juif",
+   "B’nai Brith",
+   "Coordination Intercommunautaire Contre l’Antisémitisme et la Diffamation",
+   "Communauté Israélite du Canton de Neuchâtel – La Chaux-de-Fonds",
+   "Fédération Suisses des Communautés Israélites.",
+   "Fonds National Juif",
+   "Gan Chlomo et l’Ecole Marx",
+   "Keren Hayessod",
+   "Kyriat Yearim",
+   "Pro Leysin",
+   "Wizo",
+   "Yechivah Ets-Haïm",
+   "EFIL",
+   "Communauté de Fribourg",
+   "Fondation Vadnaï",
+   "Fonds pour étudiants CH en CH",
+   "Article précédent",
+   "Qui sommes-nous",
+   "Prochain article",
+   "Le mot du président",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": [
+   "http://www.akadem.org/",
+   "http://www.bnaibritheurope.org/",
+   "http://www.cicn.ch/",
+   "http://www.kh-uia.org.il/",
+   "http://www.kkl-ch.ch/",
+   "http://www.proleysin.ch/",
+   "http://www.wizo.ch/index.php/fr/",
+   "https://hekhaleliyahou.com/",
+   "https://kiriat-yearim.ch/de/home/index.html",
+   "https://www.cicad.ch/",
+   "https://www.gan-chlomo.com/",
+   "https://www.swissjews.ch/fr/index.php"
+  ]
+ },
+ "/cilv/liste-des-ouvrages": {
+  "text": [
+   "Accueil",
+   "/",
+   "Bibliothèque",
+   "/ Liste des ouvrages",
+   "Liste des ouvrages",
+   "Pour connaître la liste des ouvrages disponibles à la bibliothèque, il suffit de consulter la liste ci-après.",
+   "Des recherches peuvent être effectuées sur le titre d’un ouvrage, le ou les auteurs, des mots clés.",
+   "Attention : merci de signaler toute inexactitude à",
+   "[email protected]",
+   "Dernière mise à jour du tableau: 11.03.2026",
+   "Classement des ouvrages et mots-clés",
+   "Ce classement étant suffisamment explicite, vous trouverez peu de mots clés.",
+   "Quelques mots clés : CILV, contes, document, enquêtes, entretiens, essais, hommages, journal, juifs de …., mémoires, nazisme, policier, roman, récits, récits historique, réflexions, shoah, synagogues, témoignages…",
+   "Concernant la catégorie 450, ensemble des livres classés CILV, le mot clé ramène à la vraie catégorie de classement du livre.",
+   "CATEGORIE 0 : Général",
+   "0 synagogues",
+   "0.2 prénoms, patronymes",
+   "0.3 langues",
+   "0.4 dictionnaires",
+   "0.5 communautés juives",
+   "0.6 Israël",
+   "CATEGORIE 1 : judaïsme",
+   "1.1 fêtes juives",
+   "1.2 Halkha",
+   "1.3 Bible – Tanakh",
+   "1.4 Midrash – Talmud",
+   "1.5 Prières",
+   "1.7 Religion/judaïsme",
+   "CATEGORIE 2 : Mystique",
+   "2.1 Hassidout",
+   "CATEGORIE 3 : Antisémitisme – Racisme",
+   "CATEGORIE 4 : Pensée juive – Philosophie",
+   "4.1 Maïmonide",
+   "CATEGORIE 450: CILV : auteurs juifs lausannois ou vaudois, et communauté israélite lausannoise",
+   "CATEGORIE 5 : Histoire – Politique",
+   "5.1 époque biblique",
+   "5.2 de 0 à 1914",
+   "5.3 de 1914 à 1933",
+   "5.4 de 1933 à 1945",
+   "5.5 les guerres israéliennes",
+   "5.6 de 1946 à nos jours",
+   "5.7 sionisme",
+   "5.8 politique",
+   "5.9 anthropologie",
+   "CATEGORIE 600 :",
+   "biographies et autobiographies",
+   "CATEGORIE 6 : Littérature",
+   "6.1 français",
+   "6.2 anglais",
+   "6.4 hébreu",
+   "CATEGORIE 7 : Arts, Musique, Folklore, Photos, Architecture, Archéologie, Musées",
+   "7.1 poésie-contes",
+   "CATEGORIE 8 : Jeunesse",
+   "8.1 : BD jeuness"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/mikve": {
+  "text": [
+   "Accueil",
+   "/ CILV / Bâtiments / Mikvé",
+   "Mikvé",
+   "Le Mikvé (ou Mikva) est un bain rituel utilisé pour les ablutions nécessaires à l’accomplissement des rites de pureté dans le judaïsme.",
+   "Item 1 of 6",
+   "C’est l’un des piliers de la vie communautaire juive, avec la synagogue, l’école juive, la Yeshiva.",
+   "De nos jours, le principal usage du Mikvé est le rituel de purification pour les femmes, après les périodes de menstruation ou d’accouchement, et la veille de leur mariage. L’immersion totale du corps dans l’eau du Mikvé fait aussi partie du processus de conversion au judaïsme. Certains hommes (surtout dans le courant hassidique) vont régulièrement au Mikvé la veille de Chabbat et des fêtes; d’autres procèdent à une immersion avant la prière du matin.",
+   "Les règles très complexes qui régissent le Mikvé sont définies dans le traité homonyme de la Mishnah. L’eau (ou tout au moins la première quantité qui se trouve au fond de la citerne) ne doit pas y avoir été versée, donc les eaux de pluie sont généralement la source la plus utilisée pour initialiser un Mikvé.",
+   "On utilise aussi l’eau du Mikvé pour y plonger des ustensiles de cuisine et ainsi les rendre aptes à l’utilisation pour l’alimentation Cachère.",
+   "L’importance de la présence d’un Mikvé dans une communauté est telle que pour financer sa construction, on est même en droit de vendre une synagogue!",
+   "Le Mikvé de Lausanne se trouve au sous-sol de la grande synagogue et a été inauguré par le Grand Rabbin Vadnaï Zal le 11 décembre 1985. Il est accessible uniquement sur rendez-vous, de préférence un ou deux jours à l’avance (tél. +41 76 220 83 70). Les contacts via WhatsApp sont à privilégier",
+   "Article précédent",
+   "Bâtiments",
+   "Prochain article",
+   "Cimetières",
+   "Contact",
+   "Email:",
+   "[email protected]",
+   "Natel:",
+   "+41 76 220 83 70",
+   "Sur rendez-vous uniquement, de préférence un ou deux jours à l’avance. Les contacts via WhatsApp sont à privilégier."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1591329980/cilv/mikve2.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1608064345/cilv/mikve2_1.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1608064345/cilv/mikve2_2.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1608064345/cilv/mikve2_3.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1608064345/cilv/mikve2_4.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1608064345/cilv/mikve2_5.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/outil-recherche-tombes": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/paracha-pour-enfants": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/politique-generale": {
+  "text": [
+   "Accueil",
+   "/ CILV / Politique générale",
+   "Politique générale",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/qui-sommes-nous": {
+  "text": [
+   "Accueil",
+   "/ CILV / Qui somme-nous?",
+   "QUI SOMMES NOUS?",
+   "La Communauté Israélite de Lausanne et du canton de Vaud (ci-après CILV)",
+   "La Communauté Israélite de Lausanne et du canton de Vaud (ci-après “CILV”) est une association cultuelle constituée conformément aux articles 60 et suivants du Code civil suisse, reconnue en tant qu’institution d’intérêt public au sens de l’article 171 de la Constitution Vaudoise. Son siège se trouve à Lausanne. Elle est membre de la",
+   "Fédération Suisse des Communautés Israélites (F.S.C.I.)",
+   "et de la",
+   "CICAD",
+   ".",
+   "Elle a pour but:",
+   "de contribuer au maintien de l’esprit religieux et de la vie spirituelle selon les principes du judaïsme (Hala’ha); ainsi que de sauvegarder et de défendre les intérêts juifs;",
+   "d’assurer la célébration du culte, le maintien des usages religieux, l’instruction religieuse ainsi que les ensevelissements;",
+   "de créer et soutenir toutes institutions à caractère social et religieux intéressant le judaïsme;",
+   "de participer au dialogue inter-religieux.",
+   "Article précédent",
+   "Historique",
+   "Prochain article",
+   "Le comité",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1594922948/cilv/default-img.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": [
+   "http://www.cicad.ch",
+   "http://www.swissjews.ch/fr/"
+  ]
+ },
+ "/cilv/reservation-dun-ouvrage": {
+  "text": [
+   "Accueil",
+   "/",
+   "Bibliothèque",
+   "/ Réservation d'un ouvrage",
+   "Réservation d'un ouvrage",
+   "Vous pouvez, à travers cet écran, réserver un ouvrage. Ceci n’est possible que si vous êtes inscrit comme lecteur.",
+   "Inscription",
+   "Nom et prénom:",
+   "Téléphone:",
+   "Email:",
+   "Cote de l'ouvrage:",
+   "Titre et l'auteur",
+   "Demande de réservation",
+   "Effacer",
+   "Mode d’emploi / Réglement",
+   "Ouvrir le réglement",
+   "Email",
+   "[email protected]",
+   "Menu",
+   "Adhésion",
+   "Liste des ouvrages",
+   "Suggestion d'achat",
+   "Acquisitions récentes",
+   "Réservation d'un ouvrage",
+   "Réservation de livres:",
+   "Sur le site de la CILV,",
+   "inscription obligatoire.",
+   "Retrait et dépose des livres:",
+   "Heures ouvertures de la CILV.",
+   "Fermé vendredi après-midi, fêtes juives",
+   "et vacances."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ],
+  "links": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ]
+ },
+ "/cilv/shalom-magazine": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/statuts": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/cilv/suggestion-achat": {
+  "text": [
+   "Accueil",
+   "/",
+   "Bibliothèque",
+   "/ Suggestion d'achat",
+   "Suggestion d'achat",
+   "Ex: livre, CD, DVD",
+   "Nom et prénom:",
+   "Téléphone:",
+   "Email:",
+   "Titre de l'objet et auteur:",
+   "Type de l'objet (Livre, CD, DVD…)",
+   "Merci de motiver votre proposition",
+   "Nouvelle demande",
+   "Effacer",
+   "Mode d’emploi / Réglement",
+   "Ouvrir le réglement",
+   "Email",
+   "[email protected]",
+   "Menu",
+   "Adhésion",
+   "Liste des ouvrages",
+   "Suggestion d'achat",
+   "Acquisitions récentes",
+   "Réservation d'un ouvrage",
+   "Réservation de livres:",
+   "Sur le site de la CILV,",
+   "inscription obligatoire.",
+   "Retrait et dépose des livres:",
+   "Heures ouvertures de la CILV.",
+   "Fermé vendredi après-midi, fêtes juives",
+   "et vacances."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ],
+  "links": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1767195756/cilv/reglement-de-la-bibliothe%CC%80que-7-12-2025.pdf"
+  ]
+ },
+ "/cilv/welcomekit": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/horaires/calendrier-des-fetes-juives": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/horaires/offices-de-la-semaine": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/horaires/offices-des-shabbatot": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/17ansetplus": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/actions-solidaires-et-le-cjjl": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/activites-mercredi": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/animateurs": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/camp-automne": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/camp-ete": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/camp-hiver": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/chaque-lundi": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/chaque-mardi": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/chaque-mercredi": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/cjjl-activites": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/cjjl": {
+  "text": [
+   "Accueil",
+   "/ Jeunesse / Centre de la jeunesse juive de Lausanne",
+   "Centre de la jeunesse juive de Lausanne",
+   "Le CJJL, centre de la jeunesse Juive de Lausanne, est un centre ouvert aux enfants de 5 à 18 ans. Différentes activités sont organisées selon les tranches d’âge, durant toute l’année.",
+   "Notre but",
+   "Regroupement et le lieu de rencontre de toute la jeunesse juive de Lausanne, à travers différentes activités ludiques, mais aussi culturels.",
+   "Notre mission",
+   "Que les enfants s’amusent !!! tout en faisant passer un message qu’il soit moral, éducatif, historique, «juif», de manière ludique et pédagogique. Mettre toujours au centre de nos programmes, notre histoire et notre pays: Israël.",
+   "Les actis du mouvement",
+   "Le mouvement CJJL organise avec tes animateurs préférés des activités tous les mercredis à partir de 15h00, ainsi que un dimanche dans le mois des sorties pour les différentes tranche d’âges. Rejoins le mouvement, fais toi de nouveaux amis pars à la rencontre de ton identité juive, et découvre les valeurs du CJJL en t’amusant.",
+   "Mes premières colos",
+   "Après avoir participé aux activités pendant l’année, quoi de mieux que de retrouver ses amis et ses animateurs préférés pour les vacances ? Chaque été, automne et hiver participe aux CJJL camp pour une ou deux semaines de folies.",
+   "Nos valeurs",
+   "Le Judaïsme : au CJJL c’est la transmission du judaïsme basée sur les préceptes halakhiques pour que nous puissions s’épanouir communément, tout en respectant les familles moins pratiquantes.",
+   "Le Leadership : au CJJL c’est développer son esprit critique, son sens de l’argumentation et d’analyse pour réaliser de grand projets et fédérer autour de des idées.",
+   "La Culture : Au CJJL c’est renforcer ses connaissances dans les domaines de l’art, de l’actualité ainsi que des échanges culturels afin d’avoir un bagage solide pour s’ouvrir au monde.",
+   "Les Loisirs : Au CJJL c’est s’éclater et échanger entre jeunes grâce à des activités fun et insolites tout au long de l’année. Sorties, cours, séjours, colonie de vacances, centre aérée, Chabbat plein pour mieux se connaitre soi-même et faire de belles rencontres.",
+   "L’Engagement : Au CJJL c’est s’investir dans le  fonctionnement de la vie communautaire dans un esprit d’entraide, de partage et d’enrichissement personnel.",
+   "Article précédent",
+   "Gan Chlomo et l'Ecole-Marx",
+   "Prochain article",
+   "Actualités CJJL",
+   "Contact",
+   "Simon Bismuth",
+   "Tél.",
+   "+41 79 625 66 67",
+   "Email",
+   "[email protected]"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/club-echec": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/coming-soon": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/edc": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/events-du-moment": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/fondation-yael": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/gan-chlomo-et-lecole-marx": {
+  "text": [
+   "Accueil",
+   "/ Jeunesse / Gan Chlomo et l'Ecole Marx",
+   "Gan Chlomo et l'Ecole Marx",
+   "Une école de vie pour vos enfants, de 2 ans à 10 ans.",
+   "L’Association, fondée en 1980, s’est fixée pour but de donner à chaque famille juive la possibilité d’offrir à ses enfants un enseignement intégrant les disciplines juives aux programmes officiels, tant au jardin d’enfants que dans les classes primaires.",
+   "Son ambition est de continuer à réunir des élèves issus de milieux de toutes tendances religieuses, en harmonie avec le cadre familial dans lequel ils évoluent et avec les convictions personnelles de chacun.",
+   "Le Gan Chlomo et l’Ecole Marx proposent des activités éducatives permettant aux enfants de développer toutes leurs capacités et de s’épanouir dans une ambiance motivante et stimulante. L’accent est donné sur la connaissance du riche patrimoine culturel juif et de l’hébreu moderne dans un climat d’ouverture et de tolérance.",
+   "Des éducatrices et des enseignants diplômés et expérimentés, dont certains présents depuis la création de l’Association, offrent aux élèves un enseignement de haut niveau.",
+   "Aucun enfant ne doit être empêché de fréquenter l’école juive pour des raisons financières. Chaque situation est examinée en toute discrétion et trouve une réponse satisfaisante pour les intéressés.",
+   "Venez visiter le site web de l’école:",
+   "www.gan-chlomo.com",
+   "Article précédent",
+   "Talmud-Thora",
+   "Prochain article",
+   "CJJL",
+   "Ecole juive",
+   "Tél",
+   "+41 21 320 23 49",
+   "E-mail",
+   "[email protected]",
+   "Site Web",
+   "www.gan-chlomo.com"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1592940308/cilv/Gan-chlomo.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": [
+   "https://www.gan-chlomo.com",
+   "https://www.gan-chlomo.com/"
+  ]
+ },
+ "/jeunesse/ketchup-et-kavana": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/kids": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/krav-maga": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/leaders": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/les-mercredis-du-cjjl": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/oneg-shabbat-et-dimanche": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/permaculture": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/post-bar-bat-mitzva-edc": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/repas-des-petits": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/talmud-thora": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/team-12-14ans": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/teenagers": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/uejl": {
+  "text": [
+   "Accueil",
+   "/ Jeunesse / Union des étudiants juifs de Lausanne",
+   "Union des étudiants juifs de Lausanne",
+   "L’Union des étudiants Juifs de Lausanne a été fondée dans le but de réunir les étudiants lausannois et d’offrir un accueil chaleureux à tous les nouveaux arrivants de passage dans notre ville ou venus s’installer pour une plus longue période.",
+   "L’UEJL organise des activités festives et conviviales régulières qui permettent aux jeunes de se rencontrer, d’apprendre à se connaître et de tisser de vrais liens avec la communauté. Les membres sont donc conviés tout au long de l’année à des soirées, des repas ou des shabbats pleins et se retrouvent même à l’occasion de matchs de basketball chaque semaine.",
+   "Nous essayons, en outre, de prendre contact avec les étudiants et les familles lausannoises pour trouver un endroit où passer les fêtes pour tous ceux qui seraient seuls.",
+   "Nos évènements à venir",
+   "Save the date",
+   "Nos évènements passés",
+   "Pourim UEJL",
+   "Hanouka à l’EPFL",
+   "1er Janvier 2025 : Hanouka à l’EPFL",
+   "Nous avons réuni 20 étudiants en fin de journée dans un auditoire de l’EPFL pour allumer les bougies de Hanouka. Nous avons prié, chanté et mangé de délicieux soufganioth. Évidemment, on remet ça l’année prochaine !",
+   "Ski Trip UEJL-CIG-BABAÏT",
+   "9-12 Février 2025 : Ski Trip UEJL-CIG-BABAÏT",
+   "Les communautés de Lausanne, Genève (CIG) et Lyon (Babaït) se sont rassemblées pour la troisième",
+   "édition du séjour ski UEJL. Nous avons réuni 45 étudiants dans un chalet aux Portes du Soleil pendant",
+   "4 jours. Au programme : randonnée en raquettes, 2 jours de ski, after-ski, karaoké, soirée hypnotiseur",
+   "et feu d’artifice. Un cuisinier professionnel était présent pour nous rassasier. Entre raclette et",
+   "meringue double-crème, les Lyonnais ont bien profité de l’air de la montagne. Bref, c’était un séjour",
+   "exceptionnel et un immense plaisir de le partager avec Genève et Lyon. À l’année prochaine !",
+   "Shabbat provençal",
+   "28 Février 2025 : Shabbat provençal",
+   "Pour le premier shabbat avec le nouveau responsable cuisine du centre communautaire, il a accueilli",
+   "les 25 étudiants présents avec un magnifique accent du Sud (complètement fada, celui-là). Il nous a",
+   "fait traverser la Provence, en passant par la tapenade et l’anchoïade en entrée, la daube en plat, et",
+   "une fougasse à la fleur d’oranger en dessert. Et, contrairement aux apparences, nous y avons été",
+   "plutôt doucement sur le jaune.",
+   "Lâcher de ballons orange",
+   "2 Mars 2025 : Lâcher de ballons orange",
+   "L’UEJL a voulu rendre hommage à tous les otages morts à travers la mémoire de Kfir et Ariel Bibas.",
+   "Nous avons rassemblé les étudiants à 18h30 pour prendre part à l’office de Minha, puis nous sommes",
+   "sortis sur le perron, accompagnés des fidèles de la communauté présents à l’office. Nous avons",
+   "allumé des bougies, un discours a été prononcé, puis nous avons lâché les ballons tous ensemble au",
+   "décompte de Simon. Un moment rempli d’émotion, qu’il nous a semblé important d’organiser, car",
+   "nous sommes le peuple hébreu.",
+   "Article précédent",
+   "Gan Chlomo et l'Ecole-Marx",
+   "Prochain article",
+   "CJJL",
+   "Contact",
+   "[email protected]",
+   "Tél.:",
+   "+41 21 341 72 48"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/videos-cjjl": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/jeunesse/voyages": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/restaurant/menu": {
+  "text": [
+   "Accueil",
+   "/ Restaurant",
+   "Restaurant",
+   "Le restaurant O’Centre et la CILV vous souhaitent la bienvenue et se réjouissent de contribuer à la réussite de vos moments précieux.",
+   "Que vous soyez en famille, entre amis, seul ou dans le cadre d’une rencontre professionnelle, nous vous accompagnons pour tous vos événements : anniversaires, Bar ou Bat Mitzvah, mariages, kiddoushim, fêtes de famille, conférences ou séminaires.",
+   "Notre service traiteur cacher allie fiabilité, qualité et convivialité. Nos équipes sont à votre écoute pour imaginer avec vous une expérience sur mesure, sur place, chez vous ou dans le lieu de votre choix. Des salles sont également à votre disposition pour accueillir vos invités dans les meilleures conditions.",
+   "Nous vous invitons à parcourir notre site pour découvrir nos prestations, nos espaces et toutes les possibilités qui s’offrent à vous. Laissez-vous inspirer et construisons ensemble un événement qui vous ressemble.",
+   "Ouvrir le site web du restaurant"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/amiel": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/atelier-yiddish": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/bridge": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/calligraphie-hebraique": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/concert-kletzmer": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/conference-au-centre": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/cours": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/exposition-mahj": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/festival-des-cultures-juives": {
+  "text": [
+   "Accueil",
+   "/ lesbonsplans-breadcrumb-viejuive / Festival des cultures juives",
+   "Festival des cultures juives",
+   "Photos: © G.Braunschweig for CILV",
+   "Item 1 of 11",
+   "Télécharger le programme",
+   "/",
+   "Voir le site web du festival",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593346412/cilv/affiche-festival2015.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347618/cilv/DSCF8079-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347619/cilv/DSCF6327-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347619/cilv/DSCF6390-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347620/cilv/DSCF6337-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347620/cilv/GMP_4803-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347622/cilv/GMP_4704-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347623/cilv/GMP_4937-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347623/cilv/GMP_5163-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347624/cilv/GMP_4764-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347624/cilv/GMP_5176-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593347625/cilv/GMP_5262-800x600.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593346704/cilv/Festival-des-cultures-juives-16au28mars-2015-Lausanne.pdf"
+  ],
+  "links": [
+   "https://festivalcultures.wixsite.com/festival-mars2015",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593346704/cilv/Festival-des-cultures-juives-16au28mars-2015-Lausanne.pdf"
+  ]
+ },
+ "/vie-communautaire/les-bons-plans": {
+  "text": [
+   "404",
+   "Page non trouvée",
+   "La page que vous tentez d'afficher n'existe pas ou une autre erreur s'est produite.",
+   "Vous pouvez revenir à la page",
+   "d'accueil"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/listes-des-produits-cachers": {
+  "text": [
+   "Accueil",
+   "/ Vie communautaire / Listes des produits cachers",
+   "Listes des produits cachers",
+   "Pour toutes les listes de cacherout, veuillez télécharger l'application Swiss Kosher. Pour tout renseignement complémentaire, contactez le Rabbin à l'adresse suivante :",
+   "[email protected]",
+   ". Merci.",
+   "Swiss Kosher – Télécharger pour Iphone",
+   "Swiss Kosher – Télécharger pour Android",
+   "Le Rabbin",
+   "Mr le Rabbin Eliezer Shai Di Martino",
+   "Tél",
+   "+41 21 341 72 43",
+   "Email",
+   "[email protected]",
+   "Bedeau",
+   "Monsieur Olivier Karsenty",
+   "Tél",
+   "+41 78 261 10 06",
+   "Email",
+   "[email protected]"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": [
+   "https://apps.apple.com/il/app/swiss-kosher/id1505734047",
+   "https://play.google.com/store/apps/details?id=il.co.bsx.swisskosher&pli=1"
+  ]
+ },
+ "/vie-communautaire/magasins-cacher": {
+  "text": [
+   "Accueil",
+   "/ Vie communautaire / Magasins cacher",
+   "Magasins cacher",
+   "Magasin cacher dans la région",
+   "Item 1 of 4",
+   "Autres magasins dans la région",
+   "Coop",
+   "Possibilité de commander et de se faire livrer des produits cacher sur www.coopathome.ch. Il suffit d’inscrire “Cacher” dans le champ de recherche.",
+   "www.coopathome.ch",
+   "Commerces",
+   "Produits",
+   "Adresses",
+   "Butcher by Greg",
+   "Boucherie Cacher",
+   "Avenue Juste Olivier 7, 1006 Lausanne+41 21 312 12 65",
+   "Boulangerie Severine & Luca",
+   "Avenue de la Gare 2, 1003 Lausanne",
+   "Téléphone : 021 312 63 12",
+   "Tommes de fromage Cacher",
+   "Sous la surveillance du Rabbin Michael Kohn de Berne, vous avez la possibilité d’acheter des tommes de fromage Cacher.",
+   "Contactez Monsieur Rubi +41 79 464 52 47",
+   "SUSHI ZEN",
+   "En partenariat avec SUSHI ZEN, Commandez vos Sushis Cachers SUSHI ZEN ! Toute la nourriture commandée chez Sushi Zen par l’intermédiaire du centre est 100% casher sous l’autorité et la surveillance de notre Rabbin.",
+   "(Pour information, vous ne pourrez pas commander directement chez Sushi Zen.)",
+   "Commander",
+   "Coop",
+   "La",
+   "Coop de Grancy",
+   "à Lausanne a désormais un rayon entier de produits cachers en vente, ainsi qu’à la",
+   "Coop de Caroline",
+   ", à partir de jeudi 18 septembre, un grand rayon sera disponible",
+   "avec inclus des produits froids et congelés.",
+   "Coop de Grancy",
+   "Boulevard de Grancy 4",
+   "1006 LausanneCoop de Caroline",
+   "Rue Caroline 6",
+   "1003 Lausanne",
+   "Commerces",
+   "Produits",
+   "Adresses",
+   "Lehayim",
+   "Vins et apéritifs",
+   "Route des jeunes 1211 Genève+41 78 690 01 22E-mail:",
+   "[email protected]",
+   "Site web:",
+   "www.lehayim.ch",
+   "Zand Sandwicherie",
+   "Livraison de Sandwiches",
+   "+41 22 786 37 37",
+   "Negev Desert",
+   "Vins & épicerie fine d’Israël",
+   "www.negevdesert.ch",
+   "[email protected]",
+   "+41 76 561 5165",
+   "Commerces",
+   "Produits",
+   "Adresses",
+   "Le Fournil de Pierre",
+   "*",
+   "Seuls les produits suivants sont cacher:croissants (grand et petit), pain au chocolat (grand et petits), brioches parisiennes, flûtes",
+   "Rue du Parc 292300 La Chaux-de-Fonds+41 32 913 35 50",
+   "Le Panetier",
+   "*",
+   "Seuls les produits suivants sont cacher:brioches nature (grande et petite), pain au sucre, tresses au beurre",
+   "Rue du Grenier 122300 La Chaux-de-Fonds+41 32 913 34 90",
+   "Gourmets",
+   "Quelques vins et produits cacher. Seulement à Neuchâtel",
+   "Rue du Trésor 9/Rue du Seyon2000 Neuchâtel+41 32 725 12 34",
+   "* Seulement à la Chaux-de-Fonds (sous la surveillance du Rabbin de la CICN)",
+   "Commerces",
+   "Produits",
+   "Adresses",
+   "Buchinger",
+   "Alimentation générale, Epicerie, Viande, Volaille, Crèmerie et Vins.",
+   "9 rue des Peupliers74240 Gaillard+33 4 50 39 87 49Site:",
+   "www.espacecasher.com",
+   "Orencash",
+   "Alimentation générale, Epicerie, Viande, Volaille, Crèmerie et Vins.",
+   "102 rue de Genève74240 Gaillard+33 4 50 92 65 19",
+   "Ketter Or",
+   "Alimentation générale, Epicerie, Viande, Volaille, Crèmerie et Vins.",
+   "62 rue de Genève74240 Gaillard+33 9 67 24 68 53Facebook: Ketter OR",
+   "Article précédent",
+   "Listes des produits cachers",
+   "Prochain article",
+   "Les bons plans",
+   "Butcher by Greg",
+   "Avenue Juste Olivier 7, 1006 Lausanne",
+   "Boucherie cacher de Lausanne",
+   "Tél",
+   "+41 21 312 12 65"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1592244210/cilv/butcherbygreg.png",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1592244890/cilv/butcher-1.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1592244890/cilv/butcher-2.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1592244890/cilv/butcher-3.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1592245082/cilv/butcher5.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": [
+   "http://www.espacecasher.com",
+   "http://www.lehayim.ch",
+   "http://www.negevdesert.ch",
+   "https://tastenpic.com/menu/cilv?menu=3",
+   "https://www.coopathome.ch/fr/search/?text=cacher"
+  ]
+ },
+ "/vie-communautaire/ou-passer-shabbat": {
+  "text": [
+   "Accueil",
+   "/ Vie communautaire / Où passer shabbat?",
+   "Où passer shabbat?",
+   "-",
+   "Vous êtes étudiant-e, nouveau membre de la communauté ou simplement de passage à Lausanne et vous ne savez pas où passer Shabbat?",
+   "Prenez contact avec un de nos membres à l’aide de cette adresse e-mail:",
+   "[email protected]",
+   "Article précédent",
+   "Magasins Cachers",
+   "Prochain article",
+   "Les bons plans",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/oulpan": {
+  "text": [
+   "Page réservée aux membres de la CILV",
+   "Si vous n'avez pas accès à cette page. Merci de vous",
+   "connecter",
+   "ou vous",
+   "inscrire",
+   ".",
+   "Vous souhaitez participer à un office. Merci de nous contacter via notre",
+   "formulaire",
+   ".",
+   "Retour à la",
+   "Page d'accueil",
+   "."
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/rabbin-di-martino": {
+  "text": [
+   "Accueil",
+   "/ lesbonsplans-breadcrumb-viejuive /  Cours / Rabbin Eliezer Shai Di Martino",
+   "Rabbin Eliezer Shai Di Martino",
+   "-",
+   "Tous les jours après l’office du matin :",
+   "Dans la petite synagogue Halakha journalière avec le Rabbin Eliezer Shai Di Martino",
+   "Lundi après l’office du soir:",
+   "Dans la petite synagogue : Principes de la foi juive avec le Rabbin Eliezer Shai Di Martino",
+   "Vendredi soir après l’office de Shabbat:",
+   "Dans la grande synagogue : Discours sur la Parasha de la semaine avec le Rabbin Eliezer Shai Di Martino",
+   "Samedi matin avant le kiddoush:",
+   "Dans la petite synagogue : Paroles de Torah sur la Parasha avec le Rabbin Eliezer Shai Di Martino",
+   "Samedi après-midi à l’Oneg Shabbat au Centre :",
+   "Analyse profonde d’un thème de la Parasha de la semaine (cours sur texte) avec le Rabbin Eliezer Shai Di Martino",
+   "Article précédent",
+   "Cours",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1593353176/cilv/RDiMartino-big.jpg",
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/rabbin-krief": {
+  "text": [
+   "Accueil",
+   "/ Vie communautaire /  Cours / Rabbin Krief",
+   "Rabbin Krief",
+   "-",
+   "Tous les lundi, après l’office du soir",
+   "Article précédent",
+   "Cours",
+   "Secrétaire Général"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ },
+ "/vie-communautaire/service-social": {
+  "text": [
+   "Accueil",
+   "/ Vie communautaire / Service social",
+   "Service social",
+   "Le Service social de la CILV met à la disposition des membres de la communauté un-e assistant-e social-e professionnel-le qui travaille dans le respect tant de l’éthique et du code de déontologie des professionnels de l’action sociale que des valeurs juives.",
+   "L’assistant-e social-e ainsi que les membres de la Commission des Affaires sociales (CAS) avec qui il/elle collabore étroitement sont soumis au respect de la stricte confidentialité. Le/la président-e de la CAS est membre du comité de la CILV.",
+   "Pour qui?",
+   "Le Service social est prioritairement destiné à nos coreligionnaires résidant dans le canton de Vaud.",
+   "Pourquoi?",
+   "Le Service social peut être sollicité pour un soutien momentané ou durable, que ce soit pour des difficultés d’ordre personnel ou familial, telles que",
+   "isolement social, solitude,",
+   "informations ou démarches administratives,",
+   "situation financière précaire, processus de désendettement,",
+   "perte d’emploi et problèmes de réinsertion professionnelle,",
+   "Pour quoi?",
+   "L’accompagnement proposé par l’assistant-e social-e répond à des besoins",
+   "d’écoute, d’informations, d’orientation, de conseils et de soutien,",
+   "d’appui pour des démarches administratives,",
+   "d’aide à l’établissement d’un budget,",
+   "de relais pour des demandes d’aides financières,",
+   "Comment?",
+   "En s’adressant directement à l’assistant-e social-e ou en passant par l’intermédiaire du Rabbin.",
+   "Où ?",
+   "Le bureau du Service social se trouve au dernier étage du Centre communautaire. En cas de besoin, l’assistant-e social-e se déplace au domicile du/de la bénéficiaire.",
+   "Guil Hazahav",
+   "Un soin particulier a été accordé à l’établissement de solidarités intergénérationnelles (programme Guil Hazahav). Dans la perspective de soutenir le renforcement de liens communautaires, des partenariats se sont développés entre l’assistante sociale et le responsable de la Jeunesse (activités Jeunes parents, visites d’adolescents chez des Seniors à l’occasion de fêtes : cette collaboration fructueuse avec Simon Bismuth permet le développement progressif d'actions très appréciés des membres).Pour tout renseignement contactez Simon : 079.625.66.67-",
+   "[email protected]",
+   "Article précédent",
+   "Magasins Cachers",
+   "Prochain article",
+   "Les bons plans",
+   "Service social",
+   "Merci de prendre rdv",
+   "Tél.:",
+   "+41 21 341 72 44",
+   "Email:",
+   "[email protected]",
+   "Horaires",
+   "Mardi: 09h00–12h00, 14h00–16h00",
+   "(RDV à l'extérieur / Permanence électronique)",
+   "Jeudi: 08h30-12h00, 13h30–16h30"
+  ],
+  "imgs": [
+   "https://res.cloudinary.com/djdkufwrh/image/upload/v1595304664/cilv/cilv-ogimage.jpg"
+  ],
+  "pdfs": [],
+  "links": []
+ }
+}
