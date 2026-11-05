@@ -1,0 +1,56 @@
+media:
+  input: images        # dossier du dépôt où vont les photos
+  output: /images      # chemin utilisé dans le site
+
+content:
+  - name: contenu
+    label: Contenu du site
+    type: file
+    path: contenu.json
+    format: json
+    fields:
+      - name: infos
+        label: Informations générales
+        type: object
+        fields:
+          - { name: nom, label: Nom du restaurant, type: string }
+          - { name: slogan, label: Slogan, type: string }
+          - { name: telephone, label: Téléphone, type: string }
+          - { name: email, label: E-mail, type: string }
+          - { name: adresse, label: Adresse, type: text }
+
+      - name: annonce
+        label: Annonce en haut du site
+        type: object
+        fields:
+          - { name: active, label: Afficher l'annonce, type: boolean }
+          - { name: texte, label: Texte (ex. fermé le 24 décembre), type: string }
+
+      - name: horaires
+        label: Horaires
+        type: object
+        list: true
+        fields:
+          - { name: jour, label: Jour, type: string }
+          - { name: heures, label: Heures (ou « Fermé »), type: string }
+
+      - name: menu
+        label: Menu
+        type: object
+        list: true
+        fields:
+          - { name: categorie, label: Catégorie, type: string }
+          - name: plats
+            label: Plats
+            type: object
+            list: true
+            fields:
+              - { name: nom, label: Nom du plat, type: string }
+              - { name: description, label: Description, type: text }
+              - { name: prix, label: Prix (CHF), type: number }
+              - { name: photo, label: Photo, type: image }
+
+      - name: galerie
+        label: Galerie photos
+        type: image
+        list: true
