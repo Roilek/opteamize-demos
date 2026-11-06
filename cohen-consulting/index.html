@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cohen Consulting · Services digitaux & événements</title>
+<meta name="description" content="Sites web, réseaux sociaux, dons en ligne et événements sur-mesure pour les associations, les communautés et les marques. Gary Cohen, expert du digital depuis 2013.">
+<meta property="og:title" content="Cohen Consulting · Vers la réussite digitale">
+<meta property="og:description" content="Sites web, réseaux sociaux, dons en ligne et événements sur-mesure pour les associations, les communautés et les marques.">
+<meta property="og:image" content="img/gary.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a0f1f;--ink2:#121b33;--blue:#1d5fc9;--blue2:#2b76e0;--sky:#6aaeff;--bg:#f2f5fa;--mute:#5b6b85;--line:#dfe6f0;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.num{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(30px,4.4vw,48px)}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.k{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:640px;margin-top:16px}
+section{padding:110px 0}
+#contact{border-top:1px solid #1d2742}
+.dark{background:radial-gradient(1200px 600px at 85% 0%,#14284f 0%,transparent 60%),var(--ink);color:#eef3fb}
+.dark .k{color:var(--sky)} .dark .lead{color:#a9b6cc}
+.grad{background:linear-gradient(135deg,#0d3a86,#1d5fc9 55%,#2f7ee6);color:#fff}
+.grad .k{color:#cfe1ff}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,box-shadow .25s}
+header.on{background:rgba(10,15,31,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand img{height:52px;width:auto}
+.nav ul{display:flex;gap:30px;list-style:none;color:#cdd7e8;font-weight:500;font-size:15px}
+.nav ul a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;background:var(--blue);color:#fff;transition:background .2s,transform .2s}
+.btn:hover{background:var(--blue2);transform:translateY(-1px)}
+.btn.ghost{background:rgba(255,255,255,.06);border:1px solid #2b5bb0}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:10px 20px;font-size:14px}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:8px}
+@media(max-width:900px){
+ .nav ul,.nav .btn{display:none}.burger{display:block}
+ header.open{background:var(--ink)}
+ header.open .nav ul{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--ink);padding:10px 24px 26px;gap:0}
+ header.open .nav ul a{display:block;padding:14px 0;border-bottom:1px solid #1d2742;font-size:17px}
+}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(42px,5.6vw,72px)}
+.hero h1 span{color:var(--sky)}
+.hero .lead{margin-top:24px}
+.who{display:inline-block;margin-top:28px;padding:12px 22px;border:1px solid #2b5bb0;border-radius:999px;background:#0f1d3c;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.photo{border-radius:28px;overflow:hidden;border:1px solid #2b5bb0;box-shadow:0 30px 80px rgba(29,95,201,.25);aspect-ratio:533/647;background:#0d1d42}
+.photo img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:40px}.photo{max-width:420px}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.pills{display:grid;gap:12px}
+.pill{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;font-weight:700}
+.pill svg{flex:none;color:var(--blue)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.stat{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px 24px}
+.stat .num{font-size:clamp(28px,2.8vw,38px);color:var(--sky);white-space:nowrap}
+.stat p{color:#b9c5d8;font-size:15px;margin-top:4px}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:30px}}
+@media(max-width:560px){.stats{grid-template-columns:1fr}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;display:flex;flex-direction:column}
+.dark .card{background:var(--ink2);border-color:#1f2b48}
+.card .ico{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#0d3a86,#2f7ee6);display:grid;place-items:center;color:#fff;margin-bottom:22px}
+.card .n{font-family:Montserrat;font-weight:800;font-size:14px;color:var(--blue);letter-spacing:.1em;margin-bottom:6px}
+.dark .card .n{color:var(--sky)}
+.card p.d{color:var(--mute);margin-top:10px}
+.dark .card p.d{color:#a9b6cc}
+.card ul{list-style:none;margin-top:18px;display:grid;gap:14px;flex:1;align-content:start}
+.card li{display:grid;grid-template-columns:20px 1fr;gap:10px;font-size:15px}
+.card li svg{margin-top:3px;color:var(--blue)}
+.dark .card li svg{color:var(--sky)}
+.card li b{display:block}
+.card li span{color:var(--mute)}
+.dark .card li span{color:#a9b6cc}
+.price{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-weight:700;color:var(--blue)}
+.dark .price{border-color:#1f2b48;color:var(--sky)}
+@media(max-width:1000px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.svc{grid-template-columns:1fr}}
+
+/* contenu */
+.gal{display:grid;grid-template-columns:1fr 1fr .74fr .74fr;gap:16px;margin-top:44px;align-items:stretch}
+.gal img{border-radius:16px;height:100%;width:100%;object-fit:cover;box-shadow:0 14px 40px rgba(10,15,31,.12);aspect-ratio:auto}
+.tags{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:28px}
+.tags .chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#dde9fb;color:var(--blue);font-weight:700;border-radius:999px;padding:9px 18px;font-size:14px}
+@media(max-width:900px){.gal{grid-template-columns:1fr 1fr}.gal img{aspect-ratio:3/4;height:auto}}
+
+/* dons */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.rows{display:grid;gap:12px;margin-top:34px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--ink2);border:1px solid #1f2b48;border-radius:16px;padding:20px 24px}
+.row b{font-family:Montserrat;font-size:18px}
+.row p{color:#a9b6cc;font-size:15px}
+.row .num{font-size:24px;color:var(--sky);white-space:nowrap}
+.packbar{margin-top:14px;background:var(--blue);border-radius:16px;padding:18px 24px;font-weight:700;font-size:17px}
+.shot{border-radius:20px;overflow:hidden;border:1px solid #2b5bb0;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:36px}}
+
+/* gala */
+.gala .big{font-size:clamp(64px,9vw,110px);margin-top:16px;font-family:Montserrat;font-weight:800;letter-spacing:-.03em;line-height:1}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{background:rgba(10,25,60,.45);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px}
+.f svg{color:#bcd6ff;margin-bottom:12px}
+.f h3{font-size:18px}
+.f p{color:#d6e4ff;font-size:15px;margin-top:4px}
+@media(max-width:520px){.feat{grid-template-columns:1fr}}
+
+/* page événement */
+.ev{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.evc{background:var(--ink2);border:1px solid #1f2b48;border-radius:var(--r);overflow:hidden}
+.evc .im{aspect-ratio:4/3;overflow:hidden;background:#fff}
+.evc .im img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.evc div.t{padding:22px 24px 26px}
+.evc p{color:#a9b6cc;margin-top:6px}
+@media(max-width:900px){.ev{grid-template-columns:1fr}}
+
+/* tarifs */
+.tgroup{margin-top:70px}
+.tgroup:first-of-type{margin-top:50px}
+.tgroup>h3{font-size:24px}
+.tgroup>p{color:var(--mute);margin-top:4px}
+.tg{display:grid;gap:16px;margin-top:22px}
+.tg.c2{grid-template-columns:1fr 1fr}.tg.c3{grid-template-columns:repeat(3,1fr)}.tg.c4{grid-template-columns:repeat(4,1fr)}
+.tc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 26px}
+.tc.ink{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tc.blue{background:var(--blue);color:#fff;border-color:var(--blue)}
+.tc h4{font-family:Montserrat;font-size:17px;font-weight:700}
+.tc .from{font-size:14px;color:var(--mute);margin-top:12px}
+.tc .num{font-size:clamp(32px,3.3vw,44px);color:var(--blue);margin-top:4px}
+.tc.ink .num{color:var(--sky)}.tc.blue .num{color:#fff}
+.tc.ink .from,.tc.blue .from{color:#c7d4ea}
+.tc small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.tc.ink small,.tc.blue small{color:#c7d4ea}
+.tc ul{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);padding-left:18px;display:grid;gap:6px}
+.tc.ink ul,.tc.blue ul{border-color:rgba(255,255,255,.18)}
+@media(max-width:1000px){.tg.c4{grid-template-columns:1fr 1fr}.tg.c3{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.tg.c2,.tg.c3,.tg.c4{grid-template-columns:1fr}}
+
+/* pack */
+.pack{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;margin-top:40px}
+table{width:100%;border-collapse:collapse;background:rgba(10,25,60,.4);border-radius:16px;overflow:hidden;font-size:17px}
+th,td{padding:16px 20px;border-bottom:1px solid rgba(255,255,255,.14);text-align:left}
+th:last-child,td:last-child{text-align:right;white-space:nowrap}
+th{background:rgba(255,255,255,.08)}
+tr:last-child td{border-bottom:0;font-weight:700}
+.pbox{background:var(--ink);border-radius:22px;padding:32px;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.pbox .k{color:var(--sky)}
+.pbox s{color:#7d8aa3;font-size:20px;font-weight:700}
+.pbox .num{font-size:clamp(52px,6vw,72px);margin:4px 0 16px}
+.save{display:inline-block;background:var(--sky);color:var(--ink);font-weight:700;border-radius:999px;padding:10px 20px}
+.pbox p{color:#a9b6cc;margin-top:16px}
+@media(max-width:900px){.pack{grid-template-columns:1fr}}
+
+/* réalisations */
+.case{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:56px 0;border-top:1px solid #1d2742}
+.case:first-of-type{border-top:0;padding-top:30px}
+.ch{display:flex;align-items:center;gap:20px}
+.ch img{width:84px;height:84px;object-fit:contain;background:#fff;border-radius:18px;padding:6px;flex:none}
+.ch h3{font-size:clamp(26px,3vw,36px);font-weight:800}
+.case .desc{color:#a9b6cc;margin-top:18px;font-size:17px}
+.goal{margin-top:20px;border:1px solid #2b5bb0;background:#0f1d3c;border-radius:14px;padding:16px 20px;font-weight:700}
+.mis{margin-top:22px}
+.mis .k{margin-bottom:10px}
+.mis ul{list-style:none;display:grid;gap:8px}
+.mis li{display:flex;gap:10px;align-items:flex-start}
+.mis li svg{flex:none;margin-top:3px;color:var(--sky)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a,.links span{display:inline-flex;align-items:center;gap:8px;border:1px solid #2b5bb0;background:#0f1d3c;border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px}
+.links a:hover{background:#16295a}
+.shots{display:grid;gap:16px}
+.shots img{border-radius:18px;border:1px solid #2b5bb0;background:#fff}
+.shots.one img{max-height:620px;width:auto;margin:0 auto}
+@media(max-width:900px){.case{grid-template-columns:1fr;gap:30px}}
+
+/* contact */
+.contact{text-align:left}
+.contact h2{font-size:clamp(40px,6vw,72px)}
+.contact h2 span{color:var(--sky)}
+.cbtn{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.cbtn a{display:inline-flex;align-items:center;gap:12px;border:1px solid #2b5bb0;background:#0f1d3c;border-radius:999px;padding:16px 26px;font-weight:700;font-size:clamp(17px,2vw,21px)}
+.cbtn a:hover{background:#16295a}
+.cbtn svg{color:var(--sky)}
+footer{background:var(--ink);color:#7d8aa3;border-top:1px solid #1d2742;padding:30px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+footer img{height:36px;width:auto}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:640px){section{padding:76px 0}.wrap{padding:0 18px}}
+.demo-banner{background:#ffd84d;color:#1c1c1a;font-size:.86rem;text-align:center;padding:7px 14px;font-weight:600;line-height:1.35}
+.demo-banner a{color:inherit;text-decoration:underline}
+@media(max-width:640px){.demo-banner{font-size:.72rem;padding:5px 10px}.hero{padding-top:170px}html{scroll-padding-top:130px}}
+</style>
+<script defer src="https://stats.eliorpap.fr/script.js" data-website-id="c527fc52-5570-4611-a9e8-56e4c7506f9c"></script>
+<script defer src="/suivi.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8 12.5 2.7 2.7L16.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.4l-5.6 2.9 1.1-6.2L3 9.7l6.2-.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+ <symbol id="users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="7.5" r="3.5"/><path d="M2.5 19c0-3 2.4-5 5.5-5s5.5 2 5.5 5zM13.5 19h8c0-3.6-2.5-6-5.5-6-1 0-1.9.2-2.6.6"/></g></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M3 5.5C5.5 4 9 4 12 6c3-2 6.5-2 9-.5V19c-2.5-1.5-6-1.5-9 .5-3-2-6.5-2-9-.5zM12 6v13.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+ <symbol id="chat" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 12.5c1-1 2-1 3 0s2 1 3 0 1.5-.8 2-.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.8 12 2.3 2.3 4.3-4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></g></symbol>
+ <symbol id="video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10.5 5-3v9l-5-3z"/></g></symbol>
+ <symbol id="card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></g></symbol>
+ <symbol id="glass" viewBox="0 0 24 24"><path d="M7 3h10l-.6 6a4.4 4.4 0 0 1-8.8 0zM12 13.5V20M8.5 21h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5.5v-6h-5v6H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+ <symbol id="thumb" viewBox="0 0 24 24"><path d="M7.5 10.5v10H4v-10zM7.5 10.5 11.5 3c1.7 0 2.5 1.2 2.2 2.8l-.7 3.7h5.6c1.3 0 2.2 1.2 1.9 2.4l-1.8 7.2a2 2 0 0 1-2 1.4H7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+ <symbol id="bars" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="3.5" height="9" rx="1.5"/><rect x="10.25" y="5" width="3.5" height="14" rx="1.5"/><rect x="16.5" y="8" width="3.5" height="11" rx="1.5"/><path d="M3 21h18" stroke-linecap="round"/></g></symbol>
+ <symbol id="badge" viewBox="0 0 24 24"><path d="m12 2.8 2.2 1.6 2.7-.2.9 2.6 2.3 1.5-.8 2.6.8 2.6-2.3 1.5-.9 2.6-2.7-.2L12 21.2l-2.2-1.6-2.7.2-.9-2.6-2.3-1.5.8-2.6-.8-2.6 2.3-1.5.9-2.6 2.7.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 3.5h-2a1.6 1.6 0 0 0-1.6 1.7C3.6 13.5 10.5 20.4 18.8 21a1.6 1.6 0 0 0 1.7-1.6v-2l-4-1.8-2 2a12 12 0 0 1-6.1-6.1l2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/></g></symbol>
+ <symbol id="insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></g></symbol>
+</svg>
+
+<header id="top"><div class="demo-banner">Proposition de nouveau site pour Cohen Consulting, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div><div class="wrap nav">
+ <a class="brand" href="#" aria-label="Cohen Consulting, accueil"><img src="img/logo.png" alt="Cohen Consulting"></a>
+ <ul id="menu">
+  <li><a href="#services">Services</a></li>
+  <li><a href="#evenements">Dons & événements</a></li>
+  <li><a href="#tarifs">Tarifs</a></li>
+  <li><a href="#realisations">Réalisations</a></li>
+ </ul>
+ <a class="btn" href="#contact">Parlons de votre projet</a>
+ <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div></header>
+
+<section class="hero dark"><div class="wrap">
+ <div>
+  <p class="k">Services digitaux & événements</p>
+  <h1>Vers la réussite <span>digitale</span></h1>
+  <p class="lead">Sites web, réseaux sociaux, dons en ligne et événements sur-mesure pour les associations, les communautés et les marques.</p>
+  <p class="who">Gary Cohen · Fondateur de Cohen Consulting</p>
+  <div class="cta"><a class="btn" href="#contact">Parlons de votre projet</a><a class="btn ghost" href="#realisations">Voir les réalisations</a></div>
+ </div>
+ <div class="photo"><img src="img/gary.jpg" alt="Gary Cohen, fondateur de Cohen Consulting" width="900" height="1095"></div>
+</div></section>
+
+<section id="apropos"><div class="wrap about">
+ <div class="reveal">
+  <p class="k">À propos</p>
+  <h2>Expert du digital depuis 2013</h2>
+  <p class="lead">Très investi au sein de la communauté, j’accompagne depuis plus de dix ans de nombreuses sociétés et associations dans leur développement en ligne.</p>
+ </div>
+ <div class="reveal">
+  <div class="pills">
+   <div class="pill"><svg width="22" height="22"><use href="#star"/></svg>Logo, identité visuelle et communication</div>
+   <div class="pill"><svg width="22" height="22"><use href="#users"/></svg>Réseaux sociaux, vidéo et contenus</div>
+   <div class="pill"><svg width="22" height="22"><use href="#globe"/></svg>Sites, paiement en ligne et événements</div>
+  </div>
+  <div class="stats">
+   <div class="stat"><div class="num">13 ans</div><p>d’expérience</p></div>
+   <div class="stat"><div class="num">100K+</div><p>followers gagnés</p></div>
+   <div class="stat"><div class="num">100%</div><p>de clients satisfaits</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="services" class="dark"><div class="wrap">
+ <div class="reveal"><p class="k">Ce que je vous propose</p>
+ <h2>Design, marketing digital<br>et sites web</h2></div>
+ <div class="svc">
+  <article class="card reveal"><div class="ico"><svg width="26" height="26"><use href="#star"/></svg></div><p class="n">CRÉATION DE LOGO</p><h3>Un logo qui vous ressemble</h3>
+   <p class="d">Votre logo est votre signature. On doit vous reconnaître au premier coup d’œil.</p>
+   <ul><li><svg width="18" height="18"><use href="#check"/></svg><div><b>Unique et mémorable</b><span>Dessiné pour vous, jamais copié.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Fidèle à vos valeurs</b><span>Il raconte qui vous êtes.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Prêt à l’emploi</b><span>Pour l’impression et pour internet.</span></div></li></ul>
+   <p class="price">À partir de 400 €</p></article>
+  <article class="card reveal"><div class="ico"><svg width="26" height="26"><use href="#book"/></svg></div><p class="n">IDENTITÉ VISUELLE</p><h3>Une image cohérente partout</h3>
+   <p class="d">Les mêmes couleurs, les mêmes lettres, le même style : votre public vous reconnaît tout de suite.</p>
+   <ul><li><svg width="18" height="18"><use href="#check"/></svg><div><b>Charte graphique</b><span>Un mode d’emploi simple de vos couleurs et polices.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Cohérente</b><span>Même image sur le site, les affiches et les réseaux.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Sur tous supports</b><span>Cartes de visite, flyers, bannières, publications.</span></div></li></ul>
+   <p class="price">Identité visuelle complète</p></article>
+  <article class="card reveal"><div class="ico"><svg width="26" height="26"><use href="#chat"/></svg></div><p class="n">COMMUNICATION</p><h3>Être vu par les bonnes personnes</h3>
+   <p class="d">On choisit les bons mots et les bons endroits pour parler à ceux qui comptent pour vous.</p>
+   <ul><li><svg width="18" height="18"><use href="#check"/></svg><div><b>Visibilité auprès de votre cible</b><span>Vos futurs clients ou donateurs vous découvrent.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Accroches percutantes</b><span>Des phrases courtes qui marquent les esprits.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Messages clairs</b><span>Des textes simples qui donnent envie d’agir.</span></div></li></ul>
+   <p class="price">Sur devis</p></article>
+  <article class="card reveal"><div class="ico"><svg width="26" height="26"><use href="#users"/></svg></div><p class="n">GESTION DE COMMUNAUTÉ</p><h3>Vos réseaux sociaux, animés pour vous</h3>
+   <p class="d">Facebook, Instagram, LinkedIn… je publie et j’anime vos pages tous les jours. Vous n’avez rien à faire.</p>
+   <ul><li><svg width="18" height="18"><use href="#check"/></svg><div><b>Animation quotidienne</b><span>Votre page est vivante et active.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Stratégie personnalisée</b><span>Un plan clair : quoi publier, quand et pourquoi.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Un public qui grandit</b><span>Des followers garantis, mission par mission.</span></div></li></ul>
+   <p class="price">À partir de 2 000 € / mois</p></article>
+  <article class="card reveal"><div class="ico"><svg width="26" height="26"><use href="#shield"/></svg></div><p class="n">RÉSEAU D’INFLUENCEURS</p><h3>Des relais qui parlent de vous</h3>
+   <p class="d">Des personnes suivies par beaucoup de monde présentent votre projet à leur public.</p>
+   <ul><li><svg width="18" height="18"><use href="#check"/></svg><div><b>Un réseau prêt à l’emploi</b><span>Je vous mets en relation avec des influenceurs de confiance.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Un public ciblé</b><span>On choisit ceux qui parlent à vos futurs soutiens.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Un suivi simple</b><span>Vous voyez les résultats de chaque campagne.</span></div></li></ul>
+   <p class="price">À partir de 1 200 € par campagne</p></article>
+  <article class="card reveal"><div class="ico"><svg width="26" height="26"><use href="#globe"/></svg></div><p class="n">SITE INTERNET</p><h3>Votre site, ouvert 24 h sur 24</h3>
+   <p class="d">C’est votre vitrine sur internet. Il présente votre activité et inspire confiance.</p>
+   <ul><li><svg width="18" height="18"><use href="#check"/></svg><div><b>Refonte</b><span>On améliore votre site actuel, vous gardez votre développeur.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Création de A à Z</b><span>Un site neuf, sur-mesure, livré en 3 mois.</span></div></li>
+   <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Facile à utiliser</b><span>Une prise en main expliquée pas à pas.</span></div></li></ul>
+   <p class="price">Refonte dès 5 000 € · création dès 10 000 €</p></article>
+ </div>
+</div></section>
+
+<section id="contenu"><div class="wrap">
+ <div class="reveal"><p class="k">Montage vidéo & création de contenu</p>
+ <h2>Du contenu qui crée de l’engagement</h2></div>
+ <div class="gal reveal">
+  <img src="img/contenu-1.jpg" alt="Publication Instagram illustrée pour Beit Halochem France" loading="lazy">
+  <img src="img/contenu-2.jpg" alt="Vidéo publiée sur Instagram pour Beit Halochem France" loading="lazy">
+  <img src="img/contenu-3.jpg" alt="Visuel « Hag Pessah sameah ! » pour Beit Halochem France" loading="lazy">
+  <img src="img/contenu-4.jpg" alt="Vidéo sous-titrée pour Beit Halochem France" loading="lazy">
+ </div>
+ <div class="tags"><p>Créés pour <b>Beit Halochem France</b></p><div class="chips"><span class="chip">Posts</span><span class="chip">Vidéos sous-titrées</span><span class="chip">Visuels</span></div></div>
+</div></section>
+
+<section id="evenements" class="dark"><div class="wrap split">
+ <div class="reveal">
+  <p class="k">Paiement & dons</p>
+  <h2>Billetterie, paiement et parcours de don</h2>
+  <div class="rows">
+   <div class="row"><div><b>Parcours de don optimisé</b><p>Formules, reçu fiscal, coût réel</p></div><span class="num">1 200 €</span></div>
+   <div class="row"><div><b>Billetterie en ligne</b><p>Formules, early bird, parrainage</p></div><span class="num">1 200 €</span></div>
+   <div class="row"><div><b>Système de paiement</b><p>Paiement sécurisé et suivi en direct</p></div><span class="num">900 €</span></div>
+  </div>
+  <p class="packbar">Pack complet : 2 500 € au lieu de 3 300 €</p>
+ </div>
+ <div class="shot reveal"><img src="img/don.jpg" alt="Parcours de don « Votre place est un don » : formules, coût réel après réduction d’impôt" loading="lazy"></div>
+</div></section>
+
+<section class="grad gala"><div class="wrap split">
+ <div class="reveal">
+  <p class="k">Soirée à Paris</p>
+  <h2>Votre soirée de gala, clé en main</h2>
+  <p class="big">5 000 €</p>
+  <p class="lead" style="color:#e3edff">Objectif : une soirée rentabilisée par la vente des billets avant même le début de l’événement.</p>
+ </div>
+ <div class="feat reveal">
+  <div class="f"><svg width="24" height="24"><use href="#home"/></svg><h3>Lieu</h3><p>Recherche et réservation de la salle</p></div>
+  <div class="f"><svg width="24" height="24"><use href="#thumb"/></svg><h3>Traiteur</h3><p>Sélection et coordination du traiteur</p></div>
+  <div class="f"><svg width="24" height="24"><use href="#play"/></svg><h3>Musique live</h3><p>Artistes et ambiance musicale</p></div>
+  <div class="f"><svg width="24" height="24"><use href="#star"/></svg><h3>Animations</h3><p>Au choix, selon votre public</p></div>
+  <div class="f"><svg width="24" height="24"><use href="#bars"/></svg><h3>Compteur de dons</h3><p>Compteur interactif en direct</p></div>
+  <div class="f"><svg width="24" height="24"><use href="#badge"/></svg><h3>Vente aux enchères</h3><p>Recherche d’artistes donateurs d’œuvres</p></div>
+ </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <div class="reveal"><p class="k">Landing page événement · dès 1 900 €</p>
+ <h2>Vente aux enchères au profit de nos héros</h2></div>
+ <div class="ev">
+  <article class="evc reveal"><div class="im"><img src="img/encheres-1.jpg" alt="Page d’accueil de la vente aux enchères" loading="lazy"></div><div class="t"><h3>Page d’accueil</h3><p>24 œuvres, 15 artistes, objectif de 100 000 €</p></div></article>
+  <article class="evc reveal"><div class="im"><img src="img/encheres-2.jpg" alt="Catalogue des œuvres et de leurs artistes" loading="lazy"></div><div class="t"><h3>Catalogue des œuvres</h3><p>Enchères en ligne, dernière offre affichée</p></div></article>
+  <article class="evc reveal"><div class="im"><img src="img/encheres-3.jpg" alt="Parcours de don avec formules de places" loading="lazy"></div><div class="t"><h3>Parcours de don</h3><p>Formules de places, coût réel après réduction</p></div></article>
+ </div>
+</div></section>
+
+<section id="crm"><div class="wrap split">
+ <div class="reveal">
+  <p class="k">CRM & newsletters</p>
+  <h2>Gardez le lien avec vos contacts</h2>
+  <p class="lead">Un carnet d’adresses intelligent, et des lettres d’information envoyées automatiquement.</p>
+ </div>
+ <article class="card reveal"><div class="ico"><svg width="26" height="26"><use href="#db"/></svg></div><h3>CRM & newsletters</h3>
+  <ul><li><svg width="18" height="18"><use href="#check"/></svg><div><b>Un fichier de contacts bien rangé</b><span>Donateurs, clients, adhérents : tout est au même endroit.</span></div></li>
+  <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Newsletters</b><span>Je rédige et j’envoie vos lettres régulières.</span></div></li>
+  <li><svg width="18" height="18"><use href="#check"/></svg><div><b>Des résultats lisibles</b><span>Qui a ouvert, qui a cliqué, qui a donné.</span></div></li></ul>
+  <p class="price">À partir de 700 €</p></article>
+</div></section>
+
+<section id="tarifs" style="padding-top:20px"><div class="wrap">
+ <div class="reveal"><p class="k">Mes tarifs</p><h2>Des prix clairs, service par service</h2></div>
+
+ <div class="tgroup reveal"><h3>Moderniser l’existant</h3><p>On améliore ce que vous avez déjà.</p>
+  <div class="tg c2">
+   <div class="tc"><h4>Création de logo</h4><div class="num">400 €</div><ul><li>Logo unique et mémorable</li><li>Fichiers pour tous supports</li></ul></div>
+   <div class="tc ink"><h4>Modernisation du site</h4><div class="num">5 000 €</div><small>Durée : 1 mois</small><ul><li>Vous gardez votre ou vos développeurs</li><li>Recommandations générales</li><li>Réécriture des textes</li><li>Création de visuels</li><li>Modernisation du logo</li></ul></div>
+  </div></div>
+
+ <div class="tgroup reveal"><h3>Créer un site de A à Z</h3><p>On repart de zéro : un site complet en 3 mois.</p>
+  <div class="tg c3">
+   <div class="tc"><h4>Site vitrine</h4><div class="num">10 000 €</div><ul><li>Présentez votre activité</li><li>Design sur-mesure</li></ul></div>
+   <div class="tc blue"><h4>Site e-commerce</h4><div class="num">10 000 €</div><small>si les photos des produits sont fournies</small><ul><li>À partir de 20 000 € si les photos sont à faire</li></ul></div>
+   <div class="tc"><h4>Site associatif</h4><div class="num">15 000 €</div><ul><li>Dons en ligne intégrés</li><li>Présentation de vos missions</li></ul></div>
+  </div></div>
+
+ <div class="tgroup reveal"><h3>Community management</h3><p>On se rend visible sur les réseaux sociaux !</p>
+  <div class="tg c4">
+   <div class="tc"><h4>Mission d’1 mois</h4><div class="num">2 000 €</div><ul><li>10 posts</li><li>+ 500 followers garantis</li></ul></div>
+   <div class="tc"><h4>Mission de 3 mois</h4><div class="num">4 500 €</div><ul><li>30 posts</li><li>+ 1 500 followers garantis</li></ul></div>
+   <div class="tc"><h4>Mission de 6 mois</h4><div class="num">8 000 €</div><ul><li>60 posts</li><li>+ 3 000 followers garantis</li></ul></div>
+   <div class="tc ink"><h4>Mission d’1 an</h4><div class="num">14 000 €</div><ul><li>120 posts</li><li>+ 6 000 followers garantis</li></ul></div>
+  </div></div>
+
+ <div class="tgroup reveal"><h3>Dons, événements et plus</h3><p>Et pour aller plus loin.</p>
+  <div class="tg c3">
+   <div class="tc"><h4>Paiement, billetterie et dons</h4><p class="from">à partir de</p><div class="num">900 €</div></div>
+   <div class="tc"><h4>Landing page événement</h4><p class="from">à partir de</p><div class="num">1 900 €</div></div>
+   <div class="tc"><h4>CRM et newsletters</h4><p class="from">à partir de</p><div class="num">700 €</div></div>
+   <div class="tc"><h4>Réseau d’influenceurs</h4><p class="from">à partir de</p><div class="num">1 200 €</div><small>par campagne</small></div>
+   <div class="tc blue"><h4>Soirée de gala à Paris</h4><div class="num">5 000 €</div><small>clé en main</small></div>
+   <div class="tc ink"><h4>Sur-mesure</h4><div class="num">Devis</div><small>gratuit et adapté à votre budget</small></div>
+  </div></div>
+</div></section>
+
+<section class="grad"><div class="wrap">
+ <div class="reveal"><p class="k">Offre combinée</p><h2>Pack soirée clé en main</h2></div>
+ <div class="pack">
+  <div class="reveal"><table>
+   <tr><th>Prestation</th><th>Tarif</th></tr>
+   <tr><td>Événement à Paris</td><td>5 000 €</td></tr>
+   <tr><td>Landing page événement</td><td>1 900 €</td></tr>
+   <tr><td>Billetterie, dons et paiement</td><td>2 500 €</td></tr>
+   <tr><td>Total séparé</td><td>9 400 €</td></tr>
+  </table></div>
+  <div class="pbox reveal"><p class="k">Prix du pack</p><s>9 400 €</s><div class="num">8 000 €</div><span class="save">Économie de 1 400 €</span><p>Un seul interlocuteur, de la création de la page jusqu’à la soirée.</p></div>
+ </div>
+</div></section>
+
+<section id="realisations" class="dark"><div class="wrap">
+ <div class="reveal"><p class="k">Mes réalisations</p><h2>Ils m’ont fait confiance</h2></div>
+
+ <article class="case">
+  <div class="reveal">
+   <div class="ch"><img src="img/logo-beit-halochem.png" alt="Logo Beit Halochem France"><h3>Beit Halochem France</h3></div>
+   <p class="desc">Filiale française de l’association qui offre des soins, du sport et un soutien psychologique aux combattants blessés en Israël et à leurs familles.</p>
+   <p class="goal">Objectif : passer de 500 K€ à 1 M€ de dons en 12 mois</p>
+   <div class="mis"><p class="k">Missions</p><ul><li><svg width="18" height="18"><use href="#check"/></svg>Création d’un nouveau site</li><li><svg width="18" height="18"><use href="#check"/></svg>Community management</li></ul></div>
+   <div class="links"><a href="https://www.beit-halochem.fr" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#globe"/></svg>www.beit-halochem.fr</a><a href="https://www.instagram.com/beit_halochem_france/" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#insta"/></svg>@beit_halochem_france</a></div>
+  </div>
+  <div class="shots reveal"><img src="img/site-beit-halochem.jpg" alt="Site de Beit Halochem France" loading="lazy"><img src="img/insta-beit-halochem.jpg" alt="Instagram de Beit Halochem France" loading="lazy"></div>
+ </article>
+
+ <article class="case">
+  <div class="reveal">
+   <div class="ch"><img src="img/logo-cim.png" alt="Logo de la Communauté Israélite de Metz"><h3>Communauté Israélite de Metz</h3></div>
+   <p class="desc">Elle accompagne les juifs de Metz au quotidien : synagogues, éducation et vie juive en Moselle. Création du programme Moselle Tov sur 2 ans.</p>
+   <p class="goal">Objectif : rajeunir l’image et attirer des familles juives à Metz</p>
+   <div class="mis"><p class="k">Missions</p><ul><li><svg width="18" height="18"><use href="#check"/></svg>Création d’un nouveau site</li><li><svg width="18" height="18"><use href="#check"/></svg>Community management</li><li><svg width="18" height="18"><use href="#check"/></svg>Logos CIM et Consistoire de Moselle</li></ul></div>
+   <div class="links"><a href="https://www.communauteisraelitemetz.fr" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#globe"/></svg>www.communauteisraelitemetz.fr</a><a href="https://www.instagram.com/communauteisraelitedemetz/" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#insta"/></svg>@communauteisraelitedemetz</a></div>
+  </div>
+  <div class="shots reveal"><img src="img/site-cim.jpg" alt="Site de la Communauté Israélite de Metz" loading="lazy"><img src="img/insta-cim.jpg" alt="Instagram de la Communauté Israélite de Metz" loading="lazy"></div>
+ </article>
+
+ <article class="case">
+  <div class="reveal">
+   <div class="ch"><img src="img/logo-lehaim.png" alt="Logo Lehaïm Store"><h3>Lehaïm Store</h3></div>
+   <p class="desc">La boutique du Haï : vêtements et accessoires pleins de sens, de style et de lumière. 100 % du digital réalisé.</p>
+   <p class="goal">Objectif : tripler le chiffre d’affaires en ligne et faire connaître la marque</p>
+   <div class="mis"><p class="k">Missions</p><ul><li><svg width="18" height="18"><use href="#check"/></svg>Création du site</li><li><svg width="18" height="18"><use href="#check"/></svg>Community management</li><li><svg width="18" height="18"><use href="#check"/></svg>Création du logo</li></ul></div>
+   <div class="links"><a href="https://lehaimstore.com" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#globe"/></svg>lehaimstore.com</a><a href="https://www.instagram.com/lehaim_store/" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#insta"/></svg>@lehaim_store</a></div>
+  </div>
+  <div class="shots reveal"><img src="img/site-lehaim.jpg" alt="Site de Lehaïm Store" loading="lazy"><img src="img/insta-lehaim.jpg" alt="Instagram de Lehaïm Store" loading="lazy"></div>
+ </article>
+
+ <article class="case">
+  <div class="reveal">
+   <div class="ch"><img src="img/logo-sarah-halimi.png" alt="Logo Justice pour Sarah Halimi"><h3>Justice pour Sarah Halimi</h3></div>
+   <p class="desc">Association pour rouvrir le procès de Sarah Halimi.</p>
+   <p class="goal">Objectif : collecter des fonds pour rouvrir le procès</p>
+   <div class="mis"><p class="k">Missions</p><ul><li><svg width="18" height="18"><use href="#check"/></svg>Création d’une cagnotte</li><li><svg width="18" height="18"><use href="#check"/></svg>Community management</li><li><svg width="18" height="18"><use href="#check"/></svg>Tournage et montage d’une vidéo avec le parrain, Enrico Macias</li><li><svg width="18" height="18"><use href="#check"/></svg>Création du logo</li></ul></div>
+   <div class="links"><a href="https://allodons.fr" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#globe"/></svg>allodons.fr</a><span><svg width="18" height="18"><use href="#chat"/></svg>Cagnotte en ligne</span></div>
+  </div>
+  <div class="shots one reveal"><img src="img/cagnotte-sarah-halimi.jpg" alt="Cagnotte en ligne Justice pour Sarah Halimi" loading="lazy"></div>
+ </article>
+</div></section>
+
+<section id="contact" class="dark contact"><div class="wrap reveal">
+ <p class="k">Contact</p>
+ <h2>Parlons de votre <span>projet</span></h2>
+ <p class="lead">Un échange de 30 minutes pour cadrer vos besoins et vous proposer un devis sur-mesure.</p>
+ <div class="cbtn">
+  <a href="tel:+33687143925"><svg width="22" height="22"><use href="#phone"/></svg>+33 6 87 14 39 25</a>
+  <a href="mailto:gary.cohen92@gmail.com?subject=Mon%20projet"><svg width="22" height="22"><use href="#mail"/></svg>gary.cohen92@gmail.com</a>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><img src="img/logo.png" alt="Cohen Consulting"><p>© <span id="y">2026</span> Cohen Consulting · Gary Cohen</p></div></footer>
+
+<script>
+const h=document.getElementById('top'),b=h.querySelector('.burger');
+const onS=()=>h.classList.toggle('on',scrollY>20);onS();addEventListener('scroll',onS,{passive:true});
+b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+h.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{h.classList.remove('open');b.setAttribute('aria-expanded',false)}));
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
