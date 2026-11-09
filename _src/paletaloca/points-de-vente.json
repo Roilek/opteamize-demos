@@ -1,0 +1,817 @@
+[
+ {
+  "nom": "Audace",
+  "adresse": "Rue des Maréchaux 14, 2502 Bienne",
+  "canton": "BE"
+ },
+ {
+  "nom": "Ferme La Libellule",
+  "adresse": "Rte de Sonceboz 15, 2604 La Heutte",
+  "canton": "BE"
+ },
+ {
+  "nom": "Kursaal Bern AG",
+  "adresse": "Kornhausstrasse 3, 3013 Bern",
+  "canton": "BE"
+ },
+ {
+  "nom": "Hellblau Concepts GmbH",
+  "adresse": "Roger Greiner, Rheinfelderstrasse 21, 4058 Basel",
+  "canton": "BS"
+ },
+ {
+  "nom": "Mohramar",
+  "adresse": "Uferstrasse 40, 4057 Basel",
+  "canton": "BS"
+ },
+ {
+  "nom": "Chalet des Gruyères SA",
+  "adresse": "Rue du Bourg 53, 1663 Gruyères",
+  "canton": "FR"
+ },
+ {
+  "nom": "Hotel de ville de bulle",
+  "adresse": "Grand-Rue 7, 1630 Bulle",
+  "canton": "FR"
+ },
+ {
+  "nom": "La Petite Épicerie Estavayer",
+  "adresse": "La Petite Épicerie Estavayer - Portes du Lac",
+  "canton": "FR"
+ },
+ {
+  "nom": "Micro-ferme Racine Carrée",
+  "adresse": "Rte de Corserey 61, 1746 Prez-vers-Noréaz",
+  "canton": "FR"
+ },
+ {
+  "nom": "Prosana Bio",
+  "adresse": "Rue Hans Geiler 2, Fribourg, Switzerland 1700",
+  "canton": "FR"
+ },
+ {
+  "nom": "AMODDOU SUISSE",
+  "adresse": "Rue de Montbrillant 36, 1101 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Association Animons les Voies de Saint-Jean",
+  "adresse": "Avenue des Tilleuls 3, 1203 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Association Jazz sur la Plage",
+  "adresse": "Jazz sur la plage c/o Darren Mason Ruelle des Galeries 9, 1248 Hermance",
+  "canton": "GE"
+ },
+ {
+  "nom": "Association théâtre en campagne",
+  "adresse": "Salle communale Chemin des Cordonnieres 7 1243 Presinge",
+  "canton": "GE"
+ },
+ {
+  "nom": "Auberge de Presinge",
+  "adresse": "Rte de Presinge 121, 1243 Presinge",
+  "canton": "GE"
+ },
+ {
+  "nom": "Bains des Paquis",
+  "adresse": "Quai du Mont-Blanc 30, 1201 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Buvette Scène Ella Fitzgerald",
+  "adresse": "Av. Alice-et-William-Favre 19, 1207 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Buvette À la Pointe",
+  "adresse": "𝖲𝖾𝗇𝗍𝗂𝖾𝗋𝗌 𝖽𝖾𝗌 𝖲𝖺𝗎𝗅𝖾𝗌 𝟤𝟩, 𝖦𝖾𝗇𝖾̀𝗏𝖾",
+  "canton": "GE"
+ },
+ {
+  "nom": "Clinique Les Hauts d'Anières",
+  "adresse": "Chem. des Courbes 9, 1247 Anières",
+  "canton": "GE"
+ },
+ {
+  "nom": "Communauté Juive Libérale de Genève",
+  "adresse": "Chem. Ella-Maillart 2, 1208 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Kiss The ground Genève",
+  "adresse": "Rue de Carouge 76, 1205 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "La Barje - Jardin des Nations",
+  "adresse": "Prom. des Lavandières, 1204 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "La Barje - La Lavandière",
+  "adresse": "Prom. des Lavandières, 1204 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "La chaloupe à vapeur",
+  "adresse": "Rue de Lausanne 126 1202 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Le Local - Genève",
+  "adresse": "Lancy-Bachet, 1212 Lancy",
+  "canton": "GE"
+ },
+ {
+  "nom": "Le Nid",
+  "adresse": "Chemin du 23 août 5, 1205 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Maison Paillasse Carl Vogt",
+  "adresse": "Bd Carl-Vogt 92, 1205 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Maison Rousseau et Littérature",
+  "adresse": "Grand-Rue 40, 1204 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Nonna Mary SA",
+  "adresse": "Rue des Eaux-Vives 8, 1207 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Prime and Co",
+  "adresse": "Rue Hans-Wilsdorf 4-6, Geneva, Switzerland 1227",
+  "canton": "GE"
+ },
+ {
+  "nom": "Restaurant Le Reposoir",
+  "adresse": "Rte de Lausanne 222, 1292 Pregny-Chambésy",
+  "canton": "GE"
+ },
+ {
+  "nom": "SANDO SPOON",
+  "adresse": "Spoon Food Hall Rue de la Confédération 8 - 1204 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "SANDO TERRASSIERE",
+  "adresse": "Rue de la Terrassière 5, 1207 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "SAOKO SPOON",
+  "adresse": "Spoon Food Hall, Rue de la Confédération 8, 1204 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Terrasse Le Paradis",
+  "adresse": "Quai Turrettini, 1201 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Théâtre de l’Orangerie",
+  "adresse": "Quai Gustave-Ador 66B, 1207 Genève",
+  "canton": "GE"
+ },
+ {
+  "nom": "Tropical Corner",
+  "adresse": "Quai de Cologny 5 - 9, 1223 Cologny",
+  "canton": "GE"
+ },
+ {
+  "nom": "Domaine du Roselet",
+  "adresse": "",
+  "canton": "JU"
+ },
+ {
+  "nom": "Brüh - Coffee Roasting Company",
+  "adresse": "",
+  "canton": "LU"
+ },
+ {
+  "nom": "Bière Shop Mag. Sàrl",
+  "adresse": "Rue Fritz-Courvoisier 1 2300 La Chaux-de-Fonds",
+  "canton": "NE"
+ },
+ {
+  "nom": "Coopérative des Halles",
+  "adresse": "Pl. des Halles 13, 2000 Neuchâtel",
+  "canton": "NE"
+ },
+ {
+  "nom": "Dolce Pasticcio",
+  "adresse": "Rue Oscar-Huguenin 25, 2017 Boudry",
+  "canton": "NE"
+ },
+ {
+  "nom": "Kiss the ground La chaux-de-fonds",
+  "adresse": "Pl. du Marché 4, 2300 La Chaux-de-Fonds",
+  "canton": "NE"
+ },
+ {
+  "nom": "La Pinte de La Golée",
+  "adresse": "Grand-Rue 36, 2012 Milvignes",
+  "canton": "NE"
+ },
+ {
+  "nom": "La plage de Boudry",
+  "adresse": "Rte du Lac 20, 2017 Boudry",
+  "canton": "NE"
+ },
+ {
+  "nom": "Le Biergarten",
+  "adresse": "Jardin Anglais, 2000 Neuchâtel",
+  "canton": "NE"
+ },
+ {
+  "nom": "Musée d'Histoire Naturelle de Neuchâtel",
+  "adresse": "Rue des Terreaux 14, 2000 Neuchâtel",
+  "canton": "NE"
+ },
+ {
+  "nom": "American Market Nyon",
+  "adresse": "Rue Juste Olivier 8, 1260 Nyon",
+  "canton": "VD"
+ },
+ {
+  "nom": "Andréfleurs Assens SA",
+  "adresse": "Rte d'Yverdon 4, 1042 Assens",
+  "canton": "VD"
+ },
+ {
+  "nom": "Arthenia shop",
+  "adresse": "Rue Pré du Marché 11-13 1004 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Association de l'Arboretum",
+  "adresse": "Chem. de Plan 92, 1170 Aubonne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Association La Crique",
+  "adresse": "Place Louis-Soutter, 1110 Morges",
+  "canton": "VD"
+ },
+ {
+  "nom": "Association La Guinguette",
+  "adresse": "LA GUINGUETTE FMR PARC DE LA GARE 1040 – ECHALLENS",
+  "canton": "VD"
+ },
+ {
+  "nom": "Au Tremplin",
+  "adresse": "Rte d'Yverdon 2, 1028 Préverenges",
+  "canton": "VD"
+ },
+ {
+  "nom": "Aula de Béthusy",
+  "adresse": "Av. de Béthusy 7, 1005 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Aux Anciens",
+  "adresse": "Route de Combremont-le-grand 4, 1536 Combremont-le-petit",
+  "canton": "VD"
+ },
+ {
+  "nom": "Bar les Copains d'abord",
+  "adresse": "Rte d'Ouchy 7, 1095 Lutry",
+  "canton": "VD"
+ },
+ {
+  "nom": "Boulangerie Lhéritier",
+  "adresse": "Rte de Lausanne 3, 1032 Romanel-sur-Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Buvette du Port - Coppet",
+  "adresse": "Place des Ormes, 1296 Coppet",
+  "canton": "VD"
+ },
+ {
+  "nom": "Buvette FC Champagne Sport",
+  "adresse": "",
+  "canton": "VD"
+ },
+ {
+  "nom": "Buvette Les Rocailles",
+  "adresse": "Chem. des Bernodes, 1296 Coppet",
+  "canton": "VD"
+ },
+ {
+  "nom": "Camping des Cases",
+  "adresse": "Chem. des Cases 2, 1072 Forel (Lavaux)",
+  "canton": "VD"
+ },
+ {
+  "nom": "Centre Sportif de Founex",
+  "adresse": "Rte de Chataigneriaz 17, 1297 Founex",
+  "canton": "VD"
+ },
+ {
+  "nom": "Châtaigneraie International School",
+  "adresse": "Chem. de la Ferme 2, 1297 Founex",
+  "canton": "VD"
+ },
+ {
+  "nom": "CIFER",
+  "adresse": "Chem. de l'Islettaz 9, 1305 Penthalaz",
+  "canton": "VD"
+ },
+ {
+  "nom": "Cinéma Casino SA",
+  "adresse": "Rte de Morges 3, 1304 Cossonay",
+  "canton": "VD"
+ },
+ {
+  "nom": "Cinéma CityClub",
+  "adresse": "1009, Av. de Lavaux 36, 1009 Pully",
+  "canton": "VD"
+ },
+ {
+  "nom": "Cinéma Rex - AUBONNE",
+  "adresse": "Grande-Rue 25, 1170 Aubonne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Cinéma Rex - cossonay",
+  "adresse": "Rte de Morges 3, 1304 Cossonay",
+  "canton": "VD"
+ },
+ {
+  "nom": "Commune de Chavannes-des-Bois",
+  "adresse": "",
+  "canton": "VD"
+ },
+ {
+  "nom": "Concept Créatif",
+  "adresse": "Rte d'Yverdon 9, 1033 Cheseaux-sur-Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Côté Potager",
+  "adresse": "Rue d'Italie 59, 1800 Vevey",
+  "canton": "VD"
+ },
+ {
+  "nom": "Domaine Challandes",
+  "adresse": "Rue du Casino 3, 1462 Yvonand",
+  "canton": "VD"
+ },
+ {
+  "nom": "Domaine de La Pierre Latine",
+  "adresse": "Rue des Rennauds 2, 1853 Yvorne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Domaine des Loveresses",
+  "adresse": "Rte de l'Etraz 1, 1169 Yens",
+  "canton": "VD"
+ },
+ {
+  "nom": "Emotion Wines Sàrl",
+  "adresse": "Pl. d'Armes 12, 1096 CP185",
+  "canton": "VD"
+ },
+ {
+  "nom": "En Vogue Vevey",
+  "adresse": "Quai Perdonnet 1, 1800 Vevey",
+  "canton": "VD"
+ },
+ {
+  "nom": "Eren Festival",
+  "adresse": "Plage du Chauchy, 1162 Saint-Prex",
+  "canton": "VD"
+ },
+ {
+  "nom": "Ferme de Rovéréaz Sàrl",
+  "adresse": "Route d'Oron 127, 1010 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Ferme Jaggi Sàrl",
+  "adresse": "Rue du château 10, Coinsins",
+  "canton": "VD"
+ },
+ {
+  "nom": "Fondation de Verdeil",
+  "adresse": "Av. du Grey 38 A 1004 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Fooby",
+  "adresse": "Rue des Terreaux 2, 1003 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Hôpital de Lavaux",
+  "adresse": "Chem. des Colombaires 31, 1096 Cully",
+  "canton": "VD"
+ },
+ {
+  "nom": "Kafé des Filles",
+  "adresse": "Rue du Jura 4, 1196 Gland",
+  "canton": "VD"
+ },
+ {
+  "nom": "Kiss The ground Lausanne",
+  "adresse": "Bd de Grancy 8, 1006 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Kiss The Ground Morges",
+  "adresse": "Rue de la Gare 30, 1110 Morges",
+  "canton": "VD"
+ },
+ {
+  "nom": "Kiss The ground Nyon",
+  "adresse": "Rue de la Morâche 17/19, 1260 Nyon",
+  "canton": "VD"
+ },
+ {
+  "nom": "Kiss The Ground Vevey",
+  "adresse": "Rue de Lausanne 10, 1800 Vevey",
+  "canton": "VD"
+ },
+ {
+  "nom": "Kiss the ground Yverdon",
+  "adresse": "Rue du Lac, 1400 Yverdon-les-Bains",
+  "canton": "VD"
+ },
+ {
+  "nom": "L'Epicerie Prangins",
+  "adresse": "La Place 2, 1197 Prangins",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Fabrique",
+  "adresse": "Chem. de Praz 2, 1424 Champagne",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Ferme 1806",
+  "adresse": "Chem. de la Denévaz 7, 1806 Saint-Légier-La Chiésaz",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Jetée Bar Lounge",
+  "adresse": "Rue de Rive, Place de la grande Jetée 3, 1260 Nyon",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Petite Epicerie - Chavornay",
+  "adresse": "Rue de l'Industrie 7, 1373 Chavornay",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Petite Epicerie - Etoy",
+  "adresse": "Rte de Pallatex, 1163 Etoy",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Petite Epicerie Rances",
+  "adresse": "Sur la Place, 1439 Rances",
+  "canton": "VD"
+ },
+ {
+  "nom": "La petite épicerie Corseaux",
+  "adresse": "Chem. de Châtonneyre, 1802 Corseaux",
+  "canton": "VD"
+ },
+ {
+  "nom": "La petite épicerie Gland",
+  "adresse": "Route de Suisse 55 1196 Gland",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Petite Épicerie L'Abergement",
+  "adresse": "En, Cramelet, 1355 L'Abergement",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Rincette",
+  "adresse": "Pyramides de Vidy, Espl. des Cantons, 1007 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Ruche éco",
+  "adresse": "Allée des Prés du Record 1, 1040 Échallens",
+  "canton": "VD"
+ },
+ {
+  "nom": "La Terrasse Bleue",
+  "adresse": "Quai des Alpes, 1260 Nyon",
+  "canton": "VD"
+ },
+ {
+  "nom": "Le bar des amis",
+  "adresse": "Vevey",
+  "canton": "VD"
+ },
+ {
+  "nom": "Le café du port",
+  "adresse": "Yvonnand",
+  "canton": "VD"
+ },
+ {
+  "nom": "Le Carré",
+  "adresse": "Rue du Lac 45, 1800 Vevey",
+  "canton": "VD"
+ },
+ {
+  "nom": "Le Local - Nyon",
+  "adresse": "Chemin du Midi 8, 1260 Nyon",
+  "canton": "VD"
+ },
+ {
+  "nom": "Le MagaZ",
+  "adresse": "Rte d'Yverdon 14, 1373 Chavornay",
+  "canton": "VD"
+ },
+ {
+  "nom": "Le Minimum",
+  "adresse": "Jetée de la Compagnie 5, 1007 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Le Petit Sécheron",
+  "adresse": "Chem. du Sécheron 5, 1132 Lully",
+  "canton": "VD"
+ },
+ {
+  "nom": "Les Bains Payes",
+  "adresse": "Quai Ernest-Ansermet 10, 1800 Vevey",
+  "canton": "VD"
+ },
+ {
+  "nom": "MagBio",
+  "adresse": "Route de Neuchâtel 2 1032 Romanel-sur-Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Marché Ô Naturelles",
+  "adresse": "Rte de Lausanne 8, 1410 Saint-Cierges",
+  "canton": "VD"
+ },
+ {
+  "nom": "Mary d’la plage",
+  "adresse": "Yvonand",
+  "canton": "VD"
+ },
+ {
+  "nom": "Montreux Jazz Café EPFL",
+  "adresse": "Artlab EPFL, Pl. Cosandey, 1015 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Pronatura - Champ Pittet",
+  "adresse": "Chem. de la Cariçaie 1, 1400 Cheseaux-Noréaz",
+  "canton": "VD"
+ },
+ {
+  "nom": "Pâtisserie-Boulangerie Marius",
+  "adresse": "Rte de la Scie 1, 1271 Givrins",
+  "canton": "VD"
+ },
+ {
+  "nom": "Restaurant Les Abériaux",
+  "adresse": "Rte de Promenthoux 6, 1197 Prangins",
+  "canton": "VD"
+ },
+ {
+  "nom": "Satellite EPFL",
+  "adresse": "Av. Piccard, 1015 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Saveurs en vrac.ch Sàrl",
+  "adresse": "Rue Pré-du-Marché 6, 1004 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "saveursdobrasil",
+  "adresse": "Avenue d'Échallens 41, Lausanne, Switzerland 1004",
+  "canton": "VD"
+ },
+ {
+  "nom": "Sovet petits animaux SA",
+  "adresse": "Chem. de Champ-Vionnet 8, 1304 Cossonay",
+  "canton": "VD"
+ },
+ {
+  "nom": "The Jump Spot - Trampoline Park",
+  "adresse": "Rue de Genève 103, 1004 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Théâtre Kléber-Méleau",
+  "adresse": "Chem. de l'Usine à gaz 9, 1020 Renens",
+  "canton": "VD"
+ },
+ {
+  "nom": "Tibits Lausanne",
+  "adresse": "Pl. de la Gare 11, 1003 Lausanne",
+  "canton": "VD"
+ },
+ {
+  "nom": "Y - Plage",
+  "adresse": "Chemin des Grèves Clendy 20 1400 Yverdon-les-Bains",
+  "canton": "VD"
+ },
+ {
+  "nom": "Épicerie du Prieuré",
+  "adresse": "Grand'Rue 9, 1009 Pully",
+  "canton": "VD"
+ },
+ {
+  "nom": "Épicerie Tournesol",
+  "adresse": "Grand-Rue 31, 1180 Rolle",
+  "canton": "VD"
+ },
+ {
+  "nom": "Biofruits",
+  "adresse": "Route du Rhône 12, 1963 Vétroz\nAv. des Vergers 70, 1963 Vétroz",
+  "canton": "VS"
+ },
+ {
+  "nom": "Buvette l'Entre2",
+  "adresse": "Place Maurice-Zermatten, Rue des Châteaux 53, 1950 Sion",
+  "canton": "VS"
+ },
+ {
+  "nom": "Café de Valère",
+  "adresse": "Basilique de Valèr Rue des Châteaux 1950 Sion",
+  "canton": "VS"
+ },
+ {
+  "nom": "Crans Montana Beach Club",
+  "adresse": "Rte Touristique 21, 3963 Crans-Montana",
+  "canton": "VS"
+ },
+ {
+  "nom": "Ferme Au Gré des Saisons",
+  "adresse": "Route du moulin 17 3977 Granges Valais, Suisse",
+  "canton": "VS"
+ },
+ {
+  "nom": "Hôtel les Chamois",
+  "adresse": "Rue Medran 9, 1936 Verbier",
+  "canton": "VS"
+ },
+ {
+  "nom": "Kiss The Ground Martigny",
+  "adresse": "Av. de la Gare 10, 1920 Martigny",
+  "canton": "VS"
+ },
+ {
+  "nom": "La Marmotte",
+  "adresse": "Les Planards  -  1936 Verbier",
+  "canton": "VS"
+ },
+ {
+  "nom": "La Petite Epicerie Chandolin",
+  "adresse": "Rue de Chandolin 50, 1965 Savièse",
+  "canton": "VS"
+ },
+ {
+  "nom": "Le bateau",
+  "adresse": "Martigny",
+  "canton": "VS"
+ },
+ {
+  "nom": "Le Monument",
+  "adresse": "Pl. du Village 3, 1978 Lens",
+  "canton": "VS"
+ },
+ {
+  "nom": "Levitation (La Buvette)",
+  "adresse": "RUE DU GRAND-VERGER 11, 1920 MARTIGNY",
+  "canton": "VS"
+ },
+ {
+  "nom": "Look Café",
+  "adresse": "Rue du Léman 19 1920 Martigny Suisse",
+  "canton": "VS"
+ },
+ {
+  "nom": "Salaisons d’Anniviers SA",
+  "adresse": "Rte des Landoux 35, 3961 Vissoie",
+  "canton": "VS"
+ },
+ {
+  "nom": "Whitefrontiere Brewery",
+  "adresse": "Rue du Levant 99, 1920 Martigny",
+  "canton": "VS"
+ },
+ {
+  "nom": "Badeplatz Ludretikon",
+  "adresse": "Seestrasse 160 8800 Thalwil",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Badi Utoquai",
+  "adresse": "Utoquai 50 8008 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Badi Wollishofen",
+  "adresse": "Seestrasse 451 8038 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Bridge",
+  "adresse": "Europaallee 20, 8004 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Campingplatz Fischer's Fritz",
+  "adresse": "Fischer’s Fritz Seestrasse 559 8038 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Clube Social Summergarte",
+  "adresse": "Clube Social Gerhardstrasse 3 8003 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Genossenschaft Zwibol",
+  "adresse": "Seestrasse 105 Eingang Friedbergstrasse 8820 Wädenswil",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Goldfish-Essbar",
+  "adresse": "Alte Landstrasse 112 8800 Thalwil",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Höngger Rüümli",
+  "adresse": "Kappenbühlstrasse 72, 8049 Zürich, Schweiz",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Le Calvados",
+  "adresse": "Am Idaplatz 4, 8003 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Les Trois Champignons",
+  "adresse": "Mutschellenstrasse 18 8002 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Milchbar",
+  "adresse": "Kappelergasse 16 8001 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Mönchhof am See",
+  "adresse": "Mönchhof am See Seestrasse 30 8802 Kilchberg",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Otro Bar",
+  "adresse": "ZWINGLISTRASSE 22, 8004 ZÜRICH",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Park Platz Letten",
+  "adresse": "Wasserwerkstrasse 101 8037 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Polo Park AG",
+  "adresse": "Rietstrasse 12 8472 Seuzach Schweiz",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Pumpstation Gastro GmbH",
+  "adresse": "",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Restaurant Eau",
+  "adresse": "Edelweissstrasse 5 8048 Zürich",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Seebadi Zollikon",
+  "adresse": "Seestrasse, 8702 Zollikon",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Sträme Küssnacht",
+  "adresse": "Seestrasse 246, 8700 Küsnacht",
+  "canton": "ZH"
+ },
+ {
+  "nom": "Tonttu GmbH",
+  "adresse": "Mythenquai 9 / beim Hafen Enge 8002 Zürich",
+  "canton": "ZH"
+ }
+]
