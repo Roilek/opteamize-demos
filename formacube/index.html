@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FormaCube · Fitness cognitif : entraînez votre cerveau · Lausanne</title>
+<meta name="description" content="FormaCube, méthode ludique de formation et de coaching avec des cubes en huit couleurs. Ateliers sur mesure pour entreprises, écoles et particuliers. 021 793 14 30.">
+<link rel="icon" href="img/icone.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--bg-2:#f4f6f9;--ink:#152033;--muted:#5b6678;--line:#e3e8ef;--blue:#0f62b4;--vert:#7ac143;--jaune:#ffd21f;--orange:#f7801e;--rouge:#e02b26;--foret:#08704a;--noir:#1c1c1e;--wrap:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Outfit,system-ui,sans-serif;font-weight:300;font-size:18px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(2rem,4vw,3.1rem);margin:6px 0 18px}
+h3{font-size:1.25rem;margin-bottom:8px;font-weight:700}
+.wrap{width:min(var(--wrap),100% - 40px);margin:0 auto}
+.label{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);font-weight:700}
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;background:var(--blue);color:#fff;font:500 1rem Outfit,system-ui,sans-serif;text-decoration:none;border:2px solid var(--blue);cursor:pointer}
+.btn:hover{background:#0b4c8d;border-color:#0b4c8d}
+.btn.ghost{background:#fff;color:var(--blue)}
+.btn.ghost:hover{background:var(--bg-2)}
+.demo-banner{background:#F5C400;color:#1A1A1A;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center;font-weight:400}
+.demo-banner a{color:#1A1A1A;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.nav .brand img{height:42px;width:auto}
+.menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:500;font-size:.98rem}
+.menu a:hover{color:var(--blue)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;font-size:1.3rem;color:var(--ink);cursor:pointer}
+.bande{display:grid;grid-template-columns:repeat(8,1fr);height:10px}
+.hero{padding:64px 0 72px}
+.h-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6vw,5rem);text-transform:uppercase}
+.hero h1 span{color:var(--blue)}
+.hero .sub{font-size:1.45rem;font-weight:500;margin:14px 0 6px}
+.hero p.lead{color:var(--muted);max-width:48ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .photo img{border-radius:22px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+section{scroll-margin-top:74px}
+.pad{padding:80px 0}
+.alt{background:var(--bg-2)}
+.intro{max-width:68ch;color:var(--muted)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.card{background:#fff;border:1px solid var(--line);border-top:8px solid var(--c);border-radius:14px;padding:22px}
+.card p,.card ul{margin:0;font-size:.97rem}
+.card ul{padding-left:18px}
+.card li{margin-bottom:5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.two img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
+blockquote{margin:0;padding:64px 0;background:var(--blue);color:#fff;text-align:center;font-size:clamp(1.5rem,3vw,2.2rem);font-weight:500;line-height:1.3}
+blockquote p{margin:0 auto;max-width:26ch}
+blockquote cite{display:block;font-size:1rem;font-style:normal;margin-top:16px;opacity:.8}
+.publics{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+.publics li{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:.95rem;font-weight:400}
+.galerie{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.galerie button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden}
+.galerie img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .4s}
+.galerie button:hover img{transform:scale(1.05)}
+dialog{border:0;padding:0;border-radius:14px;max-width:min(1100px,94vw);background:#fff}
+dialog img{max-height:86vh;width:auto}
+dialog::backdrop{background:rgba(10,15,25,.85)}
+.refs{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:26px}
+.refs div{background:#fff;border:1px solid var(--line);border-radius:12px;height:100px;display:grid;place-items:center;padding:14px}
+.refs img{max-height:70px;object-fit:contain}
+form{display:grid;gap:14px}
+label{font-weight:500;font-size:.95rem}
+input,textarea{display:block;width:100%;margin-top:5px;padding:12px 14px;border:1px solid #ccd4df;border-radius:10px;font:300 1rem Outfit,system-ui,sans-serif;color:var(--ink);background:#fff}
+input:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.coord a{font-weight:500;color:var(--blue)}
+.coord .tel{font-size:2rem;font-weight:800;text-decoration:none}
+footer{background:#10192a;color:#aab4c5;padding:36px 0;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
+@media (max-width:960px){.h-grid,.two,.contact{grid-template-columns:1fr;gap:34px}.grid4{grid-template-columns:1fr 1fr}.galerie{grid-template-columns:repeat(3,1fr)}.refs{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){
+  body{font-size:17px}
+  .wrap{width:min(var(--wrap),100% - 32px)}
+  .menu{display:none}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line)}
+  .menu.open a{display:block;padding:14px 20px;border-top:1px solid var(--line)}
+  .burger{display:block}
+  .nav{height:64px}.nav .brand img{height:34px}
+  section{scroll-margin-top:64px}
+  .hero{padding:32px 0 48px}
+  .pad{padding:52px 0}
+  .grid4{grid-template-columns:1fr}
+  .galerie{grid-template-columns:1fr 1fr;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.galerie img{transition:none}}
+</style>
+<script defer src="https://stats.eliorpap.fr/script.js" data-website-id="c527fc52-5570-4611-a9e8-56e4c7506f9c"></script>
+<script defer src="/suivi.js"></script>
+</head>
+<body id="top">
+
+<div class="demo-banner">Proposition de nouveau site pour FormaCube, réalisée par <a href="https://opteamize.ch">Opteamize</a>. Ceci est une démonstration, pas le site officiel.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="FormaCube"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#methode">La méthode</a></li>
+      <li><a href="#ateliers">Ateliers</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#propos">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<div class="bande" aria-hidden="true"><i style="background:#eceff3"></i><i style="background:var(--rouge)"></i><i style="background:var(--orange)"></i><i style="background:var(--jaune)"></i><i style="background:var(--vert)"></i><i style="background:var(--foret)"></i><i style="background:var(--blue)"></i><i style="background:var(--noir)"></i></div>
+
+<main>
+<section class="hero">
+  <div class="wrap h-grid">
+    <div>
+      <span class="label">Fitness cognitif · près de Lausanne</span>
+      <h1>Ton esprit <span>au défi</span></h1>
+      <p class="sub">Le cerveau s’entraîne comme le corps !</p>
+      <p class="lead">Une méthode et un outil ludique et varié de formation et de coaching, pour tout âge, en groupe ou en individuel.</p>
+      <div class="actions"><a class="btn" href="#contact">Organiser un atelier</a><a class="btn ghost" href="#methode">Découvrir la méthode</a></div>
+    </div>
+    <div class="photo"><img src="img/hero.jpg" alt="Cubes FormaCube assemblés par couleurs"></div>
+  </div>
+</section>
+
+<section class="pad alt" id="methode">
+  <div class="wrap">
+    <span class="label">Comment entraîner son cerveau</span>
+    <h2>Le fitness cognitif</h2>
+    <p class="intro">Afin d’améliorer notre intelligence émotionnelle et intellectuelle, l’outil FormaCube permet de développer et de découvrir votre fonctionnement face aux challenges.</p>
+    <div class="grid4">
+      <article class="card" style="--c:var(--blue)"><h3>C’est quoi ?</h3><p>Une méthode ludique et variée de formation et de coaching, composée de cubes de couleur et de 2 types de connecteurs qui offrent un choix illimité de combinaisons.</p></article>
+      <article class="card" style="--c:var(--vert)"><h3>Ça permet ?</h3><ul><li>De découvrir en jouant son mode de fonctionnement face aux challenges</li><li>Sa manière de communiquer, d’écouter, de gérer, d’agir</li><li>Ses comportements d’apprentissage</li><li>Des solutions à des situations qui paraissent insolubles</li><li>De progresser à son rythme, avec des défis adaptés à tous les niveaux</li></ul></article>
+      <article class="card" style="--c:var(--jaune)"><h3>C’est pour qui ?</h3><p>Pour tout âge et tout public.<br>En groupe ou en individuel.<br>En entreprise, en école ou en privé.</p></article>
+      <article class="card" style="--c:var(--rouge)"><h3>C’est qui ?</h3><p>Une équipe qui propose des prestations contribuant à identifier et à entraîner les compétences sur lesquelles chacun veut agir.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap two">
+    <img src="img/coffret.jpg" alt="Coffret FormaCube avec livret de défis, cubes et connecteurs" loading="lazy">
+    <div>
+      <span class="label">Comment s’entraîner</span>
+      <h2>Entre jeu et défi</h2>
+      <p>La pratique de FormaCube, outil ludique et varié, vous offre un entraînement personnalisé et évolutif qui vous procure un équilibre entre divertissement et défi / apprentissage.</p>
+      <p class="intro">Boutique en ligne : disponible prochainement.</p>
+    </div>
+  </div>
+</section>
+
+<blockquote><div class="wrap"><p>« On ne peut résoudre un problème dans le même modèle mental qui l’a généré »</p><cite>Einstein</cite></div></blockquote>
+
+<section class="pad alt" id="ateliers">
+  <div class="wrap two">
+    <div>
+      <span class="label">Nos services</span>
+      <h2>Des ateliers sur mesure</h2>
+      <p>Adaptée à chaque âge et à tout public, notre méthode pédagogique innovante met en valeur les vertus de l’outil FormaCube dans le cadre d’ateliers thématiques.</p>
+      <ul class="publics"><li>Enseignants</li><li>Managers</li><li>Enfants</li><li>Adolescents</li><li>Personnes âgées</li></ul>
+      <p>À l’écoute de nos utilisateurs, l’équipe Equimodus propose une approche transversale pour travailler les compétences sociales et intellectuelles recherchées, contribuer à l’épanouissement de chacun et élargir ses capacités analytiques.</p>
+      <div class="actions"><a class="btn" href="#contact">Parler de vos besoins</a></div>
+    </div>
+    <img src="img/melange.jpg" alt="Cubes de toutes les couleurs sur des fiches de défis" loading="lazy">
+  </div>
+</section>
+
+<section class="pad" id="galerie">
+  <div class="wrap">
+    <span class="label">Galerie</span>
+    <h2>Huit couleurs, des combinaisons sans limite</h2>
+    <div class="galerie">
+      <button type="button"><img src="img/rangees.jpg" alt="Cubes rangés par couleurs" loading="lazy"></button>
+      <button type="button"><img src="img/pyramide.jpg" alt="Pyramide de cubes multicolores" loading="lazy"></button>
+      <button type="button"><img src="img/connecteurs.jpg" alt="Cubes verts et connecteurs" loading="lazy"></button>
+      <button type="button"><img src="img/rouge.jpg" alt="Grand cube rouge et blanc" loading="lazy"></button>
+      <button type="button"><img src="img/couleurs.jpg" alt="Les huit couleurs alignées" loading="lazy"></button>
+      <button type="button"><img src="img/tours.jpg" alt="Trois tours de cubes verts" loading="lazy"></button>
+      <button type="button"><img src="img/puzzle.jpg" alt="Pièces vertes d'un défi à assembler" loading="lazy"></button>
+      <button type="button"><img src="img/pieces.jpg" alt="Cubes et connecteurs séparés" loading="lazy"></button>
+      <button type="button"><img src="img/cube.jpg" alt="Cube à étages jaune, bleu et vert" loading="lazy"></button>
+      <button type="button"><img src="img/carre.jpg" alt="Carré de cubes en deux verts" loading="lazy"></button>
+      <button type="button"><img src="img/ligne.jpg" alt="Double rangée de cubes colorés" loading="lazy"></button>
+      <button type="button"><img src="img/coffret.jpg" alt="Coffret et livret de défis" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="propos">
+  <div class="wrap">
+    <span class="label">Fondé en 2005</span>
+    <h2>Le concept et l’équipe</h2>
+    <div class="two">
+      <div>
+        <p><b>Equimodus Sàrl</b> est basée près de Lausanne. FormaCube permet une nouvelle approche de l’apprentissage, en identifiant par soi-même les compétences à améliorer. L’outil se compose de cubes en huit couleurs et de 2 types de connecteurs, mobiles ou fixes.</p>
+        <p>Le concept a été créé il y a plus de 10 ans et les cubes sous leur forme actuelle sont sur le marché depuis 2010. Depuis, des milliers de personnes ont pu découvrir le plaisir de progresser et d’apprendre avec ces simples cubes.</p>
+      </div>
+      <p>L’équipe partage les mêmes valeurs humaines et éthiques : les fondateurs et l’inventeur mettent leurs expériences au service d’autrui. Ils proposent une approche centrée sur la personne, pour améliorer l’intelligence émotionnelle et mentale et contribuer à l’épanouissement de chacun.</p>
+    </div>
+    <h3 style="margin-top:44px">Quelques références</h3>
+    <div class="refs">
+      <div><img src="img/ref-hes-so.png" alt="HES-SO" loading="lazy"></div>
+      <div><img src="img/ref-police.png" alt="Institut Suisse de Police" loading="lazy"></div>
+      <div><img src="img/ref-migros.png" alt="École-club Migros" loading="lazy"></div>
+      <div><img src="img/ref-mt.png" alt="Management-Training" loading="lazy"></div>
+      <div><img src="img/ref-celgene.png" alt="Celgene" loading="lazy"></div>
+      <div><img src="img/ref-ems.png" alt="EMS et EHPAD" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="contact">
+  <div class="wrap contact">
+    <div class="coord">
+      <span class="label">Contact</span>
+      <h2>Organisons votre atelier</h2>
+      <p>Pour recevoir plus d’informations ou organiser un atelier, appelez-nous ou écrivez-nous : nous vous proposerons une solution sur mesure.</p>
+      <p><a class="tel" href="tel:+41217931430">021 793 14 30</a></p>
+      <p><a href="mailto:bal@equimodus.com">bal@equimodus.com</a></p>
+      <p>Equimodus Sàrl<br>Route des Monts-de-Lavaux 131<br>1090 La Croix-sur-Lutry</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Route+des+Monts-de-Lavaux+131,+1090+La+Croix-sur-Lutry" target="_blank" rel="noopener">Voir sur le plan</a> · <a href="https://www.facebook.com/Formacube-161951820508701/" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+    <form id="f">
+      <label>Votre nom<input name="nom" required autocomplete="name"></label>
+      <label>Votre e-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Sujet<input name="sujet"></label>
+      <label>Votre message<textarea name="message" rows="5"></textarea></label>
+      <button class="btn" type="submit">Envoyer le message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FormaCube · Equimodus Sàrl</span>
+    <span>Démo réalisée par <a href="https://opteamize.ch">Opteamize</a> · Photos et textes © FormaCube · Ceci n’est pas le site officiel.</span>
+  </div>
+</footer>
+
+<dialog id="zoom"><img alt=""></dialog>
+<script>
+const m=document.getElementById('menu'),b=document.querySelector('.burger');
+b.onclick=()=>b.setAttribute('aria-expanded',m.classList.toggle('open'));
+m.onclick=()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')};
+const z=document.getElementById('zoom');
+document.querySelectorAll('.galerie button').forEach(x=>x.onclick=()=>{const i=x.querySelector('img'),g=z.querySelector('img');g.src=i.src;g.alt=i.alt;z.showModal()});
+z.onclick=()=>z.close();
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+location.href='mailto:bal@equimodus.com?subject='+encodeURIComponent(d.get('sujet')||'Demande depuis le site')+'&body='+encodeURIComponent(d.get('message')+'\n\n'+d.get('nom')+' · '+d.get('email'))};
+</script>
+</body>
+</html>
